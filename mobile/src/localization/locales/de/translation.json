@@ -315,7 +315,12 @@
             "invalidNumber": "Ungültige Zahl",
             "invalidNumberMessage": "Bitte gib gültige numerische Werte für Stärke und Dosis ein.",
             "updateFailed": "Die Aktualisierung der Medikation ist fehlgeschlagen: {{error}}",
-            "createFailed": "Das Anlegen des Medikaments ist fehlgeschlagen: {{error}}"
+            "createFailed": "Das Anlegen des Medikaments ist fehlgeschlagen: {{error}}",
+            "scheduleAndFrequency": "Einnahmeplan & Zeiten",
+            "scheduleHint": "Lege fest, wie oft und wann dieses Medikament über den Tag verteilt eingenommen wird.",
+            "doseOverride": "Dosis",
+            "addTimeSlot": "Weitere Uhrzeit hinzufügen",
+            "removeTimeSlot": "Zeitfenster {{index}} entfernen"
         },
         "detail": {
             "deleteTitle": "Medikament löschen",
@@ -708,6 +713,14 @@
             "saved": "Dosis aktualisiert",
             "saveFailed": "Speichern fehlgeschlagen: {{error}}",
             "site": "Injektionsstelle"
+        },
+        "frequency": {
+            "onceDaily": "1x täglich",
+            "bid": "2x täglich",
+            "tid": "3x täglich",
+            "qid": "4x täglich",
+            "prn": "Bei Bedarf",
+            "custom": "Benutzerdefiniert"
         }
     },
     "mealBuilder": {
@@ -4208,7 +4221,18 @@
             "enterEaten": "Gib das gegessene Kochgewicht ein."
         },
         "queued": "Auf diesem Handy gespeichert",
-        "queuedMessage": "Wird hochgeladen, sobald dein Server erreichbar ist."
+        "queuedMessage": "Wird hochgeladen, sobald dein Server erreichbar ist.",
+        "quantity": {
+            "chips": {
+                "toolbar": "Mengenoperatoren",
+                "plus": "Plus",
+                "minus": "Minus",
+                "multiply": "Mal",
+                "divide": "Geteilt",
+                "parenOpen": "Klammer auf",
+                "parenClose": "Klammer zu"
+            }
+        }
     },
     "exerciseSearch": {
         "title": "Übungen",
@@ -11775,5 +11799,18 @@
             "sent_one": "{{count}} neue Nachricht. Öffne den Chat zum Lesen.",
             "sent_other": "{{count}} neue Nachrichten. Öffne den Chat zum Lesen."
         }
+    },
+    "diarySelection": {
+        "deleteFailed": "Einige Einträge konnten nicht gelöscht werden",
+        "move": "Verschieben",
+        "moveFailed": "Einträge konnten nicht verschoben werden",
+        "moveMeal": "Mahlzeit verschieben",
+        "moveTitle": "Einträge verschieben",
+        "moveTo": "Verschieben nach",
+        "moving": "Wird verschoben…",
+        "count_one": "{{count}} ausgewählt",
+        "count_other": "{{count}} ausgewählt",
+        "deleteConfirm_one": "{{count}} ausgewählten Eintrag löschen?",
+        "deleteConfirm_other": "{{count}} ausgewählte Einträge löschen?"
     }
 }
