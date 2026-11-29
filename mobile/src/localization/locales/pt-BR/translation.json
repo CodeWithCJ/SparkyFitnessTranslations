@@ -549,7 +549,12 @@
             "invalidNumber": "Número inválido",
             "invalidNumberMessage": "Informe valores numéricos válidos para concentração e dose.",
             "updateFailed": "Falha ao atualizar o medicamento: {{error}}",
-            "createFailed": "Falha ao criar o medicamento: {{error}}"
+            "createFailed": "Falha ao criar o medicamento: {{error}}",
+            "scheduleAndFrequency": "Horários e frequência",
+            "scheduleHint": "Configure com que frequência e em quais horários este medicamento é tomado ao longo do dia.",
+            "doseOverride": "Dose",
+            "addTimeSlot": "Adicionar outro horário",
+            "removeTimeSlot": "Remover horário {{index}}"
         },
         "detail": {
             "deleteTitle": "Excluir medicamento",
@@ -994,6 +999,14 @@
             "saved": "Dose atualizada",
             "saveFailed": "Falha ao salvar: {{error}}",
             "site": "Local de aplicação"
+        },
+        "frequency": {
+            "onceDaily": "1x ao dia",
+            "bid": "2x ao dia (de 12 em 12 h)",
+            "tid": "3x ao dia (de 8 em 8 h)",
+            "qid": "4x ao dia (de 6 em 6 h)",
+            "prn": "Se necessário (SOS)",
+            "custom": "Personalizado"
         }
     },
     "mealBuilder": {
@@ -4886,7 +4899,18 @@
             "enterEaten": "Informe o peso cozido que você comeu."
         },
         "queued": "Salvo neste celular",
-        "queuedMessage": "Ele será enviado quando o seu servidor estiver acessível."
+        "queuedMessage": "Ele será enviado quando o seu servidor estiver acessível.",
+        "quantity": {
+            "chips": {
+                "toolbar": "Operadores de quantidade",
+                "plus": "Mais",
+                "minus": "Menos",
+                "multiply": "Multiplicar",
+                "divide": "Dividir",
+                "parenOpen": "Abrir parênteses",
+                "parenClose": "Fechar parênteses"
+            }
+        }
     },
     "foodEntryMultiAdd": {
         "title": "Revisar",
@@ -12019,5 +12043,20 @@
             "all": "Avisar sobre mensagens dos coaches",
             "coach": "Avisar sobre {{name}}"
         }
+    },
+    "diarySelection": {
+        "count_one": "{{count}} selecionado",
+        "count_many": "{{count}} selecionados",
+        "count_other": "{{count}} selecionados",
+        "deleteConfirm_one": "Excluir {{count}} registro selecionado?",
+        "deleteConfirm_many": "Excluir {{count}} registros selecionados?",
+        "deleteConfirm_other": "Excluir {{count}} registros selecionados?",
+        "deleteFailed": "Não foi possível excluir alguns registros",
+        "move": "Mover",
+        "moveFailed": "Não foi possível mover os registros",
+        "moveMeal": "Mover refeição",
+        "moveTitle": "Mover registros",
+        "moveTo": "Mover para",
+        "moving": "Movendo…"
     }
 }
