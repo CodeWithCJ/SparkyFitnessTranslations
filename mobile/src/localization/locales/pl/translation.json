@@ -1543,7 +1543,12 @@
             "invalidNumber": "Nieprawidłowa liczba",
             "invalidNumberMessage": "Wpisz prawidłowe wartości liczbowe mocy i dawki.",
             "updateFailed": "Nie udało się zaktualizować leku: {{error}}",
-            "createFailed": "Nie udało się utworzyć leku: {{error}}"
+            "createFailed": "Nie udało się utworzyć leku: {{error}}",
+            "scheduleAndFrequency": "Harmonogram i pory",
+            "scheduleHint": "Skonfiguruj, jak często i o jakich porach ten lek jest przyjmowany w ciągu dnia.",
+            "doseOverride": "Dawka",
+            "addTimeSlot": "Dodaj kolejną porę",
+            "removeTimeSlot": "Usuń porę {{index}}"
         },
         "detail": {
             "deleteTitle": "Usuń lek",
@@ -2052,6 +2057,14 @@
             "saved": "Dawka zaktualizowana",
             "saveFailed": "Nie udało się zapisać: {{error}}",
             "site": "Miejsce wstrzyknięcia"
+        },
+        "frequency": {
+            "onceDaily": "Raz dziennie",
+            "bid": "2x dziennie (BID)",
+            "tid": "3x dziennie (TID)",
+            "qid": "4x dziennie (QID)",
+            "prn": "W razie potrzeby",
+            "custom": "Niestandardowa"
         }
     },
     "scheduleSummary": {
@@ -4169,7 +4182,18 @@
             "enterEaten": "Wprowadź zjedzoną masę po ugotowaniu."
         },
         "queued": "Zapisano na telefonie",
-        "queuedMessage": "Zostanie przesłane, gdy serwer będzie dostępny."
+        "queuedMessage": "Zostanie przesłane, gdy serwer będzie dostępny.",
+        "quantity": {
+            "chips": {
+                "toolbar": "Operatory ilości",
+                "plus": "Plus",
+                "minus": "Minus",
+                "multiply": "Mnożenie",
+                "divide": "Dzielenie",
+                "parenOpen": "Nawias otwierający",
+                "parenClose": "Nawias zamykający"
+            }
+        }
     },
     "exerciseSearch": {
         "title": "Ćwiczenia",
@@ -12019,5 +12043,20 @@
             "all": "Powiadamiaj mnie o wiadomościach trenerów",
             "coach": "Powiadamiaj mnie o {{name}}"
         }
+    },
+    "diarySelection": {
+        "count_one": "{{count}} zaznaczony",
+        "count_few": "{{count}} zaznaczone",
+        "count_many": "{{count}} zaznaczonych",
+        "deleteConfirm_one": "Usunąć {{count}} zaznaczony wpis?",
+        "deleteConfirm_few": "Usunąć {{count}} zaznaczone wpisy?",
+        "deleteConfirm_many": "Usunąć {{count}} zaznaczonych wpisów?",
+        "deleteFailed": "Nie udało się usunąć części wpisów",
+        "move": "Przenieś",
+        "moveFailed": "Nie udało się przenieść wpisów",
+        "moveMeal": "Przenieś posiłek",
+        "moveTitle": "Przenieś wpisy",
+        "moveTo": "Przenieś do",
+        "moving": "Przenoszenie…"
     }
 }
