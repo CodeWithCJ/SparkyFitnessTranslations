@@ -3179,6 +3179,9 @@
             },
             "aiCoaches": {
                 "description": "Trenerzy AI, którzy śledzą Twoje jedzenie, trening i sen oraz wysyłają krótką wiadomość, gdy warto coś powiedzieć. Skonfiguruj ich w Ustawienia → Samopoczucie → Trenerzy."
+            },
+            "oralCare": {
+                "description": "Rejestruj szczotkowanie, nitkowanie i pozostałe czynności, z dziennym celem i serią dni."
             }
         },
         "foodProviders": {
@@ -5812,7 +5815,8 @@
             "todayTab": "Dziś",
             "adherenceDescriptionAfter": "”.",
             "drPrescriber": "lek. {{prescriber}}",
-            "schedulesAndDailyChecklistsFor": "Harmonogramy i codzienne listy kontrolne dla leków innych niż GLP-1 są w pełni aktywne. Zarządzaj regułami harmonogramu poniżej i zapisuj codzienne przyjmowanie z karty <strong>Dzisiaj</strong>."
+            "schedulesAndDailyChecklistsFor": "Harmonogramy i codzienne listy kontrolne dla leków innych niż GLP-1 są w pełni aktywne. Zarządzaj regułami harmonogramu poniżej i zapisuj codzienne przyjmowanie z karty <strong>Dzisiaj</strong>.",
+            "calculatedTotalDose": "Łącznie na dawkę: {{amount}} {{unit}}"
         },
         "schedule": {
             "heading": "Harmonogramy i przypomnienia",
@@ -6739,7 +6743,8 @@
             "off": "WYŁ.",
             "calorieBuyback2": "Odzyskiwanie kalorii: <span>{{addBurnedCalories}}</span>",
             "perDay": "{{unit}} / dzień"
-        }
+        },
+        "sexCycleHint": "Wybranie opcji Kobieta włącza też śledzenie cyklu. Możesz to wyłączyć w Ustawienia → Funkcje."
     },
     "chat": {
         "toolCategories": {
@@ -9671,7 +9676,17 @@
             "supersetA": "SUPERSERIA A",
             "supersetB": "SUPERSERIA B",
             "supersetC": "SUPERSERIA C",
-            "supersetD": "SUPERSERIA D"
+            "supersetD": "SUPERSERIA D",
+            "deloadAfterMisses": "Nieudane sesje przed deloadem",
+            "deloadHint": "Ile kolejnych sesji może nie osiągnąć celu (z utrzymaniem ciężaru), zanim kolejna obniży ciężar o procent deloadu. 0 oznacza deload po pierwszej nieudanej sesji. Pozostaw puste, aby tylko utrzymywać ciężar.",
+            "deloadPercent": "Deload (%)",
+            "amrapBonus": "Bonus AMRAP od powtórzeń",
+            "amrapBonusHint": "Gdy ostatnia seria robocza to seria AMRAP i osiągnie tyle powtórzeń, kolejny wzrost wyniesie przyrost pomnożony przez ten mnożnik.",
+            "amrapBonusMultiplier": "Mnożnik przyrostu",
+            "deloadGuide": "Dotyczy tylko progresji ciężaru. Nieudana sesja utrzymuje ciężar; gdy więcej kolejnych sesji niż dozwolono nie osiągnie celu, kolejna obniża ciężar o procent deloadu (10%, jeśli puste), zaokrąglony w dół do możliwego do założenia ciężaru. Udana sesja lub zmiana ciężaru zeruje licznik.",
+            "deloadGuideExample": "Przykłady: 0 oznacza deload po pierwszej nieudanej sesji; 3 i 10% (StrongLifts 5×5).",
+            "amrapBonusGuide": "Dotyczy tylko progresji ciężaru. Gdy ostatnia seria robocza to seria AMRAP i osiągnie tyle powtórzeń, kolejny wzrost wyniesie przyrost pomnożony przez mnożnik (2×, jeśli puste).",
+            "amrapBonusGuideExample": "Przykład: 10 powt., 2× (GreySkull LP podwaja skok po 10+ powtórzeniach w ostatniej serii)."
         },
         "workoutPlansManager": {
             "openMenu": "Otwórz menu"
@@ -9920,7 +9935,10 @@
             "last30Days": "Ostatnie 30 dni",
             "last90Days": "Ostatnie 90 dni",
             "n6Months": "6 miesięcy",
-            "n1Year": "1 rok"
+            "n1Year": "1 rok",
+            "n2Years": "2 lata",
+            "n3Years": "3 lata",
+            "n5Years": "5 lat"
         },
         "dialog": {
             "closeWindow": "Zamknij okno",
