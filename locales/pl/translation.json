@@ -570,6 +570,11 @@
             "unlinked": "Treningi odwiązane. Każdy znów liczy własne kalorie.",
             "unlinkError": "Nie udało się odwiązać treningów.",
             "loadError": "Nie udało się wczytać treningów z urządzeń."
+        },
+        "vo2Estimate": {
+            "include": "Uwzględnij w szacowaniu VO₂ max",
+            "hint": "Wyłącz dla zawodów, biegu terenowego lub biegu z błędnym odczytem tętna. Nadal będzie liczony jako bieg wszędzie indziej.",
+            "saveError": "Nie udało się zaktualizować szacowania VO2 max."
         }
     },
     "documentationViewer": {
@@ -3182,6 +3187,12 @@
             },
             "oralCare": {
                 "description": "Rejestruj szczotkowanie, nitkowanie i pozostałe czynności, z dziennym celem i serią dni."
+            },
+            "mindfulness": {
+                "description": "Rejestruj sesje oddechowe i medytacji z przewodnikiem oddechu i minutnikiem medytacji."
+            },
+            "bloodPressure": {
+                "description": "Rejestruj pomiary ciśnienia krwi i śledź trend w sekcji Wpis dnia."
             }
         },
         "foodProviders": {
@@ -4335,7 +4346,8 @@
             "sleep": "Sen",
             "mindfulness": "Uważność",
             "symptoms": "Objawy",
-            "oralCare": "Higiena jamy ustnej"
+            "oralCare": "Higiena jamy ustnej",
+            "bloodPressure": "Ciśnienie krwi"
         },
         "bmr": "BMR (kcal)",
         "failedToLoadPreviousCustom": "Nie udało się wczytać poprzednich własnych wartości.",
@@ -12081,6 +12093,61 @@
                 "limit_reached": "Dzisiejszy limit wiadomości został już osiągnięty.",
                 "nothing_to_say": "Nic do powiedzenia w tej chwili: żadna reguła nie pasuje do dzisiejszych danych lub trenerzy powiedzieli to już dzisiaj."
             }
+        }
+    },
+    "bloodPressure": {
+        "addTitle": "Zapisz pomiar",
+        "editTitle": "Edytuj pomiar",
+        "addDescription": "Zapisano w wybranym dniu. mmHg.",
+        "actingOnBehalf": "Pomiary można zapisywać wyłącznie na własnym koncie.",
+        "systolic": "Skurczowe",
+        "diastolic": "Rozkurczowe",
+        "pulse": "Tętno (bpm)",
+        "pulseValue": "{{value}} bpm",
+        "time": "Godzina",
+        "arm": "Ramię",
+        "position": "Pozycja",
+        "note": "Notatka",
+        "notSet": "Nie ustawiono",
+        "save": "Zapisz pomiar",
+        "futureTime": "Godzina nie może być w przyszłości.",
+        "syncedEditNote": "Ten pomiar pochodzi z urządzenia lub aplikacji zdrowotnej. Jego wartości i godzina pozostają bez zmian; możesz dodać ramię, pozycję, tętno i notatkę.",
+        "trendTitle": "Trend",
+        "disclaimer": "Wyłącznie informacyjnie, to nie jest diagnoza. Omów swoje wyniki z lekarzem.",
+        "lastDays": "Ostatnie {{count}} dni",
+        "loadFailed": "Nie udało się wczytać pomiarów ciśnienia krwi.",
+        "empty": "Brak pomiarów w tym okresie.",
+        "average": "Średnia",
+        "morning": "Średnia poranna",
+        "evening": "Średnia wieczorna",
+        "homeAverage": "Średnia domowa",
+        "readingCount": "{{count}} pom.",
+        "homeAtOrAbove": "Średnia domowa z {{count}} dni (bez pierwszego dnia) wynosi co najmniej 135/85.",
+        "homeBelow": "Średnia domowa z {{count}} dni (bez pierwszego dnia) jest poniżej 135/85.",
+        "homeNeedsDays": "Średnia domowa wymaga pomiarów z co najmniej 5 różnych dni.",
+        "history": "Historia",
+        "deleteTitle": "Usunąć ten pomiar?",
+        "deleteDescription": "Pomiar pochodzący z urządzenia może wrócić przy następnej synchronizacji.",
+        "categories": {
+            "normal": "Prawidłowe",
+            "elevated": "Podwyższone",
+            "stage1": "Stopień 1",
+            "stage2": "Stopień 2",
+            "severe": "Ciężkie"
+        },
+        "arms": {
+            "left": "Lewe ramię",
+            "right": "Prawe ramię"
+        },
+        "positions": {
+            "sitting": "Siedząca",
+            "standing": "Stojąca",
+            "lying": "Leżąca",
+            "reclining": "Półleżąca"
+        },
+        "errors": {
+            "save": "Nie udało się zapisać pomiaru.",
+            "delete": "Nie udało się usunąć pomiaru."
         }
     }
 }
