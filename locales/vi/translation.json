@@ -148,7 +148,20 @@
         "toolCategories": {
             "exercise": "Bài tập",
             "goals": "Mục tiêu",
-            "medications": "Thuốc"
+            "medications": "Thuốc",
+            "tooltip": "Chọn công cụ cho chatbot",
+            "title": "Công cụ của chatbot",
+            "description": "Dùng ít công cụ hơn giúp các mô hình nhỏ chạy cục bộ phản hồi ổn định hơn.",
+            "presetFull": "Đầy đủ",
+            "presetCore": "Cơ bản",
+            "clearAll": "Bỏ chọn tất cả",
+            "emptyHint": "Chưa chọn nhóm nào. Chatbot sẽ dùng bộ công cụ mặc định.",
+            "food": "Thực phẩm và nước uống",
+            "checkin": "Số đo cơ thể và theo dõi hằng ngày",
+            "reports": "Báo cáo và phân tích",
+            "coaching": "Hướng dẫn tập luyện",
+            "vision": "Nhận diện hình ảnh",
+            "profile": "Hồ sơ và thói quen"
         },
         "outsideSource": {
             "cancel": "Hủy",
@@ -166,6 +179,19 @@
         "approval": {
             "details": "Chi tiết",
             "done": "Xong"
+        },
+        "voice": {
+            "start": "Đọc chính tả tin nhắn",
+            "stop": "Dừng đọc chính tả",
+            "cancel": "Hủy đọc chính tả",
+            "listening": "Đang nghe…",
+            "starting": "Đang khởi động…",
+            "processing": "Đang chuyển giọng nói thành văn bản…",
+            "unsupported": "Trình duyệt này không hỗ trợ chế độ giọng nói này. Hãy chọn chế độ chuyển giọng nói thành văn bản bằng AI trong phần cài đặt Giọng nói hoặc thử trình duyệt khác. Ứng dụng không tự bật AI.",
+            "permission": "Cho phép truy cập micrô trong cài đặt trình duyệt để đọc chính tả tin nhắn.",
+            "tooLarge": "Bản ghi âm vượt quá 10 MB. Hãy thử đọc tin nhắn ngắn hơn.",
+            "noSpeech": "Không nhận diện được lời nói. Bản nháp vẫn giữ nguyên.",
+            "failed": "Nhập bằng giọng nói thất bại. Bản nháp vẫn giữ nguyên. Hãy kiểm tra kết nối và cài đặt Giọng nói rồi thử lại."
         }
     },
     "medications": {
@@ -597,24 +623,161 @@
         "actions": {
             "cancel": "Hủy",
             "log": "Ghi chép",
-            "saving": "Đang lưu..."
+            "saving": "Đang lưu...",
+            "logManual": "Ghi buổi tập",
+            "breathe": "Tập thở",
+            "timer": "Hẹn giờ",
+            "edit": "Chỉnh sửa buổi tập",
+            "delete": "Xóa buổi tập"
         },
         "deleteDialog": {
-            "confirm": "Xóa"
+            "confirm": "Xóa",
+            "title": "Xóa buổi thực hành chánh niệm",
+            "description": "Bạn có chắc muốn xóa buổi thực hành chánh niệm này? Thao tác này không thể hoàn tác.",
+            "deleting": "Đang xóa..."
         },
         "types": {
-            "other": "Khác"
+            "other": "Khác",
+            "meditation": "Thiền",
+            "breathwork": "Tập thở",
+            "reflection": "Suy ngẫm",
+            "walking": "Đi bộ chánh niệm",
+            "yoga": "Yoga"
+        },
+        "title": "Chánh niệm",
+        "stats": {
+            "totalMinutes": "Số phút thực hành chánh niệm hôm nay",
+            "sessionCount": "Số buổi",
+            "recorded_other": "buổi đã ghi"
+        },
+        "pacer": {
+            "title": "Thở theo nhịp",
+            "subtitle": "Hướng dẫn tập thở",
+            "hide": "Ẩn công cụ đếm nhịp",
+            "launch": "Mở công cụ đếm nhịp",
+            "boxName": "Thở hình hộp",
+            "boxDesc": "Tập trung và giảm căng thẳng",
+            "relaxName": "Thở thư giãn 4-7-8",
+            "relaxDesc": "Thư giãn sâu và chuẩn bị đi ngủ",
+            "coherenceName": "Thở cộng hưởng",
+            "coherenceDesc": "Tăng tối đa HRV",
+            "inhale": "Hít vào",
+            "hold": "Nín thở",
+            "exhale": "Thở ra",
+            "rest": "Nghỉ",
+            "ready": "Sẵn sàng",
+            "begin": "Bắt đầu tập thở",
+            "complete": "Hoàn tất",
+            "complete2": "Hoàn tất ({{breathElapsed}})"
+        },
+        "timer": {
+            "title": "Hẹn giờ thiền",
+            "subtitle": "Thiền tự do hoặc có hẹn giờ",
+            "heading": "Hẹn giờ buổi thiền",
+            "description": "Tập trung trong yên lặng, ứng dụng tự ghi nhận khi kết thúc",
+            "hide": "Ẩn bộ hẹn giờ",
+            "launch": "Mở bộ hẹn giờ",
+            "start": "Bắt đầu hẹn giờ",
+            "resume": "Tiếp tục",
+            "pause": "Tạm dừng",
+            "saveAndFinish": "Lưu và kết thúc"
+        },
+        "history": {
+            "title": "Các buổi tập hôm nay",
+            "subtitle": "Dữ liệu nhập từ thiết bị đeo và các mục ghi thủ công ngày {{date}}",
+            "loading": "Đang tải dữ liệu chánh niệm...",
+            "emptyTitle": "Chưa ghi buổi thực hành chánh niệm nào cho ngày này",
+            "emptyDescription": "Dành 5 phút tập thở, thiền hoặc ghi một buổi tập từ Apple Health / Garmin."
+        },
+        "dialog": {
+            "editTitle": "Chỉnh sửa buổi thực hành chánh niệm",
+            "createTitle": "Ghi buổi thực hành chánh niệm",
+            "minutes": "Phút",
+            "seconds": "Giây",
+            "type": "Loại",
+            "hrAvg": "Nhịp tim trung bình (nhịp/phút)",
+            "hrv": "HRV RMSSD (ms)",
+            "hrStart": "Nhịp tim lúc bắt đầu (nhịp/phút)",
+            "hrEnd": "Nhịp tim lúc kết thúc (nhịp/phút)",
+            "notes": "Ghi chú",
+            "notesPlaceholder": "Bạn cảm thấy thế nào trong buổi này?",
+            "save": "Lưu buổi tập",
+            "update": "Cập nhật buổi tập"
         }
     },
     "moodMeter": {
-        "energy": "Năng lượng"
+        "energy": "Năng lượng",
+        "noMoodSelected": "Chưa chọn tâm trạng",
+        "clearMood": "Bỏ chọn tâm trạng",
+        "energyLow": "Kiệt sức",
+        "energyHigh": "Tràn đầy năng lượng",
+        "focus": "Mức độ tập trung",
+        "focusLow": "Xao nhãng",
+        "focusHigh": "Rất tập trung",
+        "howAreYouFeelingToday": "Hôm nay bạn cảm thấy thế nào?",
+        "neutral": "Bình thường",
+        "tired": "Mệt mỏi",
+        "sad": "Buồn",
+        "angry": "Tức giận",
+        "worried": "Lo lắng",
+        "thoughtful": "Trầm tư",
+        "calm": "Bình tĩnh",
+        "confident": "Tự tin",
+        "happy": "Vui vẻ",
+        "excited": "Hào hứng",
+        "addCustom": "Thêm tâm trạng tùy chỉnh",
+        "addMood": "Thêm tâm trạng",
+        "deleteAllHistory": "Xóa cả khỏi tất cả mục đã ghi trước đây",
+        "deleteDesc": "Tâm trạng này sẽ biến mất khỏi danh sách lựa chọn. Các mục đã ghi vẫn giữ tâm trạng này trừ khi bạn chọn xóa ở mọi nơi.",
+        "deleteTitle": "Xóa tâm trạng này?",
+        "intensity": "Tâm trạng chung",
+        "manage": "Quản lý",
+        "manageMoods": "Quản lý tâm trạng",
+        "moodName": "Tên tâm trạng",
+        "moods": "Tâm trạng",
+        "showHide": "Hiện hoặc ẩn tâm trạng",
+        "energetic": "Năng động",
+        "sensitive": "Nhạy cảm",
+        "low": "Ít năng lượng",
+        "anxious": "Bồn chồn",
+        "irritable": "Dễ cáu",
+        "showMood": "Hiện tâm trạng",
+        "hideMood": "Ẩn tâm trạng",
+        "deleteMood": "Xóa tâm trạng"
     },
     "sleepEntrySection": {
         "cancel": "Hủy",
         "save": "Lưu",
         "edit": "Chỉnh sửa",
         "delete": "Xóa",
-        "error": "Lỗi"
+        "error": "Lỗi",
+        "sleepTracking": "Theo dõi giấc ngủ",
+        "sleepSession": "Giấc ngủ {{sessionNumber}}",
+        "bedtime": "Giờ đi ngủ",
+        "wakeTime": "Giờ thức dậy",
+        "addAnotherSleepSession": "Thêm giấc ngủ khác",
+        "savingSleep": "Đang lưu giấc ngủ...",
+        "saveSleep": "Lưu giấc ngủ",
+        "sleepEntryFor": "Nhật ký giấc ngủ ngày {{date}}",
+        "mustBeLoggedInToSaveSleepData": "Bạn cần đăng nhập để lưu dữ liệu giấc ngủ",
+        "enterBedtimeAndWakeTime": "Hãy nhập cả giờ đi ngủ và giờ thức dậy cho từng giấc ngủ.",
+        "failedToSaveSleepEntry": "Không lưu được mục nhật ký giấc ngủ",
+        "newSessionStagesUpdatedLocally": "Các giai đoạn và thời điểm của giấc ngủ mới đã được cập nhật cục bộ. Hãy nhớ lưu mục nhật ký giấc ngủ chính.",
+        "newSessionStagesDiscarded": "Đã bỏ các thay đổi về giai đoạn của giấc ngủ mới.",
+        "stagesUpdatedSuccessfully": "Đã cập nhật các giai đoạn và thời điểm của giấc ngủ!",
+        "failedToUpdateSleepStages": "Không cập nhật được các giai đoạn và thời điểm của giấc ngủ",
+        "sleepEntryDeletedSuccessfully": "Đã xóa mục nhật ký giấc ngủ!",
+        "failedToDeleteSleepEntry": "Không xóa được mục nhật ký giấc ngủ",
+        "avgOvernightHrv": "HRV trung bình",
+        "avgSleepStress": "Mức căng thẳng trung bình",
+        "avgSpO2": "SpO2 trung bình",
+        "awake": "Thức",
+        "deepSleep": "Ngủ sâu",
+        "failedToLoadSleepEntries": "Không tải được nhật ký giấc ngủ",
+        "lightSleep": "Ngủ nông",
+        "remSleep": "REM",
+        "restingHR": "Nhịp tim lúc nghỉ",
+        "sleepEntriesSavedSuccessfully": "Đã lưu nhật ký giấc ngủ!"
     },
     "foodDatabaseManager": {
         "cancel": "Hủy",
@@ -698,7 +861,15 @@
         "potassium": "Kali",
         "sugars": "Đường",
         "calcium": "Canxi",
-        "iron": "Sắt"
+        "iron": "Sắt",
+        "saturated_fat": "Chất béo bão hòa",
+        "polyunsaturated_fat": "Chất béo không bão hòa đa",
+        "monounsaturated_fat": "Chất béo không bão hòa đơn",
+        "trans_fat": "Chất béo chuyển hóa",
+        "cholesterol": "Cholesterol",
+        "dietary_fiber": "Chất xơ",
+        "vitamin_a": "Vitamin A",
+        "vitamin_c": "Vitamin C"
     },
     "muscleGroups": {
         "back": "Quay lại",
@@ -707,7 +878,9 @@
         "biceps": "Cơ tay trước",
         "triceps": "Cơ tam đầu",
         "calves": "Cơ bắp chân",
-        "forearms": "Cơ cẳng tay"
+        "forearms": "Cơ cẳng tay",
+        "legs": "Chân",
+        "abs": "Cơ bụng"
     },
     "workoutReport": {
         "exercise": "Bài tập",
@@ -1201,7 +1374,13 @@
     },
     "nutrientGoalDirection": {
         "sections": {
-            "other": "Khác"
+            "other": "Khác",
+            "energyMacros": "Năng lượng và chất đa lượng",
+            "fats": "Chất béo",
+            "minerals": "Khoáng chất",
+            "fiberSugar": "Chất xơ và đường",
+            "vitamins": "Vitamin",
+            "custom": "Chất dinh dưỡng tùy chỉnh"
         },
         "min": "Tối thiểu",
         "max": "Tối đa",
@@ -1221,7 +1400,40 @@
         "resetAll": "Đặt lại tất cả",
         "resetAllConfirmTitle": "Đặt lại kiểu mục tiêu của tất cả chất dinh dưỡng?",
         "resetAllConfirmDescription": "Mỗi chất dinh dưỡng bên dưới sẽ trở về kiểu mục tiêu tối thiểu hoặc tối đa mặc định. Thao tác này chỉ ảnh hưởng đến cách hiển thị tiến độ và giữ nguyên các giá trị mục tiêu.",
-        "whyDependsLabel": "Vì sao điều này phụ thuộc vào mục tiêu của bạn"
+        "whyDependsLabel": "Vì sao điều này phụ thuộc vào mục tiêu của bạn",
+        "hints": {
+            "calories": "Tùy mục tiêu: chọn Tối đa hoặc Khoảng mục tiêu để giảm cân, Tối thiểu để tăng cân và Khoảng mục tiêu để duy trì cân nặng.",
+            "carbs": "Thường chọn Tối đa nếu đang kiểm soát đường huyết (tiểu đường) hoặc ăn ít carb. Chọn Tối thiểu nếu muốn đạt một mức carb nhất định.",
+            "fat": "Thường chọn Tối thiểu để có mức cần đạt. Chọn Tối đa nếu bạn muốn giới hạn tổng lượng chất béo."
+        },
+        "guidance": {
+            "title": "Bạn chưa biết chọn kiểu nào? Hãy dựa vào mục tiêu của mình",
+            "intro": "Các kiểu này chỉ thay đổi cách hiển thị và đánh giá tiến độ. Giá trị mục tiêu của bạn vẫn giữ nguyên. Hãy chọn kiểu phù hợp:",
+            "loseWeight": {
+                "title": "Giảm cân",
+                "body": "Đặt Calo ở mức Tối đa (giới hạn trên) hoặc chọn Khoảng mục tiêu."
+            },
+            "gainWeight": {
+                "title": "Tăng cân hoặc tăng cơ",
+                "body": "Đặt Calo và Chất đạm ở mức Tối thiểu (mức cần đạt)."
+            },
+            "maintain": {
+                "title": "Duy trì cân nặng",
+                "body": "Đặt Calo theo Khoảng mục tiêu quanh mức calo duy trì cân nặng."
+            },
+            "diabetes": {
+                "title": "Kiểm soát đường huyết (tiểu đường)",
+                "body": "Đặt Carbohydrate và Đường ở mức Tối đa."
+            },
+            "heart": {
+                "title": "Cholesterol cao hoặc sức khỏe tim mạch",
+                "body": "Giữ Cholesterol, Chất béo bão hòa và Natri ở mức Tối đa theo mặc định."
+            },
+            "lowCarb": {
+                "title": "Ăn ít carb hoặc theo chế độ keto",
+                "body": "Đặt Carbohydrate ở mức Tối đa. Giữ Chất béo và Chất đạm ở mức Tối thiểu."
+            }
+        }
     },
     "foodDiary": {
         "pickADate": "Chọn ngày",
@@ -1244,11 +1456,26 @@
     },
     "moodReports": {
         "loading": "Đang tải...",
-        "tableHeadDate": "Ngày"
+        "tableHeadDate": "Ngày",
+        "title": "Báo cáo tâm trạng",
+        "userNotAuthenticated": "Người dùng chưa được xác thực.",
+        "failedToLoadMoodData": "Không tải được dữ liệu tâm trạng. Vui lòng thử lại.",
+        "startDate": "Ngày bắt đầu",
+        "endDate": "Ngày kết thúc",
+        "applyFilters": "Áp dụng bộ lọc",
+        "noMoodDataAvailable": "Không có dữ liệu tâm trạng trong khoảng thời gian đã chọn.",
+        "moodTrend": "Xu hướng tâm trạng",
+        "detailedMoodEntries": "Chi tiết nhật ký tâm trạng",
+        "tableHeadMoodValue": "Điểm tâm trạng",
+        "tableHeadNotes": "Ghi chú",
+        "tableHeadCreatedAt": "Thời điểm tạo"
     },
     "muscleGroupRecovery": {
         "today": "Hôm nay",
-        "yesterday": "Hôm qua"
+        "yesterday": "Hôm qua",
+        "title": "Hồi phục nhóm cơ",
+        "noRecoveryData": "Chưa có dữ liệu hồi phục nhóm cơ.",
+        "daysAgo": "{{count}} ngày trước"
     },
     "sleepAnalyticsTable": {
         "date": "Ngày",
@@ -1396,5 +1623,166 @@
         "restingHR": "Nhịp tim lúc nghỉ",
         "restless": "Số lần trằn trọc",
         "sleepScore": "Điểm giấc ngủ"
+    },
+    "workoutLaps": {
+        "title": "Chặng và vòng trong buổi tập",
+        "lapsCount": "{{count}} vòng",
+        "lap": "Vòng",
+        "distance": "Quãng đường",
+        "time": "Thời gian",
+        "pace": "Nhịp độ (/{{unit}})",
+        "avgMaxHr": "Nhịp tim TB / tối đa",
+        "resp": "Nhịp thở (lần/phút)",
+        "cadence": "Tần số bước hoặc vòng đạp",
+        "power": "Công suất"
+    },
+    "foodSearchDialog": {
+        "title": "Tìm và thêm thực phẩm",
+        "description": "Tìm thực phẩm để thêm vào cơ sở dữ liệu của bạn."
+    },
+    "enhancedFoodSearch": {
+        "database": "Cơ sở dữ liệu",
+        "meals": "Bữa ăn",
+        "online": "Trực tuyến",
+        "scanBarcode": "Quét mã vạch",
+        "scanBarcodeOrLabel": "Quét mã vạch hoặc nhãn",
+        "customFood": "Thực phẩm tùy chỉnh",
+        "importFromCSV": "Nhập từ CSV",
+        "searchFoodsPlaceholder": "Tìm thực phẩm...",
+        "selectProvider": "Chọn nhà cung cấp",
+        "searchingFoods": "Đang tìm thực phẩm...",
+        "yourFoods": "Thực phẩm của bạn",
+        "yourMeals": "Bữa ăn của bạn",
+        "noSavedFoods": "Không tìm thấy thực phẩm đã lưu.",
+        "noSavedFoodsOrMeals": "Không tìm thấy thực phẩm hoặc bữa ăn đã lưu.",
+        "searchOnlineToImport": "Tìm thực phẩm từ nhà cung cấp trực tuyến của bạn.",
+        "onlineSearchFailed": "Không tìm kiếm được từ nhà cung cấp trực tuyến.",
+        "loadMore": "Tải thêm",
+        "loadMoreFailed": "Không tải được thêm kết quả.",
+        "scannedProduct": "Sản phẩm đã quét",
+        "recentFoods": "Thực phẩm gần đây",
+        "private": "Riêng tư",
+        "public": "Công khai",
+        "family": "Gia đình",
+        "topFoods": "Thực phẩm thường dùng",
+        "noRecentOrTopFoods": "Chưa có thực phẩm gần đây hoặc thường dùng. Hãy ghi thực phẩm để chúng xuất hiện ở đây.",
+        "noRecentOrTopItems": "Chưa có thực phẩm hoặc bữa ăn gần đây hay thường dùng. Hãy ghi vào nhật ký để chúng xuất hiện ở đây.",
+        "recent": "Gần đây",
+        "frequent": "Thường dùng",
+        "noItemsFoundInDatabase": "Không tìm thấy mục nào cho \"{{searchTerm}}\" trong cơ sở dữ liệu của bạn.",
+        "clickSearchIconOnline": "Nhấp vào biểu tượng tìm kiếm để tìm trực tuyến.",
+        "noFoodsFoundOnline": "Không tìm thấy thực phẩm từ nhà cung cấp trực tuyến đã chọn.",
+        "editAndAdd": "Chỉnh sửa và thêm",
+        "meal": "Bữa ăn",
+        "editFoodDetails": "Chỉnh sửa thông tin thực phẩm",
+        "editFoodDetailsDescription": "Chỉnh sửa thông tin thực phẩm trước khi thêm vào cơ sở dữ liệu của bạn.",
+        "addNewFood": "Thêm thực phẩm mới",
+        "addNewFoodDescription": "Nhập thông tin thực phẩm mới để thêm vào cơ sở dữ liệu của bạn.",
+        "scanBarcodeDescription": "Đưa mã vạch sản phẩm vào khung máy ảnh hoặc dùng ảnh chụp mã vạch.",
+        "importFromCSVDescription": "Nhập tệp CSV để thêm nhiều thực phẩm cùng lúc.",
+        "allProviders": "Tất cả nhà cung cấp",
+        "topMatches": "Kết quả phù hợp nhất",
+        "bySource": "Theo nguồn",
+        "noResults": "Không có kết quả",
+        "couldntLoad": "Không tải được",
+        "showAllResults": "Xem tất cả {{count}} kết quả từ {{provider}}",
+        "favorite": "Yêu thích",
+        "favorites": "Mục yêu thích",
+        "addToFavorites": "Thêm vào mục yêu thích",
+        "removeFromFavorites": "Bỏ khỏi mục yêu thích",
+        "failedToLoadFavorites": "Không tải được danh sách yêu thích.",
+        "failedToUpdateFavorite": "Không cập nhật được mục yêu thích.",
+        "provider": "Nhà cung cấp dữ liệu",
+        "selectBarcodeProvider": "Chọn nhà cung cấp",
+        "dataProvider": "Nhà cung cấp dữ liệu:",
+        "aiEstimate": "Ước tính bằng AI ({{ai_confidence}})",
+        "per": "Trên mỗi {{default_variant}}"
+    },
+    "sync": {
+        "syncAll": "Đồng bộ tất cả nhà cung cấp đang hoạt động",
+        "syncingAll": "Đang đồng bộ tất cả nhà cung cấp...",
+        "noActiveProviders": "Không có nhà cung cấp nào đang hoạt động để đồng bộ.",
+        "syncCompleted_other": "Đã đồng bộ {{count}} nhà cung cấp.",
+        "syncFailed_other": "Không đồng bộ được {{count}} nhà cung cấp."
+    },
+    "dailyHealthMetrics": {
+        "title": "Tóm tắt sức khỏe hằng ngày từ thiết bị đeo",
+        "bodyBattery": "Mức năng lượng cơ thể",
+        "peak": "cao nhất",
+        "low": "Thấp nhất: {{val}}",
+        "avgStress": "Mức căng thẳng trung bình",
+        "max": "Tối đa: {{val}}",
+        "restingHr": "Nhịp tim lúc nghỉ",
+        "recovery": "Hồi phục: {{val}}",
+        "vo2Max": "VO₂ tối đa",
+        "fitnessAge": "Tuổi thể chất: {{val}}",
+        "readiness": "Mức độ sẵn sàng",
+        "recHours": "Thời gian hồi phục: {{val}}",
+        "trainingLoad": "Tải tập luyện",
+        "acute": "Ngắn hạn",
+        "ratio": "Tỷ lệ: {{val}}",
+        "chronic": "Dài hạn: {{val}}",
+        "empty": "Chưa đồng bộ dữ liệu từ thiết bị đeo cho ngày này.",
+        "skinTemp": "Nhiệt độ da",
+        "weekly": "theo tuần",
+        "low2": "(thấp nhất: {{val}})"
+    },
+    "sleepHealth": {
+        "hrvStatus": "Trạng thái HRV",
+        "hrv": "Biến thiên nhịp tim",
+        "hrvCurrent": "HRV hiện tại",
+        "hrvBaseline": "Khoảng cơ sở",
+        "hrvTrend": "Xu hướng HRV",
+        "hrvLow": "Thấp",
+        "hrvNormal": "Bình thường",
+        "hrvElevated": "Cao",
+        "spo2": "Độ bão hòa oxy trong máu",
+        "spo2Average": "SpO2 trung bình",
+        "spo2Minimum": "Thấp nhất",
+        "respiration": "Nhịp thở",
+        "respirationAverage": "Trung bình",
+        "respirationLowest": "Thấp nhất",
+        "respirationHighest": "Cao nhất",
+        "heartRate": "Nhịp tim",
+        "restingHeartRate": "Nhịp tim lúc nghỉ",
+        "avgHR": "TB",
+        "avgHRV": "TB",
+        "avgResp": "TB",
+        "avgSpO2": "Trung bình",
+        "baseline": "Mức cơ sở",
+        "hrvDisclaimer": "*Mức cơ sở tính từ dữ liệu của bạn (trung bình ± độ lệch chuẩn)",
+        "lowestResp": "Thấp nhất",
+        "lowestSpO2": "Thấp nhất",
+        "normalRHR": "Phạm vi bình thường ở người lớn: 60–100 nhịp/phút",
+        "normalRange": "Phạm vi bình thường: 12–20 lần thở/phút",
+        "pulseOx": "Độ bão hòa oxy (SpO2)",
+        "range": "Khoảng giá trị",
+        "dailyTrend": "Xu hướng",
+        "overnightSeries": "Dữ liệu trong đêm",
+        "overnightHrvSeriesDesc": "Dữ liệu HRV trong đêm theo khoảng 5 phút",
+        "spotTests": "Các lần đo tại chỗ",
+        "avg": "Trung bình: {{avg}} {{unit}}",
+        "min": "Thấp nhất: {{min}}",
+        "max": "Cao nhất: {{max}}"
+    },
+    "muscleHeatmap": {
+        "title": "Bản đồ nhiệt nhóm cơ",
+        "subtitle": "Số hiệp chính tác động lên các cơ mục tiêu trong khoảng ngày này",
+        "sets": "hiệp",
+        "fewer": "Ít hơn",
+        "more": "Nhiều hơn",
+        "tap": "Chọn một cơ",
+        "notOnFigure": "Không hiển thị trên hình",
+        "figure": "Hình cơ thể",
+        "male": "Nam",
+        "female": "Nữ"
+    },
+    "prProgressionChart": {
+        "title": "Tiến trình kỷ lục cá nhân",
+        "weightKg": "Mức tạ (kg)",
+        "reps": "Số lần lặp",
+        "estimated1RM": "1RM ước tính",
+        "maxWeight": "Mức tạ cao nhất",
+        "maxReps": "Số lần lặp nhiều nhất"
     }
 }
