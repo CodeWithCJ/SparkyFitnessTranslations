@@ -570,6 +570,11 @@
             "unlinked": "Entrenamientos desvinculados. Cada uno vuelve a contar sus propias calorías.",
             "unlinkError": "Error al desvincular los entrenamientos.",
             "loadError": "No se pudieron cargar los entrenamientos sincronizados."
+        },
+        "vo2Estimate": {
+            "include": "Usar en estimación de VO₂ máx",
+            "hint": "Desactiva esto para una carrera de competición, trail o con lectura errónea de frecuencia cardíaca. Se seguirá contando como carrera en todo lo demás.",
+            "saveError": "Error al actualizar la estimación de VO2 máx."
         }
     },
     "workoutPresetsManager": {
@@ -2431,6 +2436,15 @@
             },
             "aiCoaches": {
                 "description": "Entrenadores de IA que observan tu alimentación, entrenamiento y sueño, y te envían un mensaje breve cuando hay algo importante que decir. Configúralos en Ajustes → Bienestar → Entrenadores."
+            },
+            "oralCare": {
+                "description": "Registra el cepillado, hilo dental y demás, con un objetivo diario y racha."
+            },
+            "mindfulness": {
+                "description": "Registra sesiones de respiración y meditación, con guía de ritmo respiratorio y temporizador."
+            },
+            "bloodPressure": {
+                "description": "Registra lecturas de presión arterial y sigue la tendencia en tu Registro."
             }
         },
         "foodProviders": {
@@ -3584,7 +3598,8 @@
             "sleep": "Sueño",
             "mindfulness": "Mindfulness",
             "symptoms": "Síntomas",
-            "oralCare": "Cuidado bucal"
+            "oralCare": "Cuidado bucal",
+            "bloodPressure": "Presión arterial"
         },
         "bmr": "TMB (kcal)",
         "noRecentActivity": "No se encontró actividad reciente.",
@@ -6047,7 +6062,8 @@
             "todayTab": "Hoy",
             "adherenceDescriptionAfter": ".",
             "drPrescriber": "Dr. {{prescriber}}",
-            "schedulesAndDailyChecklistsFor": "Los horarios y las listas de verificación diarias de los medicamentos que no son GLP-1 están totalmente operativos. Gestiona las reglas de programación a continuación y registra las tomas diarias desde la pestaña <strong>Hoy</strong>."
+            "schedulesAndDailyChecklistsFor": "Los horarios y las listas de verificación diarias de los medicamentos que no son GLP-1 están totalmente operativos. Gestiona las reglas de programación a continuación y registra las tomas diarias desde la pestaña <strong>Hoy</strong>.",
+            "calculatedTotalDose": "Total por dosis: {{amount}} {{unit}}"
         },
         "schedule": {
             "heading": "Horarios y Recordatorios",
@@ -6087,7 +6103,9 @@
             "startDateRequired": "Fecha de inicio (Obligatorio)",
             "time": "Momento del día",
             "weekdays": "Seleccionar días",
-            "supplementDoseScalingEnergy": "Cada registro cuenta como {{dose}} porciones: {{dose}} x {{perDose}} {{unit}} = {{total}} {{unit}}."
+            "supplementDoseScalingEnergy": "Cada registro cuenta como {{dose}} porciones: {{dose}} x {{perDose}} {{unit}} = {{total}} {{unit}}.",
+            "editRule": "Editar regla",
+            "saveRule": "Guardar regla"
         },
         "subtype": {
             "all": "Todos",
@@ -6240,11 +6258,28 @@
         "scheduleManager": {
             "eGForPainFor": "ej., para el dolor, para el dolor de cabeza",
             "noScheduleRulesConfiguredYet": "Todavía no hay reglas de programación configuradas.",
-            "deleteScheduleRule": "Eliminar regla de programación"
+            "deleteScheduleRule": "Eliminar regla de programación",
+            "editScheduleRule": "Editar regla de horario"
         },
         "glp1Name": "GLP-1",
         "todayMedications": {
             "prn": "PRN"
+        },
+        "form": {
+            "scheduleAndFrequency": "Horario y tomas",
+            "scheduleHint": "Configura con qué frecuencia y a qué hora se toma este medicamento durante el día.",
+            "doseOverride": "Dosis",
+            "defaultDosePlaceholder": "{{dose}} (predeterminado)",
+            "addTimeSlot": "Añadir otra toma",
+            "timeSlotLabel": "Toma {{index}}"
+        },
+        "frequency": {
+            "onceDaily": "Una vez al día",
+            "bid": "2 veces al día (BID)",
+            "tid": "3 veces al día (TID)",
+            "qid": "4 veces al día (QID)",
+            "prn": "Según sea necesario",
+            "custom": "Personalizado"
         }
     },
     "layout": {
@@ -6643,7 +6678,8 @@
             "off": "DESACTIVADO",
             "calorieBuyback2": "Calorías compensadas: <span>{{addBurnedCalories}}</span>",
             "perDay": "{{unit}} / día"
-        }
+        },
+        "sexCycleHint": "Completar con Femenino también activa el seguimiento del ciclo. Puedes desactivarlo en Ajustes → Funciones."
     },
     "cycle": {
         "hub": "Centro de ciclo y embarazo",
@@ -9446,7 +9482,9 @@
             "couldNotAddSchedule": "No se pudo añadir el horario.",
             "scheduleAdded": "Horario añadido.",
             "couldNotDeleteSchedule": "No se pudo eliminar el horario.",
-            "scheduleDeleted": "Horario eliminado."
+            "scheduleDeleted": "Horario eliminado.",
+            "couldNotUpdateSchedule": "No se pudo actualizar el horario.",
+            "scheduleUpdated": "Horario actualizado."
         },
         "usePregnancy": {
             "failedToLoadAppointments": "Error al cargar las citas.",
@@ -9627,7 +9665,17 @@
             "supersetA": "SUPERSERIE A",
             "supersetB": "SUPERSERIE B",
             "supersetC": "SUPERSERIE C",
-            "supersetD": "SUPERSERIE D"
+            "supersetD": "SUPERSERIE D",
+            "deloadAfterMisses": "Fallos antes de descarga",
+            "deloadHint": "Cuántas sesiones seguidas pueden no alcanzar el objetivo (manteniendo el peso) antes de que la siguiente baje según el porcentaje de descarga. 0 descarga tras el primer fallo. Deja vacío para mantener el peso.",
+            "deloadPercent": "% de descarga",
+            "amrapBonus": "Bonificación AMRAP en repeticiones",
+            "amrapBonusHint": "Cuando la última serie efectiva es AMRAP y alcanza esta cantidad de repeticiones, el próximo incremento es la subida multiplicada por este factor.",
+            "amrapBonusMultiplier": "Multiplicador de incremento",
+            "deloadGuide": "Solo progresión de peso. Una sesión fallida mantiene el peso; cuando se fallen más sesiones seguidas de las permitidas, la siguiente baja el porcentaje de descarga (10% si se deja vacío), redondeado hacia abajo. Un éxito o cambio de peso reinicia la cuenta.",
+            "deloadGuideExample": "Ejemplos: 0 descarga tras el primer fallo; 3 y 10% (StrongLifts 5×5).",
+            "amrapBonusGuide": "Solo progresión de peso. Cuando la última serie efectiva es AMRAP y alcanza esta cantidad de repeticiones, el próximo incremento se multiplica (2× si se deja vacío).",
+            "amrapBonusGuideExample": "Ejemplo: 10 repeticiones, 2× (GreySkull LP duplica el salto tras 10+ repeticiones en la última serie)."
         },
         "workoutPlansManager": {
             "openMenu": "Abrir menú"
@@ -9876,7 +9924,10 @@
             "last30Days": "Últimos 30 días",
             "last90Days": "Últimos 90 días",
             "n6Months": "6 meses",
-            "n1Year": "1 año"
+            "n1Year": "1 año",
+            "n2Years": "2 años",
+            "n3Years": "3 años",
+            "n5Years": "5 años"
         },
         "dialog": {
             "closeWindow": "Cerrar ventana",
@@ -11987,7 +12038,89 @@
             }
         },
         "feedback": {
-            "helpful": "Esto ayudó"
+            "helpful": "Esto ayudó",
+            "notHelpful": "Esto no ayudó"
+        },
+        "knowledge": {
+            "title": "Lo que mis entrenadores saben",
+            "nothing": "Aún no hay nada guardado en Sobre mí.",
+            "avoids": "Evita: {{foods}}",
+            "likes": "Le gusta: {{foods}}",
+            "allergies": "Alergias: {{list}}",
+            "noCoaches": "No hay ningún entrenador activado.",
+            "muted": "Se dejó de mencionar: {{rule}}",
+            "unmute": "Volver a activar"
+        },
+        "questions": {
+            "answer": "Tu respuesta",
+            "low": "Bajo",
+            "high": "Alto",
+            "yes": "Sí",
+            "notYetButton": "Aún no",
+            "markedDone": "Marcado como completado.",
+            "notYet": "Anotado. Aún no hoy.",
+            "saved": "Guardado en tu registro.",
+            "energy": {
+                "ask": "¿Cómo está tu energía hoy?"
+            },
+            "mood": {
+                "ask": "¿Cómo está tu ánimo hoy?"
+            },
+            "focus": {
+                "ask": "¿Cómo está tu concentración hoy?"
+            },
+            "habit_done": {
+                "ask": "¿Hiciste tu hábito principal hoy?"
+            }
+        },
+        "checkInNow": {
+            "title": "Registrar ahora",
+            "tooltip": "Obliga a los entrenadores a revisar tu diario actual en vivo y evaluar las reglas de inmediato, en lugar de esperar al próximo registro programado.",
+            "button": "Registrar ahora",
+            "resetToday": "Restablecer el recuento de hoy",
+            "resetFailed": "No se pudo restablecer el recuento de hoy.",
+            "openChat": "Abrir chat",
+            "failed": "No se pudo realizar el registro.",
+            "last": "Último registro: {{when}}.",
+            "never": "Aún no se ha realizado ningún registro. Se ejecutan en tus horas programadas.",
+            "where": "Los mensajes aparecen en el botón del chat de Sparky, debajo del entrenador que los escribió.",
+            "reason": {
+                "paused": "Los entrenadores están en pausa.",
+                "no_coaches": "No hay ningún entrenador activado. Activa uno en la lista de abajo.",
+                "limit_reached": "Ya se ha alcanzado el límite de mensajes de hoy.",
+                "nothing_to_say": "Nada que decir por ahora: ninguna regla coincide con los datos de hoy o los entrenadores ya lo dijeron hoy."
+            }
         }
+    },
+    "bloodPressure": {
+        "addTitle": "Registrar lectura",
+        "editTitle": "Editar lectura",
+        "addDescription": "Registrado en el día seleccionado. mmHg.",
+        "actingOnBehalf": "Las lecturas solo se pueden registrar en tu propia cuenta.",
+        "systolic": "Sistólica",
+        "diastolic": "Diastólica",
+        "pulse": "Pulso (ppm)",
+        "pulseValue": "{{value}} ppm",
+        "time": "Hora",
+        "arm": "Brazo",
+        "position": "Posición",
+        "note": "Nota",
+        "notSet": "No establecido",
+        "save": "Guardar lectura",
+        "futureTime": "La hora no puede ser en el futuro.",
+        "syncedEditNote": "Esta lectura proviene de un dispositivo o app de salud. Sus valores y hora se mantienen según se midieron; puedes añadir brazo, posición, pulso y nota.",
+        "trendTitle": "Tendencia",
+        "disclaimer": "Solo para tu información, no es un diagnóstico. Consulta a un médico sobre tus lecturas.",
+        "lastDays": "Últimos {{count}} días",
+        "loadFailed": "No se pudieron cargar tus lecturas de presión arterial.",
+        "empty": "Aún no hay lecturas en este período.",
+        "average": "Promedio",
+        "morning": "Promedio matutino",
+        "evening": "Promedio nocturno",
+        "homeAverage": "Promedio en casa",
+        "readingCount": "{{count}} lecturas",
+        "homeAtOrAbove": "El promedio en casa durante {{count}} días (excluyendo el primer día) es igual o superior a 135/85.",
+        "homeBelow": "El promedio en casa durante {{count}} días (excluyendo el primer día) está por debajo de 135/85.",
+        "homeNeedsDays": "El promedio en casa requiere lecturas de al menos 5 días diferentes."
     }
 }
