@@ -2734,7 +2734,11 @@
             "invalidNumber": "Número no válido",
             "invalidNumberMessage": "Introduce valores numéricos válidos para la concentración y la dosis.",
             "updateFailed": "No se pudo actualizar el medicamento: {{error}}",
-            "createFailed": "No se pudo crear el medicamento: {{error}}"
+            "createFailed": "No se pudo crear el medicamento: {{error}}",
+            "scheduleAndFrequency": "Horario y tomas",
+            "scheduleHint": "Configura con qué frecuencia y a qué hora se toma este medicamento durante el día.",
+            "doseOverride": "Dosis",
+            "addTimeSlot": "Añadir otra toma"
         },
         "detail": {
             "deleteTitle": "Eliminar medicamento",
@@ -3243,6 +3247,14 @@
             "saved": "Dosis actualizada",
             "saveFailed": "Error al guardar: {{error}}",
             "site": "Zona de inyección"
+        },
+        "frequency": {
+            "onceDaily": "Una vez al día",
+            "bid": "2 veces al día (BID)",
+            "tid": "3 veces al día (TID)",
+            "qid": "4 veces al día (QID)",
+            "prn": "Según sea necesario",
+            "custom": "Personalizado"
         }
     },
     "pregnancy": {
@@ -11516,7 +11528,61 @@
             "notHelpful": "Esto no ayudó"
         },
         "knowledge": {
-            "title": "Lo que mis entrenadores saben"
+            "title": "Lo que mis entrenadores saben",
+            "nothing": "Aún no hay nada guardado en Sobre mí.",
+            "avoids": "Evita: {{foods}}",
+            "likes": "Le gusta: {{foods}}",
+            "allergies": "Alergias: {{list}}",
+            "noCoaches": "No hay ningún entrenador activado.",
+            "muted": "Se dejó de mencionar: {{rule}}",
+            "unmute": "Volver a activar"
+        },
+        "questions": {
+            "answer": "Tu respuesta",
+            "low": "Bajo",
+            "high": "Alto",
+            "yes": "Sí",
+            "notYetButton": "Aún no",
+            "markedDone": "Marcado como completado.",
+            "notYet": "Anotado. Aún no hoy.",
+            "saved": "Guardado en tu registro.",
+            "energy": {
+                "ask": "¿Cómo está tu energía hoy?"
+            },
+            "mood": {
+                "ask": "¿Cómo está tu ánimo hoy?"
+            },
+            "focus": {
+                "ask": "¿Cómo está tu concentración hoy?"
+            },
+            "habit_done": {
+                "ask": "¿Hiciste tu hábito principal hoy?"
+            }
+        },
+        "checkInNow": {
+            "title": "Registrar ahora",
+            "button": "Registrar ahora",
+            "openChat": "Abrir chat",
+            "last": "Último registro: {{when}}.",
+            "never": "Aún no se ha realizado ningún registro. Se ejecutan en tus horas programadas."
         }
+    },
+    "bloodPressure": {
+        "systolic": "Sistólica",
+        "diastolic": "Diastólica",
+        "pulse": "Pulso (ppm)",
+        "pulseValue": "{{value}} ppm",
+        "time": "Hora",
+        "arm": "Brazo",
+        "position": "Posición",
+        "note": "Nota",
+        "syncedEditNote": "Esta lectura proviene de un dispositivo o app de salud. Sus valores y hora se mantienen según se midieron; puedes añadir brazo, posición, pulso y nota.",
+        "disclaimer": "Solo para tu información, no es un diagnóstico. Consulta a un médico sobre tus lecturas.",
+        "loadFailed": "No se pudieron cargar tus lecturas de presión arterial.",
+        "average": "Promedio",
+        "morning": "Promedio matutino",
+        "evening": "Promedio nocturno",
+        "homeAverage": "Promedio en casa",
+        "homeNeedsDays": "El promedio en casa requiere lecturas de al menos 5 días diferentes."
     }
 }
