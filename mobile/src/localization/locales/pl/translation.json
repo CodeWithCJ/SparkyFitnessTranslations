@@ -893,7 +893,9 @@
             "trainingCalendar": "Kalendarz treningów",
             "trainingCalendarSubtitle": "Zaplanowane i ukończone treningi oraz obciążenie treningowe wg sportu",
             "challenges": "Wyzwania",
-            "challengesSubtitle": "Rankingi grupowe ze znajomymi i rodziną"
+            "challengesSubtitle": "Rankingi grupowe ze znajomymi i rodziną",
+            "bloodPressure": "Ciśnienie krwi",
+            "bloodPressureSubtitle": "Pomiary, średnie i trend"
         },
         "duplicateExercise": "Zduplikuj ćwiczenie",
         "symptomLog": "Zapis objawu",
@@ -954,7 +956,10 @@
         "treadmillSettings": "Bieżnia i krok",
         "trainingCalendar": "Kalendarz treningów",
         "features": "Funkcje",
-        "offlineSettings": "Offline"
+        "offlineSettings": "Offline",
+        "bloodPressure": "Ciśnienie krwi",
+        "bloodPressureAdd": "Dodaj pomiar",
+        "bloodPressureEdit": "Edytuj pomiar"
     },
     "healthMetrics": {
         "steps": "Kroki",
@@ -6342,7 +6347,15 @@
         "startDate": "Data",
         "startDateA11y": "Data rozpoczęcia, {{date}}",
         "startTime": "Czas",
-        "startTimeA11y": "Czas rozpoczęcia, {{time}}"
+        "startTimeA11y": "Czas rozpoczęcia, {{time}}",
+        "yourSymptoms": "Twoje objawy",
+        "hide": "Ukryj",
+        "hideA11y": "Ukryj {{name}}",
+        "show": "Pokaż",
+        "showA11y": "Pokaż {{name}}",
+        "hiddenSection": "Ukryte",
+        "pickedUnavailable": "Ten objaw nie jest już dostępny. Wybierz inny.",
+        "definitionsNotLoaded": "Ładowanie Twoich objawów jeszcze się nie zakończyło. Spróbuj ponownie za chwilę."
     },
     "waterIntake": {
         "updateFailed": "Błąd",
@@ -11531,6 +11544,14 @@
         "oralCare": {
             "title": "Higiena jamy ustnej",
             "description": "Rejestruj szczotkowanie, nitkowanie i pozostałe czynności, z dziennym celem i serią dni. Gdy funkcja jest wyłączona, przypomnienia o szczotkowaniu zatrzymują się i wracają po ponownym włączeniu."
+        },
+        "mindfulness": {
+            "title": "Uważność",
+            "description": "Rejestruj sesje oddechowe i medytacji z przewodnikiem oddechu i minutnikiem medytacji."
+        },
+        "bloodPressure": {
+            "title": "Ciśnienie krwi",
+            "description": "Rejestruj pomiary ciśnienia krwi i śledź trend."
         }
     },
     "offline": {
@@ -12307,5 +12328,75 @@
         "zoomHint": "Uszczypnij, aby powiększyć · dotknij dwukrotnie, aby zresetować",
         "pause": "Wstrzymaj",
         "play": "Odtwórz"
+    },
+    "bloodPressure": {
+        "systolic": "Skurczowe",
+        "diastolic": "Rozkurczowe",
+        "pulse": "Tętno (bpm)",
+        "pulseValue": "{{value}} bpm",
+        "time": "Godzina",
+        "arm": "Ramię",
+        "position": "Pozycja",
+        "note": "Notatka",
+        "syncedEditNote": "Ten pomiar pochodzi z urządzenia lub aplikacji zdrowotnej. Jego wartości i godzina pozostają bez zmian; możesz dodać ramię, pozycję, tętno i notatkę.",
+        "disclaimer": "Wyłącznie informacyjnie, to nie jest diagnoza. Omów swoje wyniki z lekarzem.",
+        "loadFailed": "Nie udało się wczytać pomiarów ciśnienia krwi.",
+        "average": "Średnia",
+        "morning": "Średnia poranna",
+        "evening": "Średnia wieczorna",
+        "homeAverage": "Średnia domowa",
+        "homeNeedsDays": "Średnia domowa wymaga pomiarów z co najmniej 5 różnych dni.",
+        "deleteTitle": "Usunąć ten pomiar?",
+        "categories": {
+            "normal": "Prawidłowe",
+            "elevated": "Podwyższone",
+            "stage1": "Stopień 1",
+            "stage2": "Stopień 2",
+            "severe": "Ciężkie"
+        },
+        "arms": {
+            "left": "Lewe ramię",
+            "right": "Prawe ramię"
+        },
+        "positions": {
+            "sitting": "Siedząca",
+            "standing": "Stojąca",
+            "lying": "Leżąca",
+            "reclining": "Półleżąca"
+        },
+        "add": "Dodaj pomiar",
+        "latest": "Ostatni",
+        "readingCount_one": "{{count}} pomiar",
+        "readingCount_few": "{{count}} pomiary",
+        "readingCount_many": "{{count}} pomiarów",
+        "lastDays_one": "{{count}} dzień",
+        "lastDays_few": "{{count}} dni",
+        "lastDays_many": "{{count}} dni",
+        "empty": "Brak pomiarów w tym okresie. Dodaj pierwszy, aby zacząć śledzić ciśnienie krwi.",
+        "chartEmpty": "Brak pomiarów",
+        "homeAtOrAbove_one": "Średnia domowa z {{count}} dnia (bez pierwszego dnia) wynosi co najmniej 135/85.",
+        "homeAtOrAbove_few": "Średnia domowa z {{count}} dni (bez pierwszego dnia) wynosi co najmniej 135/85.",
+        "homeAtOrAbove_many": "Średnia domowa z {{count}} dni (bez pierwszego dnia) wynosi co najmniej 135/85.",
+        "homeBelow_one": "Średnia domowa z {{count}} dnia (bez pierwszego dnia) jest poniżej 135/85.",
+        "homeBelow_few": "Średnia domowa z {{count}} dni (bez pierwszego dnia) jest poniżej 135/85.",
+        "homeBelow_many": "Średnia domowa z {{count}} dni (bez pierwszego dnia) jest poniżej 135/85.",
+        "hint": "Stuknij pomiar, aby go edytować. Pomiary z urządzenia lub aplikacji zdrowotnej zachowują swoje wartości i godzinę, a Ty możesz dodać ramię, pozycję, tętno i notatkę. Naciśnij i przytrzymaj pomiar, aby go usunąć.",
+        "deleteMessage": "Pomiar pochodzący z urządzenia może wrócić przy następnej synchronizacji.",
+        "deleteFailed": "Nie udało się usunąć pomiaru",
+        "saveFailed": "Nie udało się zapisać pomiaru",
+        "duplicate": "Pomiar o tej samej godzinie już istnieje",
+        "optional": "Opcjonalne",
+        "date": "Data",
+        "valuesInvalid": "Wpisz liczby całkowite w mmHg, przy czym wartość skurczowa musi być większa niż rozkurczowa.",
+        "pulseInvalid": "Wpisz tętno z zakresu od 20 do 300.",
+        "dateFuture": "Data nie może być w przyszłości.",
+        "timeFuture": "Godzina nie może być w przyszłości.",
+        "notePlaceholder": "Dodaj notatkę (opcjonalnie)",
+        "unit": "mmHg"
+    },
+    "vo2Estimate": {
+        "include": "Uwzględnij w szacowaniu VO2 max",
+        "hint": "Wyłącz dla zawodów, biegu terenowego lub biegu z błędnym odczytem tętna. Nadal będzie liczony jako bieg wszędzie indziej.",
+        "saveFailed": "Nie udało się zaktualizować szacowania VO2 max"
     }
 }
