@@ -2854,9 +2854,9 @@
             "setTypes": "Tipos de serie de {{name}} cambiados.",
             "superset": "Superserie de {{name}} cambiada.",
             "order": "Orden de ejercicios cambiado.",
-            "sets_one": "{{nombre}} {{cantidad}} juego, era {{antes}}.",
-            "sets_many": "{{nombre}} {{cantidad}} juegos, era {{antes}}.",
-            "sets_other": "{{nombre}} {{cantidad}} juegos, era {{antes}}."
+            "sets_one": "{{name}} {{count}} juego, era {{before}}.",
+            "sets_many": "{{name}} {{count}} juegos, era {{before}}.",
+            "sets_other": "{{name}} {{count}} juegos, era {{before}}."
         },
         "effort": {
             "easy": "Fácil",
@@ -11742,14 +11742,20 @@
                 "travel": "De viaje",
                 "injury": "Lesión",
                 "other": "Otro"
-            }
+            },
+            "days_one": "{{count}} día",
+            "days_many": "{{count}} días",
+            "days_other": "{{count}} días"
         },
         "list": {
             "title": "Tus entrenadores",
             "cost": "Los entrenadores solo usan tu proveedor de IA cuando coincide una regla. Sin uno, recibirás un mensaje fijo breve en su lugar.",
             "create": "Crea tu propio entrenador",
             "limit": "Has alcanzado el límite de {{count}} entrenadores propios.",
-            "aiDecides": "La IA decide cuándo interviene."
+            "aiDecides": "La IA decide cuándo interviene.",
+            "customRules_one": "{{count}} regla",
+            "customRules_many": "{{count}} reglas",
+            "customRules_other": "{{count}} reglas"
         },
         "preview": {
             "button": "¿Intervendría en este momento?",
@@ -11761,7 +11767,10 @@
         "thread": {
             "sparky": "Sparky",
             "label": "Chatear con",
-            "readOnly": "Añade un proveedor de IA en Ajustes para responder a tus entrenadores."
+            "readOnly": "Añade un proveedor de IA en Ajustes para responder a tus entrenadores.",
+            "unread_one": "{{count}} sin leer",
+            "unread_many": "{{count}} sin leer",
+            "unread_other": "{{count}} sin leer"
         },
         "names": {
             "recovery": "Recuperación",
@@ -12087,7 +12096,19 @@
         "dateFuture": "La fecha no puede ser futura.",
         "timeFuture": "La hora no puede ser futura.",
         "notePlaceholder": "Añade una nota (opcional)",
-        "unit": "mmHg"
+        "unit": "mmHg",
+        "readingCount_one": "{{count}} lectura",
+        "readingCount_many": "{{count}} lecturas",
+        "readingCount_other": "{{count}} lecturas",
+        "lastDays_one": "{{count}} día",
+        "lastDays_many": "{{count}} días",
+        "lastDays_other": "{{count}} días",
+        "homeAtOrAbove_one": "La media en casa en el último {{count}} día (sin contar el primer día) es igual o superior a 135/85.",
+        "homeAtOrAbove_many": "La media en casa en los últimos {{count}} días (sin contar el primer día) es igual o superior a 135/85.",
+        "homeAtOrAbove_other": "La media en casa en los últimos {{count}} días (sin contar el primer día) es igual o superior a 135/85.",
+        "homeBelow_one": "La media en casa en el último {{count}} día (sin contar el primer día) es inferior a 135/85.",
+        "homeBelow_many": "La media en casa en los últimos {{count}} días (sin contar el primer día) es inferior a 135/85.",
+        "homeBelow_other": "La media en casa en los últimos {{count}} días (sin contar el primer día) es inferior a 135/85."
     },
     "copyFromYesterday": {
         "title": "Copiar de ayer",
@@ -12198,7 +12219,10 @@
             "startsTomorrow": "Empieza mañana",
             "daysLeft_one": "Quedan {{count}} día",
             "daysLeft_many": "Quedan {{count}} días",
-            "daysLeft_other": "Quedan {{count}} días"
+            "daysLeft_other": "Quedan {{count}} días",
+            "startsIn_one": "Empieza dentro de {{count}} día",
+            "startsIn_many": "Empieza dentro de {{count}} días",
+            "startsIn_other": "Empieza dentro de {{count}} días"
         },
         "target": "Objetivo: {{target}}",
         "title": "Desafíos",
@@ -12211,7 +12235,10 @@
             "miles": "{{value}} mi",
             "minutes": "{{value}} min",
             "points": "{{value}} pts",
-            "steps": "{{value}} pasos"
+            "steps": "{{value}} pasos",
+            "workoutDays_one": "{{count}} día",
+            "workoutDays_many": "{{count}} días",
+            "workoutDays_other": "{{count}} días"
         },
         "youHost": "Tú organizas",
         "memberCount_one": "{{count}} miembro",
