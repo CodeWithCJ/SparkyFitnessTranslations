@@ -147,7 +147,8 @@
     "chat": {
         "toolCategories": {
             "exercise": "Bài tập",
-            "goals": "Mục tiêu"
+            "goals": "Mục tiêu",
+            "medications": "Thuốc"
         },
         "outsideSource": {
             "cancel": "Hủy",
@@ -170,14 +171,18 @@
     "medications": {
         "common": {
             "saving": "Đang lưu…",
-            "save": "Lưu"
+            "save": "Lưu",
+            "clear": "Xóa",
+            "inactive": "Không hoạt động"
         },
         "reports": {
             "chartWeight": "Cân nặng",
-            "chartEnergy": "Năng lượng"
+            "chartEnergy": "Năng lượng",
+            "symptomsColumn": "Triệu chứng"
         },
         "locations": {
-            "back": "Quay lại"
+            "back": "Quay lại",
+            "chest": "Cơ ngực"
         },
         "checkin": {
             "metric": {
@@ -188,29 +193,113 @@
             "macroLabel_calories": "Calo",
             "macroLabel_protein": "Chất đạm",
             "macroLabel_fat": "Chất béo",
-            "createAndAddShort": "Thêm"
+            "createAndAddShort": "Thêm",
+            "todayTab": "Hôm nay"
         },
         "calendar": {
             "allEntries": "Tất cả"
+        },
+        "tabs": {
+            "log": "Ghi chép",
+            "symptoms": "Triệu chứng"
+        },
+        "symptoms": {
+            "clear": "Xóa"
+        },
+        "glp1": {
+            "statusDone": "Xong"
+        },
+        "subtype": {
+            "all": "Tất cả"
+        },
+        "print": {
+            "date": "Ngày",
+            "notSet": "Chưa thiết lập"
         }
     },
     "nav": {
         "diary": "Nhật ký",
         "reports": "Báo cáo",
         "goals": "Mục tiêu",
-        "settings": "Cài đặt"
+        "settings": "Cài đặt",
+        "checkin": "Theo dõi hằng ngày",
+        "foods": "Thực phẩm",
+        "admin": "Quản trị",
+        "cycle": "Chu kỳ",
+        "pregnancy": "Thai kỳ",
+        "medications": "Thuốc",
+        "foodLog": "Nhật ký ăn uống",
+        "wellness": "Sức khỏe",
+        "symptoms": "Triệu chứng",
+        "sparkyFitnessV": "SparkyFitness v{{version}}",
+        "labs": "Kết quả xét nghiệm",
+        "challenges": "Thử thách"
     },
     "nutrition": {
         "calories": "Calo",
         "protein": "Chất đạm",
         "carbohydrates": "Carbohydrate",
-        "fat": "Chất béo"
+        "fat": "Chất béo",
+        "sodium": "Natri",
+        "potassium": "Kali",
+        "sugars": "Đường",
+        "calcium": "Canxi",
+        "iron": "Sắt",
+        "alcohol": "Cồn"
     },
     "calculationSettings": {
-        "calories": "Calo"
+        "calories": "Calo",
+        "showNetCarbs": "Hiển thị carb thuần (carb trừ chất xơ)",
+        "showNetCarbsHint": "Khi bật, phần tổng hợp carbohydrate hiển thị tổng lượng carb sau khi trừ chất xơ.",
+        "bmrAlgorithm": "Công thức tính BMR",
+        "bmrAlgorithmHint": "Chọn công thức tính mức chuyển hóa cơ bản của bạn.",
+        "bodyFatAlgorithm": "Công thức tính mỡ cơ thể",
+        "bodyFatAlgorithmHint": "Chọn công thức ước tính tỷ lệ mỡ cơ thể từ các số đo.",
+        "energyUnitHint": "Chọn đơn vị hiển thị năng lượng, ví dụ calo hoặc kilôjun.",
+        "energyUnitLabel": "Đơn vị năng lượng",
+        "energyUnitSaveError": "Lỗi",
+        "energyUnitSaveErrorDesc": "Không cập nhật được đơn vị năng lượng.",
+        "energyUnitSaveSuccess": "Thành công",
+        "energyUnitSaveSuccessDesc": "Đã cập nhật đơn vị năng lượng.",
+        "includeBmrInNetCalories": "Tính BMR vào lượng calo thuần",
+        "includeBmrInNetCaloriesHint": "Khi bật, hệ thống sẽ trừ BMR khỏi tổng lượng calo thuần hằng ngày.",
+        "joules": "Jun",
+        "saveError": "Lỗi",
+        "saveErrorDesc": "Không lưu được cài đặt tính toán.",
+        "saveSuccess": "Thành công",
+        "saveSuccessDesc": "Đã lưu cài đặt tính toán!",
+        "selectBmrAlgorithm": "Chọn công thức tính BMR",
+        "selectBodyFatAlgorithm": "Chọn công thức tính mỡ cơ thể",
+        "selectEnergyUnitPlaceholder": "Chọn đơn vị năng lượng",
+        "useExternalBmr": "Dùng BMR đo được từ nhật ký hoặc thiết bị đồng bộ",
+        "useExternalBmrHint": "Tính năng mặc định tắt và hệ thống dùng công thức bạn đã chọn. Khi bật, BMR bạn ghi hoặc đồng bộ từ cân thông minh hay dịch vụ sức khỏe sẽ thay thế giá trị tính bằng công thức trong ngày đó nếu phù hợp với thể trạng của bạn. Một số thiết bị báo BMR dưới dạng tổng tích lũy trong ngày thay vì tốc độ chuyển hóa, vì vậy bạn cần chủ động bật tính năng này.",
+        "adjustMacrosWithExercise": "Điều chỉnh mục tiêu chất đa lượng theo tỷ lệ khi tập luyện",
+        "adjustMacrosWithExerciseHint": "Khi tập luyện làm tăng hạn mức calo hằng ngày, mục tiêu chất đạm, carbohydrate và chất béo sẽ tăng theo tỷ lệ đã lưu và theo cài đặt cộng lại calo tập luyện. Mục tiêu nhập theo gam được giữ nguyên. Thay đổi áp dụng từ hôm nay."
     },
     "aboutDialog": {
-        "close": "Đóng"
+        "close": "Đóng",
+        "title": "Giới thiệu về SparkyFitness",
+        "description1": "SparkyFitness dành cho cả gia đình và có AI hỗ trợ. Cùng nhau theo dõi ăn uống, tập luyện, lượng nước uống và sức khỏe.",
+        "applicationVersion": "Phiên bản ứng dụng: ",
+        "joinDiscord": "Tham gia cộng đồng của chúng tôi trên Discord: ",
+        "moreInfoVisit": "Để biết thêm thông tin, hãy truy cập ",
+        "githubRepo": "kho mã nguồn GitHub",
+        "technologiesUsed": "Công nghệ sử dụng:",
+        "frontend": "Giao diện web:",
+        "backend": "Máy chủ:",
+        "externalApis": "API bên ngoài:",
+        "wgerApi": "API Wger (dữ liệu bài tập)",
+        "foodDataApis": "API dữ liệu thực phẩm:",
+        "nutritionixApi": "API Nutritionix",
+        "fatsecretApi": "API FatSecret",
+        "openFoodFactsApi": "API Open Food Facts",
+        "gotIt": "Đã hiểu",
+        "swissFoodApi": "API Cơ sở dữ liệu thành phần thực phẩm Thụy Sĩ",
+        "usdaApi": "API Cơ sở dữ liệu thực phẩm USDA",
+        "canadianNutrientFileApi": "Cơ sở dữ liệu dinh dưỡng Canada (Bộ Y tế Canada)",
+        "applicationVersion2": "Phiên bản ứng dụng: <strong>{{version}}</strong>",
+        "joinOurCommunityOnDiscord": "Tham gia cộng đồng của chúng tôi trên Discord: <link>discord.gg/vcnMT5cPEA</link>",
+        "forMoreInformationVisitThe": "Để biết thêm thông tin, hãy truy cập <link>kho mã nguồn GitHub</link>."
     },
     "exercise": {
         "calorieLink": {
@@ -223,48 +312,118 @@
         "databaseManager": {
             "energy": "Năng lượng",
             "cancel": "Hủy",
-            "delete": "Xóa"
+            "delete": "Xóa",
+            "allOwnershipPlaceholder": "Tất cả",
+            "allOwnershipItem": "Tất cả",
+            "details": "Chi tiết"
         },
         "importHistoryCSV": {
             "table": {
-                "exercise": "Bài tập"
-            }
+                "exercise": "Bài tập",
+                "date": "Ngày"
+            },
+            "fileTooLarge": "Tệp đã chọn quá lớn. Hãy tải lên tệp nhỏ hơn 25 MB.",
+            "pasteFirst": "Hãy dán dữ liệu CSV trước.",
+            "pastePlaceholder": "Hoặc dán nội dung CSV vào đây...",
+            "parseText": "Đọc dữ liệu đã dán",
+            "clearData": "Xóa dữ liệu",
+            "downloadTemplate": "Tải tệp mẫu",
+            "emptyFile": "Tệp đã chọn không có nội dung."
         },
         "exerciseSearch": {
             "add": "Thêm"
         },
         "logExerciseEntryDialog": {
-            "cancel": "Hủy"
+            "cancel": "Hủy",
+            "saving": "Đang lưu..."
         },
         "workoutPlaybackDialog": {
-            "closeKeepDraft": "Đóng"
+            "closeKeepDraft": "Đóng",
+            "finishing": "Đang lưu..."
         },
         "workoutPlaybackPage": {
             "columnWeight": "Cân nặng"
         },
         "workoutFinishSummary": {
-            "calories": "Calo"
+            "calories": "Calo",
+            "done": "Xong"
+        },
+        "addExerciseDialog": {
+            "sourceLabel": "Nguồn"
+        },
+        "workoutPresetSelector": {
+            "ownership": {
+                "all": "Tất cả"
+            }
+        },
+        "exerciseImportCSV": {
+            "addRow": "Thêm dòng",
+            "uploadCSV": "Tải tệp CSV lên",
+            "downloadTemplate": "Tải tệp mẫu",
+            "clearData": "Xóa dữ liệu",
+            "loadedRecords": "Đã tải {{count}} bản ghi.",
+            "actions": "Thao tác",
+            "deleteRow": "Xóa dòng",
+            "importing": "Đang nhập...",
+            "importError": "Lỗi nhập dữ liệu",
+            "emptyFile": "Tệp đã chọn không có nội dung.",
+            "invalidCSVFormat": "Định dạng CSV không hợp lệ",
+            "noDataFound": "Không tìm thấy dữ liệu",
+            "noDataFoundDescription": "Tệp CSV có tiêu đề cột nhưng không có dòng dữ liệu.",
+            "validationError": "Lỗi kiểm tra dữ liệu",
+            "nameEmptyError": "Trường 'name' không được để trống.",
+            "reparsePending": "Vui lòng chờ",
+            "reparsePendingDescription": "Hệ thống vẫn đang xử lý thay đổi định dạng. Hãy thử lại sau giây lát.",
+            "fileTooLarge": "Tệp đã chọn quá lớn. Hãy tải lên tệp nhỏ hơn 25 MB."
+        },
+        "importFit": {
+            "importing": "Đang nhập...",
+            "dateColumn": "Ngày",
+            "detailsColumn": "Chi tiết"
+        },
+        "alternatives": {
+            "retry": "Thử lại"
         }
     },
     "exerciseCard": {
         "title": "Bài tập",
         "caloriesUnit": "Calo",
-        "weightLabel": "Cân nặng"
+        "weightLabel": "Cân nặng",
+        "saveChanges": "Lưu thay đổi"
     },
     "settings": {
         "preferences": {
-            "items": "{{count}} mục"
+            "items": "{{count}} mục",
+            "energyUnit": "Đơn vị năng lượng",
+            "successTitle": "Thành công",
+            "sunday": "Chủ nhật",
+            "monday": "Thứ Hai",
+            "tuesday": "Thứ Ba",
+            "wednesday": "Thứ Tư",
+            "thursday": "Thứ Năm",
+            "friday": "Thứ Sáu",
+            "saturday": "Thứ Bảy"
         },
         "aiService": {
             "globalSettings": {
                 "cancel": "Hủy",
                 "edit": "Chỉnh sửa",
-                "delete": "Xóa"
+                "delete": "Xóa",
+                "saveChanges": "Lưu thay đổi",
+                "error": "Lỗi",
+                "success": "Thành công"
             },
             "userSettings": {
                 "cancel": "Hủy",
                 "edit": "Chỉnh sửa",
-                "delete": "Xóa"
+                "delete": "Xóa",
+                "saveChanges": "Lưu thay đổi",
+                "active": "Đang hoạt động",
+                "error": "Lỗi",
+                "success": "Thành công"
+            },
+            "test": {
+                "successTitle": "Thành công"
             }
         },
         "waterContainerManager": {
@@ -272,16 +431,57 @@
         },
         "heartRateZones": {
             "save": "Lưu"
+        },
+        "profileInformation": {
+            "pickADate": "Chọn ngày",
+            "other": "Khác",
+            "saving": "Đang lưu..."
+        },
+        "cycle": {
+            "successTitle": "Thành công",
+            "errorTitle": "Lỗi"
+        },
+        "familyAccess": {
+            "statusInactive": "Không hoạt động",
+            "statusActive": "Đang hoạt động"
+        },
+        "cnf": {
+            "sourceLabel": "Nguồn"
+        },
+        "tabs": {
+            "wellness": "Sức khỏe"
+        },
+        "mcpServer": {
+            "details": "Chi tiết"
+        },
+        "calorieCycling": {
+            "today": "Hôm nay"
         }
     },
     "admin": {
         "oidcSettings": {
             "cancel": "Hủy",
-            "save": "Lưu"
+            "save": "Lưu",
+            "active": "Đang hoạt động",
+            "actions": "Thao tác",
+            "error": "Lỗi"
         },
         "userManagement": {
             "email": "Email",
-            "deleteUser": "Xóa"
+            "deleteUser": "Xóa",
+            "admin": "Quản trị",
+            "active": "Đang hoạt động",
+            "actions": "Thao tác"
+        },
+        "authenticationSettings": {
+            "error": "Lỗi",
+            "errorLoadingSettings": "Lỗi"
+        },
+        "backupSettings": {
+            "error": "Lỗi"
+        },
+        "challenges": {
+            "title": "Thử thách"
         }
     },
     "goals": {
@@ -289,7 +489,15 @@
             "calories": "Calo",
             "edit": "Chỉnh sửa",
             "delete": "Xóa",
-            "exercise": "Bài tập"
+            "exercise": "Bài tập",
+            "saving": "Đang lưu...",
+            "active": "Đang hoạt động",
+            "pickADate": "Chọn ngày",
+            "yes": "Có",
+            "no": "Không",
+            "goalWeightClear": "Xóa",
+            "error": "Lỗi",
+            "success": "Thành công"
         }
     },
     "common": {
@@ -316,7 +524,32 @@
         "yes": "Có",
         "no": "Không",
         "date": "Ngày",
-        "loading": "Đang tải..."
+        "loading": "Đang tải...",
+        "today": "Hôm nay",
+        "yesterday": "Hôm qua",
+        "tomorrow": "Ngày mai",
+        "source": "Nguồn",
+        "saving": "Đang lưu...",
+        "saveChanges": "Lưu thay đổi",
+        "active": "Đang hoạt động",
+        "pickADate": "Chọn ngày",
+        "pickTime": "Chọn giờ",
+        "pickDateTime": "Chọn ngày và giờ",
+        "monday": "Thứ Hai",
+        "tuesday": "Thứ Ba",
+        "wednesday": "Thứ Tư",
+        "thursday": "Thứ Năm",
+        "friday": "Thứ Sáu",
+        "saturday": "Thứ Bảy",
+        "sunday": "Chủ nhật",
+        "indefinite": "Không thời hạn",
+        "errorOccurred": "Đã xảy ra lỗi",
+        "confirm": "Xác nhận",
+        "notApplicable": "Không áp dụng",
+        "totalSets": "Tổng số hiệp",
+        "actions": "Thao tác",
+        "advanced": "Nâng cao",
+        "avgHrUnit": "Nhịp tim TB"
     },
     "diary": {
         "bloodAlcohol": {
@@ -331,7 +564,17 @@
         },
         "editExerciseEntryDialog": {
             "steps": "Số bước",
-            "exercise": "Bài tập"
+            "exercise": "Bài tập",
+            "clear": "Xóa"
+        },
+        "widgets": {
+            "done": "Xong"
+        },
+        "logExerciseEntryDialog": {
+            "clear": "Xóa"
+        },
+        "workoutPlaybackSummary": {
+            "clear": "Xóa"
         }
     },
     "checkIn": {
@@ -343,13 +586,18 @@
         },
         "exercise": "Bài tập",
         "tabs": {
-            "sleep": "Giấc ngủ"
-        }
+            "sleep": "Giấc ngủ",
+            "symptoms": "Triệu chứng",
+            "oralCare": "Chăm sóc răng miệng"
+        },
+        "neck": "Cơ cổ",
+        "saving": "Đang lưu..."
     },
     "mindfulness": {
         "actions": {
             "cancel": "Hủy",
-            "log": "Ghi chép"
+            "log": "Ghi chép",
+            "saving": "Đang lưu..."
         },
         "deleteDialog": {
             "confirm": "Xóa"
@@ -365,33 +613,42 @@
         "cancel": "Hủy",
         "save": "Lưu",
         "edit": "Chỉnh sửa",
-        "delete": "Xóa"
+        "delete": "Xóa",
+        "error": "Lỗi"
     },
     "foodDatabaseManager": {
         "cancel": "Hủy",
-        "delete": "Xóa"
+        "delete": "Xóa",
+        "all": "Tất cả"
     },
     "mealManagement": {
-        "delete": "Xóa"
+        "delete": "Xóa",
+        "all": "Tất cả"
     },
     "workoutPresetForm": {
-        "weightLabel": "Cân nặng"
+        "weightLabel": "Cân nặng",
+        "validationErrorTitle": "Lỗi kiểm tra dữ liệu"
     },
     "addWorkoutPlanDialog": {
         "cancelButton": "Hủy",
-        "exerciseSingular": "Bài tập"
+        "exerciseSingular": "Bài tập",
+        "validationErrorTitle": "Lỗi kiểm tra dữ liệu",
+        "errorToastTitle": "Lỗi"
     },
     "reports": {
         "sleepTab": "Giấc ngủ",
         "foodDiaryExportHeaders": {
             "food": "Thực phẩm",
-            "calories": "Calo"
+            "calories": "Calo",
+            "date": "Ngày"
         },
         "bodyMeasurementsExportHeaders": {
-            "steps": "Số bước"
+            "steps": "Số bước",
+            "date": "Ngày"
         },
         "activityReportLapTable": {
-            "calories": "Calo"
+            "calories": "Calo",
+            "avgHR": "Nhịp tim TB"
         },
         "activityReport": {
             "calories": "Calo",
@@ -401,27 +658,56 @@
         "glucose": {
             "layerMeal": "Thực phẩm",
             "layerExercise": "Bài tập",
-            "layerSleep": "Giấc ngủ"
-        }
+            "layerSleep": "Giấc ngủ",
+            "source": "Nguồn",
+            "layerMedication": "Thuốc",
+            "layerAlcohol": "Cồn"
+        },
+        "errorToastTitle": "Lỗi",
+        "exerciseEntriesExportHeaders": {
+            "date": "Ngày"
+        },
+        "customMeasurementsExportHeaders": {
+            "date": "Ngày"
+        },
+        "medicationsTab": "Thuốc",
+        "notApplicable": "Không áp dụng",
+        "neck": "Cơ cổ",
+        "symptomsTab": "Triệu chứng",
+        "oralCareTab": "Chăm sóc răng miệng"
     },
     "exerciseReportsDashboard": {
         "workout": "Buổi tập",
-        "weight": "Cân nặng"
+        "weight": "Cân nặng",
+        "neck": "Cơ cổ"
     },
     "reportsTables": {
         "exercise": "Bài tập",
         "weight": "Cân nặng",
         "steps": "Số bước",
-        "food": "Thực phẩm"
+        "food": "Thực phẩm",
+        "date": "Ngày",
+        "neck": "Cơ cổ"
     },
     "nutritionCharts": {
         "calories": "Calo",
         "protein": "Chất đạm",
         "carbs": "Carbohydrate",
-        "fat": "Chất béo"
+        "fat": "Chất béo",
+        "sodium": "Natri",
+        "potassium": "Kali",
+        "sugars": "Đường",
+        "calcium": "Canxi",
+        "iron": "Sắt"
     },
     "muscleGroups": {
-        "back": "Quay lại"
+        "back": "Quay lại",
+        "chest": "Cơ ngực",
+        "shoulders": "Cơ vai",
+        "biceps": "Cơ tay trước",
+        "triceps": "Cơ tam đầu",
+        "calves": "Cơ bắp chân",
+        "forearms": "Cơ cẳng tay"
     },
     "workoutReport": {
         "exercise": "Bài tập",
@@ -432,10 +718,17 @@
     },
     "logExerciseEntryDialog": {
         "weightLabel": "Cân nặng",
-        "cancel": "Hủy"
+        "cancel": "Hủy",
+        "saving": "Đang lưu...",
+        "successTitle": "Thành công",
+        "errorTitle": "Lỗi"
     },
     "exerciseSearch": {
-        "searchButton": "Tìm kiếm"
+        "searchButton": "Tìm kiếm",
+        "loading": "Đang tải...",
+        "ownership": {
+            "all": "Tất cả"
+        }
     },
     "customCategoryManager": {
         "editCategoryButton": "Chỉnh sửa",
@@ -443,19 +736,24 @@
     },
     "customFoodForm": {
         "caloriesLabel": "Calo",
-        "cancelButton": "Hủy"
+        "cancelButton": "Hủy",
+        "saving": "Đang lưu..."
     },
     "customMeasurements": {
-        "saveButton": "Lưu"
+        "saveButton": "Lưu",
+        "savingButton": "Đang lưu..."
     },
     "customNutritionForm": {
         "caloriesLabel": "Calo",
-        "cancelButton": "Hủy"
+        "cancelButton": "Hủy",
+        "saveChangesButton": "Lưu thay đổi",
+        "savingButton": "Đang lưu..."
     },
     "sleepScience": {
         "weight": "Cân nặng",
         "energy": "Năng lượng",
-        "zone_sleep": "Giấc ngủ"
+        "zone_sleep": "Giấc ngủ",
+        "date": "Ngày"
     },
     "onboarding": {
         "continue": "Tiếp tục",
@@ -466,7 +764,11 @@
         },
         "nutrients": {
             "carbohydrates": "Carbohydrate",
-            "protein": "Chất đạm"
+            "protein": "Chất đạm",
+            "sodium": "Natri",
+            "potassium": "Kali",
+            "calcium": "Canxi",
+            "iron": "Sắt"
         },
         "dietApproach": {
             "carbohydrates": "Carbohydrate",
@@ -478,6 +780,13 @@
         },
         "onBoardingSteps": {
             "continue": "Tiếp tục"
+        },
+        "pickDate": "Chọn ngày",
+        "nutrientGoals": {
+            "sodium": "Natri",
+            "potassium": "Kali",
+            "calcium": "Canxi",
+            "iron": "Sắt"
         }
     },
     "cycle": {
@@ -487,18 +796,35 @@
                 "sleep": "Giấc ngủ",
                 "water": "Nước",
                 "weight": "Cân nặng"
-            }
+            },
+            "moods": "Tâm trạng",
+            "symptoms": "Triệu chứng"
         },
         "care": {
             "add": "Thêm",
             "delete": "Xóa"
+        },
+        "tabs": {
+            "today": "Hôm nay",
+            "log": "Ghi chép"
         }
     },
     "healthDataImport": {
-        "sleep": "Giấc ngủ"
+        "sleep": "Giấc ngủ",
+        "fileTooLarge": "Tệp đã chọn quá lớn. Hãy tải lên tệp nhỏ hơn 25 MB.",
+        "addRow": "Thêm dòng",
+        "clearData": "Xóa",
+        "downloadTemplate": "Tải tệp mẫu",
+        "emptyFile": "Tệp đã chọn không có nội dung.",
+        "importError": "Lỗi nhập dữ liệu",
+        "importing": "Đang nhập...",
+        "uploadCSV": "Tải tệp CSV lên",
+        "mood": "Tâm trạng"
     },
     "csvImport": {
-        "cancel": "Hủy"
+        "cancel": "Hủy",
+        "advanced": "Nâng cao",
+        "confirmMapping": "Xác nhận"
     },
     "auth": {
         "signOut": "Đăng xuất",
@@ -512,13 +838,19 @@
         },
         "forgotPasswordPage": {
             "email": "Email"
-        }
+        },
+        "successTitle": "Thành công"
     },
     "pregnancy": {
         "vitals": {
             "cancel": "Hủy",
             "edit": "Chỉnh sửa",
-            "save": "Lưu"
+            "save": "Lưu",
+            "log": "Ghi chép"
+        },
+        "safety": {
+            "food": "Thực phẩm",
+            "meds": "Thuốc"
         }
     },
     "workout": {
@@ -530,23 +862,37 @@
             "calories": "Calo",
             "protein": "Chất đạm",
             "fat": "Chất béo"
+        },
+        "mode": {
+            "mealName": "Tên bữa ăn"
         }
     },
     "waterContainerManager": {
         "cancel": "Hủy",
         "edit": "Chỉnh sửa",
-        "tabWater": "Nước"
+        "tabWater": "Nước",
+        "saveChanges": "Lưu thay đổi"
     },
     "healthMetrics": {
         "weight": "Cân nặng",
-        "steps": "Số bước"
+        "steps": "Số bước",
+        "neck": "Cơ cổ"
     },
     "exerciseAnalytics": {
         "finder": {
-            "search": "Tìm kiếm"
+            "search": "Tìm kiếm",
+            "avgHeartRate": "Nhịp tim TB"
         },
         "volume": {
             "calories": "Calo"
+        },
+        "records": {
+            "sportGroups": {
+                "other": "Khác"
+            }
+        },
+        "views": {
+            "allShort": "Tất cả"
         }
     },
     "workoutFeedback": {
@@ -570,7 +916,8 @@
             "save": "Lưu"
         },
         "triggerGroups": {
-            "sleep": "Giấc ngủ"
+            "sleep": "Giấc ngủ",
+            "other": "Khác"
         },
         "report": {
             "col": {
@@ -588,18 +935,36 @@
         },
         "categories": {
             "other": "Khác"
+        },
+        "manage": {
+            "tabSymptoms": "Triệu chứng"
+        },
+        "history": {
+            "cycle": "Chu kỳ"
+        },
+        "hub": {
+            "title": "Triệu chứng"
         }
     },
     "exercises": {
         "workoutPresetSelector": {
-            "exercise": "Bài tập"
+            "exercise": "Bài tập",
+            "all": "Tất cả"
+        },
+        "exerciseImportCSV": {
+            "true": "Đúng",
+            "false": "Sai"
+        },
+        "exerciseSearch": {
+            "all": "Tất cả"
         }
     },
     "foodSearch": {
         "nutrientGrid": {
             "protein": "Chất đạm",
             "fat": "Chất béo"
-        }
+        },
+        "all": "Tất cả"
     },
     "fitnessFatigue": {
         "factor": {
@@ -609,7 +974,16 @@
     "trainingPrograms": {
         "calendar": {
             "due": "Tiếp theo",
-            "legendNext": "Tiếp theo"
+            "legendNext": "Tiếp theo",
+            "done": "Xong",
+            "legendDone": "Xong",
+            "today": "Hôm nay"
+        },
+        "card": {
+            "goalClear": "Xóa"
+        },
+        "start": {
+            "pickDate": "Chọn ngày"
         }
     },
     "compareReport": {
@@ -632,6 +1006,13 @@
         },
         "screen": {
             "retry": "Thử lại"
+        },
+        "since": {
+            "pickDate": "Chọn ngày"
+        },
+        "days": {
+            "yes": "Có",
+            "no": "Không"
         }
     },
     "plates": {
@@ -642,7 +1023,8 @@
     },
     "heartRate": {
         "legendSleep": "Giấc ngủ",
-        "legendWorkout": "Buổi tập"
+        "legendWorkout": "Buổi tập",
+        "zoomAll": "Tất cả"
     },
     "oralCare": {
         "actions": {
@@ -660,6 +1042,13 @@
         },
         "units": {
             "steps": "Số bước"
+        },
+        "title": "Thử thách",
+        "state": {
+            "active": "Đang hoạt động"
+        },
+        "sports": {
+            "other": "Khác"
         }
     },
     "muscles": {
@@ -726,6 +1115,196 @@
         },
         "questions": {
             "yes": "Có"
+        },
+        "weekdays": {
+            "0": "Chủ nhật",
+            "1": "Thứ Hai",
+            "2": "Thứ Ba",
+            "3": "Thứ Tư",
+            "4": "Thứ Năm",
+            "5": "Thứ Sáu",
+            "6": "Thứ Bảy"
         }
+    },
+    "barcodeLookup": {
+        "title": "Kết quả tra mã vạch",
+        "yourFoods": "Thực phẩm của bạn",
+        "fallback": "Nguồn dự phòng",
+        "basis": "Trên mỗi {{quantity}} {{unit}}",
+        "protein": "Chất đạm: {{value}} g",
+        "carbs": "Carbohydrate: {{value}} g",
+        "fat": "Chất béo: {{value}} g",
+        "sourceFailed": "Không kết nối được với nguồn này.",
+        "sourceNotFound": "Không tìm thấy sản phẩm trong nguồn này.",
+        "useFood": "Dùng thực phẩm này",
+        "notFound": "Không tìm thấy sản phẩm. Hãy kiểm tra các nguồn khác hoặc thêm thực phẩm thủ công.",
+        "otherSources": "Nguồn khác",
+        "loading": "Đang kiểm tra các nguồn khác…",
+        "alternativesFailed": "Không tải được các nguồn khác.",
+        "retry": "Thử lại",
+        "noAlternatives": "Không có nguồn nào khác.",
+        "useSource": "Dùng nguồn này"
+    },
+    "numericInput": {
+        "mathHint": "Hỗ trợ +, -, *, / và dấu ngoặc, ví dụ: 30*5.",
+        "invalidExpression": "Nhập một phép tính hợp lệ có kết quả trong phạm vi cho phép."
+    },
+    "layout": {
+        "welcome": "Chào mừng {{activeUserName}}",
+        "docs": "Tài liệu",
+        "translate": "Dịch"
+    },
+    "foodCsvImport": {
+        "title": "Nhập dữ liệu thực phẩm",
+        "addRow": "Thêm dòng",
+        "uploadCsv": "Tải tệp CSV lên",
+        "downloadTemplate": "Tải tệp mẫu",
+        "clearData": "Xóa dữ liệu",
+        "pastePlaceholder": "Hoặc dán nội dung CSV vào đây...",
+        "parseText": "Đọc dữ liệu đã dán",
+        "recordsLoaded": "Đã tải {{count}} bản ghi.",
+        "actions": "Thao tác",
+        "booleanTrue": "Đúng",
+        "booleanFalse": "Sai",
+        "deleteRow": "Xóa dòng",
+        "overrideLabel": "Ghi đè thông tin thực phẩm có sẵn",
+        "overrideDescription": "Nếu đã có thực phẩm trùng tên và thương hiệu, hãy cập nhật dữ liệu dinh dưỡng của mục đó. Nếu bỏ chọn, hệ thống sẽ bỏ qua và báo lỗi đối với các mục trùng.",
+        "importing": "Đang nhập...",
+        "importData": "Nhập dữ liệu",
+        "importRecords_other": "Nhập {{count}} bản ghi",
+        "importErrorTitle": "Lỗi nhập dữ liệu",
+        "pasteFirst": "Hãy dán dữ liệu CSV trước.",
+        "invalidFormatTitle": "Định dạng CSV không hợp lệ",
+        "headersMismatchText": "Tiêu đề cột không đúng định dạng yêu cầu. Hãy dùng tệp mẫu.",
+        "successTitle": "Thành công",
+        "loadedRowsFromText": "Đã tải {{count}} dòng từ nội dung đã dán.",
+        "emptyFile": "Tệp đã chọn không có nội dung.",
+        "headersMismatchFile": "Tiêu đề cột của tệp CSV không đúng định dạng yêu cầu. Hãy ghép các trường tương ứng để tiếp tục.",
+        "noDataTitle": "Không tìm thấy dữ liệu",
+        "noDataText": "Tệp CSV có tiêu đề cột nhưng không có dòng dữ liệu.",
+        "validationErrorTitle": "Lỗi kiểm tra dữ liệu",
+        "nameRequired": "Trường 'name' không được để trống.",
+        "reparsePendingTitle": "Vui lòng chờ",
+        "reparsePendingDescription": "Hệ thống vẫn đang xử lý thay đổi định dạng. Hãy thử lại sau giây lát.",
+        "fileTooLarge": "Tệp đã chọn quá lớn. Hãy tải lên tệp nhỏ hơn 25 MB.",
+        "defaultVariantNote": "Mỗi thực phẩm cần có ít nhất một biến thể được đặt làm đơn vị mặc định (Is Default = True).",
+        "upfrontNote": "Lưu ý: Mỗi thực phẩm cần có ít nhất một biến thể được đặt làm đơn vị mặc định (Is Default = True).",
+        "missingDefaultWarning": "Cảnh báo: {{count}} thực phẩm chưa có biến thể mặc định. Hãy đặt ít nhất một biến thể làm mặc định cho mỗi thực phẩm được tô vàng bên dưới.",
+        "missingDefaultValidationError": "Mỗi thực phẩm cần có ít nhất một biến thể được đặt làm đơn vị mặc định."
+    },
+    "workoutPresetsManager": {
+        "loading": "Đang tải..."
+    },
+    "workoutPlansManager": {
+        "activeStatus": "Đang hoạt động",
+        "inactiveStatus": "Không hoạt động"
+    },
+    "nutrientGoalDirection": {
+        "sections": {
+            "other": "Khác"
+        }
+    },
+    "foodDiary": {
+        "pickADate": "Chọn ngày",
+        "success": "Thành công",
+        "error": "Lỗi"
+    },
+    "sleepTimelineEditor": {
+        "clear": "Xóa",
+        "source": "Nguồn"
+    },
+    "mealBuilder": {
+        "errorTitle": "Lỗi",
+        "successTitle": "Thành công",
+        "clear": "Xóa"
+    },
+    "mealPlanCalendar": {
+        "activeStatus": "Đang hoạt động",
+        "inactiveStatus": "Không hoạt động",
+        "ongoingStatus": "Không thời hạn"
+    },
+    "moodReports": {
+        "loading": "Đang tải...",
+        "tableHeadDate": "Ngày"
+    },
+    "muscleGroupRecovery": {
+        "today": "Hôm nay",
+        "yesterday": "Hôm qua"
+    },
+    "sleepAnalyticsTable": {
+        "date": "Ngày",
+        "source": "Nguồn"
+    },
+    "sleepReport": {
+        "csvHeadersDate": "Ngày",
+        "csvHeadersSource": "Nguồn"
+    },
+    "diaryCsvImport": {
+        "fileTooLarge": "Tệp đã chọn quá lớn. Hãy tải lên tệp nhỏ hơn 25 MB.",
+        "actions": "Thao tác",
+        "addRow": "Thêm dòng",
+        "clearData": "Xóa dữ liệu",
+        "deleteRow": "Xóa dòng",
+        "downloadTemplate": "Tải tệp mẫu",
+        "emptyFile": "Tệp đã chọn không có nội dung.",
+        "importData": "Nhập dữ liệu",
+        "importErrorTitle": "Lỗi nhập dữ liệu",
+        "importing": "Đang nhập...",
+        "invalidFormatTitle": "Định dạng CSV không hợp lệ",
+        "parseText": "Đọc dữ liệu đã dán",
+        "pasteFirst": "Hãy dán dữ liệu CSV trước.",
+        "pastePlaceholder": "Hoặc dán nội dung CSV vào đây...",
+        "pickDate": "Chọn ngày",
+        "uploadCsv": "Tải tệp CSV lên",
+        "validationErrorTitle": "Lỗi kiểm tra dữ liệu"
+    },
+    "copyFoodEntryDialog": {
+        "quick": {
+            "today": "Hôm nay",
+            "tomorrow": "Ngày mai"
+        }
+    },
+    "error": "Lỗi",
+    "fasting": {
+        "settings": {
+            "retry": "Thử lại"
+        }
+    },
+    "mfaChallenge": {
+        "error": {
+            "missingInfo": "Lỗi"
+        }
+    },
+    "mood": {
+        "date": "Ngày",
+        "mood": "Tâm trạng"
+    },
+    "success": "Thành công",
+    "dataTable": {
+        "loading": "Đang tải..."
+    },
+    "editFoodEntry": {
+        "clear": "Xóa"
+    },
+    "foodUnitSelector": {
+        "clear": "Xóa"
+    },
+    "drink_presets": {
+        "all": "Tất cả",
+        "alcohol": "Cồn"
+    },
+    "hooks": {
+        "useCanadianNutrientFile": {
+            "importError": "Lỗi nhập dữ liệu"
+        },
+        "useFoodForm": {
+            "validationError": "Lỗi kiểm tra dữ liệu"
+        }
+    },
+    "dayNavigator": {
+        "today": "Hôm nay"
+    },
+    "bloodPressure": {
+        "notSet": "Chưa thiết lập"
     }
 }
