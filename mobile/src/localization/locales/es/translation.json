@@ -564,7 +564,7 @@
         "warmupCalculator": "Calculadora de calentamiento",
         "warmupCalculatorSubtitle": "La progresión y el redondeo de pesos para las series de calentamiento que añadas a un ejercicio.",
         "focusMedia": "Foto del ejercicio",
-        "focusMediaSubtitle": "Abre la vista de enfoque con la tarjeta de foto grande o una miniatura pequeña. Puedes cambiarlo durante el entrenamiento.",
+        "focusMediaSubtitle": "Muestra la foto del ejercicio a tamaño grande o como miniatura pequeña. Puedes cambiarla durante el entrenamiento.",
         "focusMediaLarge": "Grande",
         "focusMediaSmall": "Pequeña",
         "plannedPlaceholders": "Usar valores planificados como marcadores de posición",
@@ -2635,7 +2635,13 @@
                 "logGoTo": "Registrar serie · ir a {{badge}}",
                 "seconds": "Seg",
                 "addRound": "Añadir ronda",
-                "done": "Superserie completada"
+                "done": "Superserie completada",
+                "summary_one": "{{count}} ronda · {{order}}, descansar después de {{last}}",
+                "summary_many": "{{count}} rondas · {{order}}, descanso después de {{last}}",
+                "summary_other": "{{count}} rondas · {{order}}, descanso después de {{last}}",
+                "matchRounds_one": "Las series se disputan a {{count}} ronda",
+                "matchRounds_many": "Las series se disputan a {{count}} rondas",
+                "matchRounds_other": "Las series se disputan a {{count}} rondas"
             },
             "hero": {
                 "label": "Serie {{setNumber}} de {{total}}",
@@ -2643,7 +2649,10 @@
                 "typedSet": "Serie {{letter}}",
                 "fill": "Prev {{value}}",
                 "fillLabel": "Rellenar serie {{setNumber}} con {{value}}",
-                "logSet": "Registrar serie"
+                "logSet": "Registrar serie",
+                "planReps_one": "Plan {{count}} rep",
+                "planReps_many": "Plan {{count}} reps",
+                "planReps_other": "Plan {{count}} reps"
             },
             "plates": {
                 "perSide": "Por lado:",
@@ -2745,7 +2754,10 @@
                 "skip": "Saltar",
                 "save": "Guardar",
                 "rest": "Descanso {{time}}",
-                "footer": "Solo cuando 'Pedir esfuerzo' está activado. El descanso ya comenzó al registrar la serie."
+                "footer": "Solo cuando 'Pedir esfuerzo' está activado. El descanso ya comenzó al registrar la serie.",
+                "repsLeft_one": "{{count}} repetición restante",
+                "repsLeft_many": "{{count}} repeticiones restantes",
+                "repsLeft_other": "{{count}} repeticiones restantes"
             },
             "pr": {
                 "label": "Récord personal",
@@ -2841,7 +2853,10 @@
             "removed": "{{name}} eliminado.",
             "setTypes": "Tipos de serie de {{name}} cambiados.",
             "superset": "Superserie de {{name}} cambiada.",
-            "order": "Orden de ejercicios cambiado."
+            "order": "Orden de ejercicios cambiado.",
+            "sets_one": "{{nombre}} {{cantidad}} juego, era {{antes}}.",
+            "sets_many": "{{nombre}} {{cantidad}} juegos, era {{antes}}.",
+            "sets_other": "{{nombre}} {{cantidad}} juegos, era {{antes}}."
         },
         "effort": {
             "easy": "Fácil",
@@ -4814,7 +4829,7 @@
         "cm": "{{value}} cm",
         "mmolL": "{{value}} mmol/L",
         "ms": "{{value}} ms",
-        "vo2": "{{value}} ml/min/kg",
+        "vo2": "{{value}} ml/kg/min",
         "minutes": "{{count}} min",
         "meters": "{{value}} m",
         "watts": "{{value}} W",
@@ -6599,9 +6614,9 @@
                 "cta": "Configurar etiquetas NFC"
             },
             "offlineWorkouts": {
-                "eyebrow": "ENTRENAMIENTOS SIN CONEXIÓN",
-                "headline": "Entrena sin señal",
-                "body": "Empieza, registra y termina un entrenamiento incluso sin conexión con tu servidor. Se guardará en tu teléfono y se subirá solo cuando vuelvas a conectarte. Mantén pulsados los ejercicios de la biblioteca para guardar también sus imágenes sin conexión.",
+                "eyebrow": "SIN CONEXIÓN",
+                "headline": "Los entrenamientos, la alimentación y la hidratación funcionan sin conexión",
+                "body": "Inicia, registra y finaliza una sesión de entrenamiento, o anota lo que comes y bebes, incluso cuando no tengas conexión con el servidor. Todo se guarda en tu móvil y se sube automáticamente en cuanto vuelvas a tener conexión. En Ajustes → Sin conexión puedes ver lo que aún está pendiente, subir los datos ahora o elegir una versión si algo ha cambiado en otro lugar, y gestionar los datos guardados en este móvil. Mantén pulsado un ejercicio de tu biblioteca para que sus imágenes también se mantengan sin conexión.",
                 "cta": "Ajustes sin conexión"
             },
             "clientCertificate": {
@@ -11563,7 +11578,7 @@
         "presetUpdateQueued": "El entrenamiento guardado se actualizará cuando vuelvas a tener conexión",
         "presetUpdateSkipped": "El entrenamiento guardado \"{{name}}\" no se actualizó porque se modificó en otro lugar",
         "presetUpdated": "Entrenamiento guardado \"{{name}}\" actualizado",
-        "diaryNote": "Solo los entrenamientos están disponibles sin conexión. Las comidas y otros registros requieren conexión.",
+        "diaryNote": "Los datos sobre la alimentación y los entrenamientos de la semana pasada están disponibles sin conexión. Para consultar los datos sobre el sueño y el resto de entradas, es necesario tener conexión a Internet.",
         "diaryNothingSaved": "No hay nada guardado para este día",
         "finishedTitle": "Guardado en este teléfono",
         "finishedMessage": "Se subirá cuando haya conexión con tu servidor.",
@@ -11575,7 +11590,7 @@
         "notReadyMessage": "Conéctate a tu servidor una vez para que este teléfono guarde lo necesario para los entrenamientos.",
         "banner": "Sin conexión: mostrando datos guardados en este teléfono",
         "bannerHint": "Comprobar la conexión de nuevo",
-        "intro": "Los entrenamientos se pueden iniciar y registrar sin conexión. Se guardarán en este teléfono y se subirán cuando haya conexión con tu servidor.",
+        "intro": "Se pueden registrar entrenamientos, alimentos, comidas, nuevos alimentos y bebidas sin necesidad de conexión. Se guardan en este teléfono y se suben cuando se puede acceder al servidor.",
         "waitingHeading": "Pendiente de subida",
         "nothingWaiting": "No hay nada pendiente",
         "nothingWaitingSubtitle": "Todo el contenido de este teléfono se ha subido.",
@@ -11589,7 +11604,7 @@
         "storageValue": "{{size}} MB",
         "refreshRow": "Actualizar ahora",
         "refreshing": "Actualizando…",
-        "neverRefreshed": "Aún no se ha descargado. Conéctate a tu servidor una vez para preparar los entrenamientos sin conexión.",
+        "neverRefreshed": "Aún no se ha descargado. Conéctate una vez a tu servidor para prepararlo para su uso sin conexión.",
         "lastRefreshed": "Última actualización {{when}}",
         "refreshDone": "Los datos guardados están al día",
         "refreshFailed": "No se pudo actualizar",
@@ -11597,7 +11612,7 @@
         "clearRow": "Borrar datos sin conexión",
         "clearRowSubtitle": "Se conservan las subidas que aún están pendientes",
         "clearTitle": "¿Borrar datos sin conexión?",
-        "clearMessage": "Los entrenamientos guardados, ejercicios y otros datos conservados para el uso sin conexión se eliminarán de este teléfono y se volverán a descargar la próxima vez. Se mantendrá todo lo pendiente de subir.",
+        "clearMessage": "Los entrenamientos, ejercicios, alimentos, comidas y otros datos guardados para su uso sin conexión se eliminan de este teléfono y se vuelven a descargar la próxima vez. Se conservan todos los datos que aún estén pendientes de subir.",
         "clearConfirm": "Borrar",
         "status": {
             "pending": "Pendiente de subida",
@@ -11624,7 +11639,7 @@
             "food": "Entrada de comida",
             "water": "Bebida"
         },
-        "libraryNote": "Solo los entrenamientos y ejercicios están disponibles sin conexión. Todo lo demás en la Biblioteca requiere conexión.",
+        "libraryNote": "Los entrenamientos, ejercicios, alimentos y comidas guardados en este teléfono están disponibles sin conexión. El resto del contenido de la biblioteca requiere conexión a Internet.",
         "keptAdded_one": "Se guardarán sin conexión las imágenes de {{count}} ejercicio",
         "keptAdded_many": "Se guardarán sin conexión las imágenes de {{count}} ejercicios",
         "keptAdded_other": "Se guardarán sin conexión las imágenes de {{count}} ejercicios",
@@ -11644,7 +11659,16 @@
         "foodIntro": "Tus alimentos recientes y más usados, tus propios alimentos (hasta 2,000), comidas guardadas, tipos de comida y recipientes de agua se conservan, junto con el Diario y los totales de la última semana. Se actualizan al conectarte.",
         "foodsKeptTitle": "Alimentos",
         "mealsKeptTitle": "Comidas guardadas",
-        "diaryDaysKeptTitle": "Días de diario"
+        "diaryDaysKeptTitle": "Días de diario",
+        "foodsKeptValue_one": "{{count}} alimento",
+        "foodsKeptValue_many": "{{count}} alimentos",
+        "foodsKeptValue_other": "{{count}} alimentos",
+        "mealsKeptValue_one": "{{count}} comida",
+        "mealsKeptValue_many": "{{count}} comidas",
+        "mealsKeptValue_other": "{{count}} comidas",
+        "diaryDaysKeptValue_one": "{{count}} día de comida",
+        "diaryDaysKeptValue_many": "{{count}} días de comida",
+        "diaryDaysKeptValue_other": "{{count}} días de comida"
     },
     "coaches": {
         "saved": "Guardado.",
@@ -12171,7 +12195,10 @@
             "lastDay": "Último día",
             "running": "En curso",
             "startsOn": "Empieza el {{date}}",
-            "startsTomorrow": "Empieza mañana"
+            "startsTomorrow": "Empieza mañana",
+            "daysLeft_one": "Quedan {{count}} día",
+            "daysLeft_many": "Quedan {{count}} días",
+            "daysLeft_other": "Quedan {{count}} días"
         },
         "target": "Objetivo: {{target}}",
         "title": "Desafíos",
@@ -12186,7 +12213,10 @@
             "points": "{{value}} pts",
             "steps": "{{value}} pasos"
         },
-        "youHost": "Tú organizas"
+        "youHost": "Tú organizas",
+        "memberCount_one": "{{count}} miembro",
+        "memberCount_many": "{{count}} miembros",
+        "memberCount_other": "{{count}} miembros"
     },
     "watchComplications": {
         "deleteTitle": "Eliminar complicación",
@@ -12306,7 +12336,16 @@
             "macros": "Macronutrientes"
         },
         "valueNumber": "Valor {{number}}",
-        "reloadHintWearOs": "Envía tus complicaciones a tu reloj Wear OS y las actualiza."
+        "reloadHintWearOs": "Envía tus complicaciones a tu reloj Wear OS y las actualiza.",
+        "importDone_one": "{{count}} complicación importada",
+        "importDone_many": "{{count}} complicaciones importadas",
+        "importDone_other": "{{count}} complicaciones importadas",
+        "importMessage_one": "Se han encontrado {{count}} complicación en el archivo. ¿La añades a tu lista o sustituyes tu lista por ella?",
+        "importMessage_many": "Se han encontrado {{count}} complicaciones en el archivo. ¿Las añades a tu lista o sustituyes tu lista por ellas?",
+        "importMessage_other": "Se han encontrado {{count}} complicaciones en el archivo. ¿Las añades a tu lista o sustituyes tu lista por ellas?",
+        "importSkipped_one": "No se ha podido utilizar la entrada {{count}}.",
+        "importSkipped_many": "No se han podido utilizar las entradas {{count}}.",
+        "importSkipped_other": "No se han podido utilizar las entradas {{count}}."
     },
     "diarySelection": {
         "deleteFailed": "No se pudieron eliminar algunas entradas",
@@ -12315,7 +12354,13 @@
         "moveMeal": "Mover comida",
         "moveTitle": "Mover entradas",
         "moveTo": "Mover a",
-        "moving": "Moviendo…"
+        "moving": "Moviendo…",
+        "count_one": "{{count}} seleccionado",
+        "count_many": "{{count}} seleccionados",
+        "count_other": "{{count}} seleccionados",
+        "deleteConfirm_one": "¿Deseas eliminar la entrada seleccionada {{count}}?",
+        "deleteConfirm_many": "¿Deseas eliminar las entradas seleccionadas {{count}}?",
+        "deleteConfirm_other": "¿Deseas eliminar las entradas seleccionadas {{count}}?"
     },
     "imageLightbox": {
         "zoomHint": "Pellizcar para hacer zoom · doble toque para restablecer",
