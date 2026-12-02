@@ -11342,7 +11342,181 @@
         },
         "ops": {
             "lt": "está por debajo de",
-            "lte": "es como máximo"
+            "lte": "es como máximo",
+            "gt": "está por encima de",
+            "gte": "es al menos",
+            "eq": "es"
+        },
+        "signals": {
+            "protein_pct_of_goal": "Proteína (% del objetivo)",
+            "carbs_pct_of_goal": "Carbohidratos (% del objetivo)",
+            "fiber_pct_of_goal": "Fibra (% del objetivo)",
+            "calories_pct_of_goal": "Calorías (% del objetivo)",
+            "water_pct_of_goal": "Agua (% del objetivo)",
+            "hours_since_strength": "Horas desde el entrenamiento de fuerza",
+            "hours_since_hard_cardio": "Horas desde el cardio intenso",
+            "sleep_minutes_vs_avg": "Sueño respecto a lo habitual",
+            "training_load_ratio": "Carga de entrenamiento vs tu promedio de 4 semanas",
+            "weight_trend_direction": "Tendencia de peso",
+            "days_since_last_log": "Días desde tu último registro",
+            "logging_streak_days": "Racha de registro",
+            "new_prs_since_last_checkin": "Nuevos récords personales",
+            "protein_goal_hit_streak_days": "Días seguidos cumpliendo tu objetivo de proteína",
+            "calorie_goal_hit_streak_days": "Días seguidos en tu objetivo de calorías",
+            "stalled_lifts": "Levantamientos que dejaron de progresar",
+            "mood_checkin_today": "Registro de estado de ánimo hoy (1 = sí)",
+            "focus_habit_done_today": "Hábito principal completado hoy (1 = sí)",
+            "focus_habit_streak_days": "Racha del hábito principal",
+            "cycle_phase": "Fase del ciclo",
+            "workout_is_strength": "Entrenamiento es de fuerza (1 = sí)",
+            "workout_is_cardio": "Entrenamiento es de cardio (1 = sí)",
+            "workout_duration_min": "Duración del entrenamiento",
+            "workout_hard": "El entrenamiento fue intenso (1 = sí)",
+            "workout_new_pr": "El entrenamiento batió un récord (1 = sí)"
+        },
+        "rules": {
+            "recovery": {
+                "protein_after_strength": "La proteína es baja tras un entrenamiento de fuerza",
+                "carbs_after_hard_cardio": "Los carbohidratos son bajos tras cardio intenso",
+                "after_strength_session": "Tras un entrenamiento de fuerza intenso",
+                "new_pr": "Batiste un récord"
+            },
+            "consistency": {
+                "logging_gap": "Llevas un tiempo sin registrar",
+                "nothing_logged_today": "Nada registrado hoy",
+                "streak_7": "Una semana seguida registrando",
+                "streak_30": "Un mes seguido registrando",
+                "energy_question": "Preguntar por mi nivel de energía"
+            },
+            "nutrition": {
+                "fiber_low": "La fibra es baja",
+                "protein_low": "La proteína es baja",
+                "water_low": "El agua es baja",
+                "protein_streak": "Objetivo de proteína cumplido varios días seguidos"
+            },
+            "sleep_recovery": {
+                "short_sleep_high_load": "Poco sueño antes de una semana intensa",
+                "short_sleep": "Mucho menos sueño de lo habitual"
+            },
+            "daily_outlook": {
+                "outlook": "Perspectiva matutina"
+            },
+            "weekly_review": {
+                "weekly": "Resumen semanal"
+            },
+            "training": {
+                "weekly_plan_review": "Revisión del plan semanal",
+                "stall": "Un levantamiento ha dejado de progresar",
+                "after_workout_review": "Tras un entrenamiento"
+            },
+            "habits": {
+                "not_done_evening": "Hábito no realizado aún hoy",
+                "streak_win": "Racha de hábitos"
+            }
+        },
+        "templates": {
+            "recovery": {
+                "protein_after_strength": "Estás al {{protein_pct_of_goal}}% de tu objetivo de proteína tras tu entrenamiento de fuerza de hace {{hours_since_strength}} horas. Una comida rica en proteínas te ayudará a recuperarte.",
+                "carbs_after_hard_cardio": "Estás al {{carbs_pct_of_goal}}% de tu objetivo de carbohidratos tras el cardio intenso. Algo de carbohidratos te ayudará a reponer energías.",
+                "after_strength_session": "Buena sesión ({{workout_minutes}} min). Una comida rica en proteínas en las próximas horas te ayudará a recuperarte.",
+                "new_pr": "Has establecido un nuevo récord personal. Buen trabajo."
+            },
+            "consistency": {
+                "logging_gap": "Han pasado {{days_since_last_log}} días desde tu último registro. No necesitas ponerte al día: registrar tu próxima comida te pondrá de nuevo en marcha.",
+                "nothing_logged_today": "Aún no has registrado nada hoy. Registrar tu próxima comida es suficiente para empezar.",
+                "streak_7": "Has registrado {{logging_streak_days}} días seguidos. Excelente constancia.",
+                "streak_30": "{{logging_streak_days}} días seguidos registrando. Eso sí es un hábito constante."
+            },
+            "nutrition": {
+                "fiber_low": "La fibra está al {{fiber_pct_of_goal}}% de tu objetivo. Verduras, frutas, legumbres o avena te ayudarán.",
+                "protein_low": "La proteína está al {{protein_pct_of_goal}}% de tu objetivo hoy. Considera hacer una comida rica en proteínas.",
+                "water_low": "El agua está al {{water_pct_of_goal}}% de tu objetivo. Un vaso o dos te vendrán bien.",
+                "protein_streak": "Has cumplido tu objetivo de proteína {{protein_goal_hit_streak_days}} días seguidos."
+            },
+            "sleep_recovery": {
+                "short_sleep_high_load": "Has dormido menos de lo habitual y tu carga de entrenamiento es alta. Considera una sesión más suave hoy.",
+                "short_sleep": "Has dormido mucho menos de lo habitual. Tómalo con calma hoy y protege tu descanso de esta noche."
+            },
+            "daily_outlook": {
+                "outlook": {
+                    "push": "Buen día para darlo todo: tu carga de entrenamiento reciente es ligera y estás descansado.",
+                    "normal": "Un día de entrenamiento normal: el descanso y la carga de entrenamiento se ven estables.",
+                    "easy": "Tómalo con calma hoy: haber dormido poco o una semana intensa sugieren priorizar la recuperación."
+                }
+            },
+            "weekly_review": {
+                "weekly": "Tu semana: cumpliste tu objetivo aproximadamente el {{followed_target_percent}}% del tiempo a lo largo de {{days_logged}} días registrados."
+            },
+            "training": {
+                "weekly_plan_review": "Una mirada semanal a tu plan de entrenamiento.",
+                "stall": "{{stalled_lifts}} de tus levantamientos han dejado de progresar.",
+                "after_workout_review": "Buen trabajo en esa sesión ({{workout_minutes}} min)."
+            },
+            "habits": {
+                "streak_win": "{{focus_habit_streak_days}} días seguidos con tu hábito principal. Sigue así."
+            }
+        },
+        "answerFailed": "No se pudo guardar tu respuesta.",
+        "kind": {
+            "win": "Victoria",
+            "outlook": "Perspectiva"
+        },
+        "weekdays": {
+            "0": "Domingo",
+            "1": "Lunes",
+            "2": "Martes",
+            "3": "Miércoles",
+            "4": "Jueves",
+            "5": "Viernes",
+            "6": "Sábado"
+        },
+        "editor": {
+            "created": "Entrenador creado.",
+            "deleted": "Entrenador eliminado.",
+            "newTitle": "Crea tu propio entrenador",
+            "editTitle": "Editar entrenador",
+            "description": "Elige sobre qué habla, qué puede analizar y cuándo interviene.",
+            "name": "Nombre",
+            "instructions": "Cómo debería hablarme",
+            "access": "Qué puede analizar",
+            "when": "Cuándo debería intervenir",
+            "modeRules": "Solo cuando estas reglas coincidan",
+            "modeRulesHint": "No se utiliza IA hasta que una regla coincida.",
+            "modeAi": "Dejar que la IA decida",
+            "modeAiHint": "Una consulta de IA en cada registro (hasta {{count}} al día) para decidir si interviene.",
+            "modeAiNeedsProvider": "Requiere un proveedor de IA. Añade uno en Ajustes primero.",
+            "aiRule": "¿De qué debería estar pendiente?",
+            "aiRulePlaceholder": "Avisarme si algo no parece ir bien para mi media maratón del 14 de marzo.",
+            "addRule": "Añadir una regla",
+            "removeRule": "Eliminar esta regla",
+            "addCondition": "y otra condición",
+            "removeCondition": "Eliminar esta condición",
+            "whenLabel": "Cuándo",
+            "signalLabel": "Métrica a monitorear",
+            "valueLabel": "Valor",
+            "opLabel": "Comparación",
+            "deleteTitle": "¿Eliminar este entrenador?",
+            "deleteBody": "Se eliminarán sus ajustes. Los mensajes que ya envió permanecerán en tu chat."
+        },
+        "suggestion": {
+            "goalDayProtein": "¿Aumentar el objetivo de proteína de hoy a {{to}} g (de {{from}} g)? Mañana volverá a tu valor habitual.",
+            "calorieTarget": "Nuevo objetivo calórico diario a partir de hoy: {{to}} {{unit}} (actualmente {{from}}).",
+            "planChanges": "Cambios en tu plan de entrenamiento: {{up}} subidas, {{down}} días más ligeros.",
+            "apply": "Aplicar",
+            "dismiss": "No, gracias",
+            "applyFailed": "No se pudo aplicar esto. Es posible que ya se haya gestionado o ya no aplique.",
+            "status": {
+                "applied": "Aplicado.",
+                "dismissed": "No aplicado.",
+                "expired": "Esto era para otro día."
+            }
+        },
+        "feedback": {
+            "helpful": "Esto ayudó",
+            "notHelpful": "Esto no ayudó"
+        },
+        "knowledge": {
+            "title": "Lo que mis entrenadores saben"
         }
     }
 }
