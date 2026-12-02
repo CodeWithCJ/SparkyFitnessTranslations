@@ -1316,6 +1316,11 @@
             "unlinked": "已取消連結，各自重新計算自己的熱量。",
             "unlinkError": "取消連結失敗。",
             "loadError": "無法載入已同步的運動。"
+        },
+        "vo2Estimate": {
+            "include": "用於 VO2 max 估算",
+            "hint": "比賽、越野跑或心率讀數不準的跑步請關閉。其他情況仍會計為跑步。",
+            "saveError": "無法更新 VO2 max 估算。"
         }
     },
     "workoutPresetsManager": {
@@ -3181,6 +3186,12 @@
             },
             "oralCare": {
                 "description": "記錄刷牙、使用牙線等，附每日目標與連續紀錄。"
+            },
+            "mindfulness": {
+                "description": "記錄呼吸與冥想練習，附呼吸節奏引導與冥想計時器。"
+            },
+            "bloodPressure": {
+                "description": "記錄血壓讀數，在檢視中查看趨勢。"
             }
         },
         "foodProviders": {
@@ -4331,7 +4342,8 @@
             "sleep": "睡眠",
             "mindfulness": "正念",
             "symptoms": "症狀",
-            "oralCare": "口腔護理"
+            "oralCare": "口腔護理",
+            "bloodPressure": "血壓"
         },
         "noRecentActivity": "找不到近期活動.",
         "failedToLoadPreviousCustom": "無法載入先前的自訂數值。",
@@ -11986,6 +11998,25 @@
             "lying": "平躺",
             "reclining": "半躺"
         },
-        "pulseValue": "{{value}} bpm"
+        "pulseValue": "{{value}} bpm",
+        "addTitle": "記錄讀數",
+        "editTitle": "編輯讀數",
+        "addDescription": "會記錄在所選日期。mmHg。",
+        "actingOnBehalf": "讀數只能在您自己的帳戶記錄。",
+        "notSet": "未設定",
+        "save": "儲存讀數",
+        "futureTime": "時間不能為未來。",
+        "trendTitle": "趨勢",
+        "lastDays": "{{count}} 天",
+        "empty": "這段期間尚無讀數。新增一筆即可開始追蹤血壓。",
+        "readingCount": "{{count}} 個讀數",
+        "homeAtOrAbove": "居家平均（{{count}} 天，不含第一天）已達 135/85 或以上。",
+        "homeBelow": "居家平均（{{count}} 天，不含第一天）低於 135/85。",
+        "history": "歷史紀錄",
+        "deleteDescription": "來自裝置的讀數，下次同步可能會再次出現。",
+        "errors": {
+            "save": "無法儲存讀數。",
+            "delete": "無法刪除讀數。"
+        }
     }
 }
