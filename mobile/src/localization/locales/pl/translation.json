@@ -4333,7 +4333,9 @@
             "savedFoodUnitFailedDetails": "Możesz nadal dodać produkt, a następnie ponownie spróbować zapisać tę jednostkę.",
             "chooseDifferentServing": "Wybierz inną porcję.",
             "tagNeedsSavedServing": "Wybierz jedną z porcji tego produktu",
-            "tagNeedsSavedServingDetails": "Tag zapisuje za każdym razem zapisaną porcję, więc porcja zmieniona tutaj nie może być użyta."
+            "tagNeedsSavedServingDetails": "Tag zapisuje za każdym razem zapisaną porcję, więc porcja zmieniona tutaj nie może być użyta.",
+            "unitNotSaved": "Nie udało się zapisać nowej jednostki",
+            "unitNotSavedDetails": "Sprawdź połączenie i spróbuj ponownie."
         },
         "actions": {
             "adjustNutrition": "Dostosuj wartości odżywcze",
@@ -4364,7 +4366,8 @@
         },
         "pickers": {
             "selectServing": "Wybierz porcję",
-            "selectMeal": "Wybierz posiłek"
+            "selectMeal": "Wybierz posiłek",
+            "convertTo": "Przelicz na"
         },
         "cooked": {
             "switch": "Zważone po ugotowaniu",
@@ -9933,7 +9936,8 @@
             "strengthVolume": "Objętość treningu siłowego",
             "trainingLoad": "Obciążenie treningowe",
             "weightTrend": "Trend masy ciała",
-            "steps": "Kroki"
+            "steps": "Kroki",
+            "vo2Max": "VO2 max"
         },
         "metricNouns": {
             "meditated": "medytowaniu"
@@ -12398,5 +12402,8 @@
         "include": "Uwzględnij w szacowaniu VO2 max",
         "hint": "Wyłącz dla zawodów, biegu terenowego lub biegu z błędnym odczytem tętna. Nadal będzie liczony jako bieg wszędzie indziej.",
         "saveFailed": "Nie udało się zaktualizować szacowania VO2 max"
+    },
+    "writebackVo2Max": {
+        "label": "Szacowane VO2 max"
     }
 }
