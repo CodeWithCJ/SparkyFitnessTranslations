@@ -2360,7 +2360,38 @@
                 "title": "Aktywności treningowe (FIT)"
             },
             "importButton": "Importuj",
-            "title": "Import danych"
+            "title": "Import danych",
+            "clinical": {
+                "launcherTitle": "Dokumentacja medyczna C-CDA",
+                "launcherDescription": "Importuj parametry życiowe i panele badań laboratoryjnych z plików XML C-CDA (MyChart) lub paczek .zip Lucy.",
+                "title": "Importuj dokumentację kliniczną C-CDA",
+                "description": "Prześlij eksport XML C-CDA (np. Epic MyChart DOC*.XML) lub archiwum .zip Lucy, aby zaimportować parametry życiowe i historyczne panele badań.",
+                "selectFilePrompt": "Przeciągnij i upuść lub wybierz nieskompresowany plik .xml C-CDA albo archiwum .zip MyChart Lucy",
+                "dropPrompt": "Upuść plik C-CDA tutaj",
+                "chooseFile": "Wybierz plik",
+                "documentsDetected": "Wykryto dokumentów: {{count}}",
+                "countsSummary": "Parametry życiowe: {{vitals}} · Wyniki badań: {{labs}}",
+                "recordsDetected": "Wykryto rekordów: {{count}}",
+                "toggleVitals": "Przełącz import parametrów życiowych",
+                "toggleLabs": "Przełącz import wyników badań",
+                "vitalsTab": "Parametry życiowe",
+                "labsTab": "Wyniki badań",
+                "samplePreviewTitle": "Podgląd próbki danych",
+                "samplePreviewHint": "Wyświetlanie pierwszych {{count}} rekordów",
+                "importCountButton": "Importuj rekordy ({{count}})",
+                "noVitals": "Nie znaleziono parametrów życiowych w dokumencie",
+                "noLabs": "Nie znaleziono wyników badań w dokumencie",
+                "noRowsSelected": "Nie wybrano żadnych parametrów życiowych ani wyników badań do importu",
+                "importSuccess": "Zaimportowano parametry życiowe ({{vitals}}) i wyniki badań ({{labs}})",
+                "importSuccessWithReasons": "Zaimportowano parametry życiowe ({{vitals}}) i wyniki badań ({{labs}}) (pominięto: {{reasons}})",
+                "launcherDescriptionVitalsOnly": "Importuj parametry życiowe z plików XML C-CDA (MyChart) lub paczek .zip Lucy.",
+                "duplicatesSkipped": "duplikaty: {{count}}",
+                "nonNumericSkipped": "nieliczbowe: {{count}}",
+                "rangeInvalidSkipped": "nieprawidłowy zakres: {{count}}",
+                "partialImportWithErrors": "{{success}}. Błędy: {{errors}}",
+                "importFailed": "Nie udało się zaimportować dokumentacji klinicznej",
+                "readFailed": "Nie udało się odczytać dokumentu medycznego"
+            }
         },
         "developerResources": {
             "description": "Uzyskaj dostęp do dokumentacji i zasobów API",
@@ -3713,7 +3744,13 @@
         "nextDay": "Następny dzień",
         "average": "Śred.",
         "range": "Zakres",
-        "retry": "Ponów"
+        "retry": "Ponów",
+        "changeFile": "Zmień plik",
+        "importing": "Importowanie...",
+        "notice": "Uwaga",
+        "type": "Typ",
+        "unit": "Jednostka",
+        "value": "Wartość"
     },
     "diary": {
         "nutritionSummary": "Podsumowanie odżywiania",
@@ -9563,6 +9600,9 @@
             "updatedOfFoodS": "Zaktualizowano {{updated}} z {{total}} produktów.",
             "syncFailed": "Synchronizacja nie powiodła się",
             "couldNotSyncAllergensPlease": "Nie udało się zsynchronizować alergenów. Spróbuj ponownie."
+        },
+        "useVo2MaxReadings": {
+            "failedToLoad": "Nie udało się wczytać odczytów VO2 max."
         }
     },
     "allergenBadges": {
@@ -10412,7 +10452,8 @@
             "strengthVolume": "Objętość treningu siłowego",
             "trainingLoad": "Obciążenie treningowe",
             "weightTrend": "Trend masy ciała",
-            "steps": "Kroki"
+            "steps": "Kroki",
+            "vo2Max": "VO2 max"
         },
         "metricNouns": {
             "meditated": "medytowaniu"
@@ -10994,7 +11035,10 @@
             "readFailed": "Nie udało się otworzyć tego pliku.",
             "photoTooLarge": "To zdjęcie jest za duże, aby je odczytać (limit 6 MB). Spróbuj mniejszego zdjęcia lub zrzutu ekranu.",
             "lockedAfterFailedSave": "Zapis nie został ukończony, dlatego ten przegląd jest zablokowany: ponowne zapisanie wysyła dokładnie ten sam raport i jest przechowywany tylko raz. Aby zmienić wartości, wybierz raport ponownie.",
-            "unconfirmedNoKey": "Zapis nie został ukończony, a ta przeglądarka nie może oznaczyć raportu tak, aby ponowne zapisanie zapisało go tylko raz. Raport może się jeszcze zapisywać. Zamknij to okno i sprawdź swoje wyniki laboratoryjne za kilka minut, zanim ponownie coś zaimportujesz, aby nie zapisać go dwukrotnie."
+            "unconfirmedNoKey": "Zapis nie został ukończony, a ta przeglądarka nie może oznaczyć raportu tak, aby ponowne zapisanie zapisało go tylko raz. Raport może się jeszcze zapisywać. Zamknij to okno i sprawdź swoje wyniki laboratoryjne za kilka minut, zanim ponownie coś zaimportujesz, aby nie zapisać go dwukrotnie.",
+            "dataCta": "Importuj dane",
+            "fromReport": "Z wyniku badania (PDF / zdjęcie)",
+            "clinicalRecord": "Z pliku C-CDA (XML / zip)"
         },
         "moreActions": "Więcej działań",
         "deleteMarker": "Usuń wskaźnik i wszystkie wyniki",
@@ -11005,7 +11049,9 @@
         "notes": "Notatki",
         "valueInvalid": "Podaj wskaźnik i wynik liczbowy.",
         "historyCutOff": "Historia pokazuje co najwyżej {{count}} najnowszych wyników.",
-        "dateInvalid": "Podaj datę badania."
+        "dateInvalid": "Podaj datę badania.",
+        "refRange": "Zakres referencyjny",
+        "testName": "Nazwa badania"
     },
     "oralCare": {
         "title": "Higiena jamy ustnej",
@@ -12148,6 +12194,24 @@
         "errors": {
             "save": "Nie udało się zapisać pomiaru.",
             "delete": "Nie udało się usunąć pomiaru."
+        }
+    },
+    "vo2MaxTrend": {
+        "title": "VO₂ max",
+        "subtitle": "Odczyty z zegarka lub źródła danych zdrowotnych. Ocena i wiek sprawnościowy porównują Cię z populacją ogólną i nie stanowią porady medycznej.",
+        "unit": "ml/kg/min",
+        "ratingFor": "Dla Twojego wieku i płci",
+        "noRating": "Dodaj datę urodzenia i płeć (męską lub żeńską) w profilu, aby zobaczyć ocenę. Oceny obejmują wiek od 20 do 79 lat.",
+        "fitnessAge": "Wiek sprawnościowy (szacowany)",
+        "fitnessAgeYounger": "{{age}} lub mniej",
+        "fitnessAgeOlder": "{{age}} lub więcej",
+        "change": "Zmiana w pokazanym okresie",
+        "rating": {
+            "poor": "Słaby",
+            "fair": "Dostateczny",
+            "good": "Dobry",
+            "excellent": "Bardzo dobry",
+            "superior": "Doskonały"
         }
     }
 }
