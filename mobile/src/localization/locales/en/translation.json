@@ -216,6 +216,17 @@
     "cameraShutter": {
       "title": "Camera shutter",
       "subtitle": "Play a sound when capturing photos."
+    },
+    "weightTrendSmoothing": {
+      "title": "Weight trend smoothing",
+      "subtitle": "How the weight trend line and goal date on charts are smoothed. Calorie targets are not affected.",
+      "sma": "7-day average",
+      "ema": "Exponential",
+      "strengthTitle": "Smoothing strength",
+      "strengthSubtitle": "A higher share reacts sooner to a new weigh-in; a lower one hides more day-to-day noise.",
+      "strengthValue": "{{percent}}% of each new day",
+      "saveFailed": "Could not save weight trend smoothing.",
+      "loadFailed": "Could not load preference. Tap to retry."
     }
   },
   "languageSettings": {
@@ -5613,6 +5624,7 @@
       "updateWorkout": "Failed to update workout",
       "saveActivity": "Failed to save activity",
       "updateActivity": "Failed to update activity",
+      "updateNotes": "Could not save the note",
       "createExercise": "Could not create exercise",
       "updateExercise": "Failed to update exercise",
       "deleteExercise": "Failed to delete exercise",
@@ -6147,6 +6159,37 @@
       "title": "Mood",
       "loadFailed": "Failed to load mood data",
       "empty": "No mood logged for this period"
+    },
+    "expenditure": {
+      "title": "Expenditure",
+      "subtitle": "Estimated daily energy burn, worked out from your weight and food logs. An estimate, not a measurement.",
+      "loadFailed": "Failed to load your expenditure estimate",
+      "emptyTitle": "Not enough data in this period yet",
+      "emptyBody": "A personal estimate needs at least {{weighIns}} weigh-ins spread over {{span}} days and {{calorieDays}} days of food logged. Until then the app uses a formula based on your profile.",
+      "emptyProgress": "Counted so far: {{weighIns}} weigh-ins and {{calorieDays}} days of food.",
+      "now": "Now",
+      "avgIntake": "Average intake",
+      "status": "Status",
+      "weeklyNote": "One point a week for a range this long. Each point is worked out from your logs and the calorie settings you had then.",
+      "dailyNote": "Each day is worked out from your logs and the calorie settings you had then, so fixing an old entry redraws the past.",
+      "legend": {
+        "held": "No recent weigh-in",
+        "fading": "Fading",
+        "fallback": "Formula only"
+      },
+      "limit": {
+        "above": "Your logs point higher. Held within {{value}} {{unit}} of the formula; check your activity level is not too low.",
+        "below": "Your logs point lower. Held within {{value}} {{unit}} of the formula; check your activity level is not too high.",
+        "unknown": "Held within {{value}} {{unit}} of the formula. Check your activity level."
+      },
+      "state": {
+        "atLimit": "Held at limit",
+        "measured": "Adaptive estimate",
+        "learning": "Still learning",
+        "held": "Carried forward (no recent weigh-in)",
+        "fading": "Fading back toward the formula",
+        "fallback": "Formula estimate (not measured)"
+      }
     }
   },
   "exerciseLibrary": {
@@ -8270,6 +8313,37 @@
       "fromTypical_one": "Estimated from your last {{formattedCount}} run, so less precise. A hard run of 3 km or more sharpens it.",
       "fromTypical_other": "Estimated from your last {{formattedCount}} runs, so less precise. A hard run of 3 km or more sharpens it.",
       "fromTest": "Set by your latest fitness test. Threshold pace is about {{pace}} {{unit}}."
+    },
+    "volume": {
+      "title": "Weekly Muscle Volume",
+      "subtitle": "Hard sets per muscle against {{min}} to {{max}} a week. A set counts 1 for its main muscles and 0.5 for helper muscles; warm-ups and sets logged as easy are left out.",
+      "thisWeek": "This week",
+      "lastWeek": "Last week",
+      "noSets": "No hard sets logged in the last few weeks.",
+      "loadFailed": "Could not load your weekly muscle volume.",
+      "status": {
+        "under": "Under",
+        "inRange": "In range",
+        "over": "Over",
+        "building": "Building"
+      },
+      "deload": {
+        "title": "Consider a lighter week",
+        "intro": "Next week ({{weekStart}}), try about {{setsMin}} to {{setsMax}}% of your usual sets at {{loadMin}} to {{loadMax}}% of your usual weights.",
+        "targets": "Hard sets per muscle",
+        "adviceOnly": "This is a suggestion only. Nothing in your plans or programs has been changed.",
+        "ok": "No deload needed right now.",
+        "notEnoughData": "Log a few weeks of strength training to get a deload suggestion.",
+        "recentlyDeloaded": "You trained lighter last week, so no deload is suggested."
+      },
+      "reason": {
+        "e1rm_dropping": "Estimated max is down {{value}}% from its peak: {{items}}.",
+        "e1rm_stalled": "No new estimated max for two or more weeks: {{items}}.",
+        "rpe_rising": "The same weights feel harder ({{items}}).",
+        "high_volume": "Two weeks in a row above {{max}} sets for {{items}}.",
+        "readiness_low": "Training readiness is {{value}}% below your recent baseline.",
+        "hrv_low": "Overnight HRV is {{value}}% below your recent baseline."
+      }
     }
   },
   "customCategories": {
@@ -8393,6 +8467,15 @@
     "title": "Equipment",
     "shoesSubtitle": "Running shoes and their mileage",
     "platesSubtitle": "The bars and plates you own, for the plate calculator"
+  },
+  "workoutNotes": {
+    "title": "Notes",
+    "empty": "No notes yet.",
+    "add": "Add note",
+    "edit": "Edit note",
+    "placeholder": "How did it feel? Anything to remember?",
+    "syncedHint": "Your note stays when this workout syncs again.",
+    "saved": "Note saved"
   },
   "shoes": {
     "title": "Shoes",
@@ -8643,6 +8726,7 @@
     "unitMi": "mi",
     "unitKm": "km",
     "unitBpm": "bpm",
+    "calories": "Calories (est.)",
     "bar": {
       "recording": "Recording",
       "saveHint": "Tap to review and save",
@@ -9478,7 +9562,9 @@
       "measurementTimeline": "Measurement timeline",
       "oralCareBrushesChart": "Brushes per day chart",
       "oralCareMinutesChart": "Minutes brushing chart",
-      "oralCareSummary": "Streaks and other care"
+      "oralCareSummary": "Streaks and other care",
+      "expenditureChart": "Expenditure chart",
+      "strengthVolume": "Weekly muscle volume"
     },
     "hydrationSections": "Hydration report",
     "measurementsSections": "Measurements report",
@@ -10238,6 +10324,11 @@
       "indoor": "Treadmill",
       "indoorNote": "On a treadmill nothing is tracked by GPS. The test is timed, and when you finish you enter the distance your treadmill shows and its incline. It is saved as an indoor run and marked as a fitness test.",
       "outdoorNote": "Outdoors the test is recorded with your phone’s GPS, as a run, and marked as a fitness test on the activity.",
+      "watchNote": "Your watch records the test with its own GPS and heart rate sensor, and your phone scores it when the run reaches it. It buzzes when you reach the mark, and says so with voice cues on.",
+      "inclineTitle": "Treadmill incline (%)",
+      "inclineInvalid": "Enter an incline from 0 to 15.",
+      "inclineHint": "The watch run is scored with this incline. 1% counts the same as flat ground outdoors. Leave it empty if you do not know it.",
+      "indoorWatchNote": "Your watch records the treadmill test and your phone scores it when the run reaches it. Start the treadmill and the watch together. For the 5K, finish the run when the treadmill shows 5 km. When you end the run, enter the distance the treadmill showed on the watch so the result is read from it.",
       "sameAsLast": "Suggested because your last test was the same."
     },
     "delete": {
@@ -10250,7 +10341,7 @@
     "result": {
       "missing": "This test is no longer saved.",
       "when": "{{date}} · {{test}}",
-      "derived": "Threshold pace {{pace}}. As a 5K that is about {{time}}.",
+      "derivedWithRace": "5K pace {{race}} ({{time}}). Threshold pace {{pace}} is the slower pace you could hold for about an hour.",
       "changeTitle": "Since your test on {{date}}",
       "changeThreshold": "Threshold pace: {{change}}.",
       "pacesTitle": "Your training paces",
