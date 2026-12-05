@@ -1659,7 +1659,9 @@
         "challengeWeek": "Lider tygodnia",
         "challengeWeekSubtitle": "Ostatni wieczór każdego tygodnia wyzwania: kto prowadzi w każdym cotygodniowym wyzwaniu, w którym bierzesz udział",
         "challenges": "Wyzwania",
-        "immunizations": "Szczepienia"
+        "immunizations": "Szczepienia",
+        "immunizationReminders": "Przypomnienia o szczepieniach",
+        "immunizationRemindersSubtitle": "Przypomnienie tydzień przed terminem szczepienia oraz w dniu terminu"
     },
     "workoutSettings": {
         "title": "Ustawienia treningu",
@@ -5233,7 +5235,8 @@
             "updateExercise": "Nie udało się zaktualizować ćwiczenia",
             "deleteExercise": "Nie udało się usunąć ćwiczenia",
             "editPermission": "Nie masz uprawnień do edycji tego ćwiczenia.",
-            "deletePermission": "Nie masz uprawnień do usunięcia tego ćwiczenia."
+            "deletePermission": "Nie masz uprawnień do usunięcia tego ćwiczenia.",
+            "updateNotes": "Nie udało się zapisać notatki"
         },
         "confirm": {
             "deleteWorkoutTitle": "Usunąć trening?",
@@ -5783,6 +5786,42 @@
             "title": "Nastrój",
             "loadFailed": "Nie udało się wczytać danych o nastroju",
             "empty": "Brak zapisanego nastroju w tym okresie"
+        },
+        "bloodPressure": {
+            "title": "Ciśnienie krwi",
+            "loadFailed": "Nie udało się wczytać danych ciśnienia krwi",
+            "empty": "Brak pomiarów ciśnienia krwi w tym okresie"
+        },
+        "expenditure": {
+            "title": "Wydatek energetyczny",
+            "subtitle": "Szacowane dzienne spalanie energii, obliczone na podstawie masy ciała i zapisów żywienia. To szacunek, a nie pomiar.",
+            "loadFailed": "Nie udało się wczytać szacunku wydatku energetycznego",
+            "emptyTitle": "Za mało danych w tym okresie",
+            "emptyBody": "Osobisty szacunek wymaga co najmniej {{weighIns}} ważeń rozłożonych na {{span}} dni oraz {{calorieDays}} dni zapisanego jedzenia. Do tego czasu aplikacja używa wzoru opartego na Twoim profilu.",
+            "emptyProgress": "Dotychczas policzono: {{weighIns}} ważeń i {{calorieDays}} dni jedzenia.",
+            "now": "Teraz",
+            "avgIntake": "Średnie spożycie",
+            "status": "Status",
+            "weeklyNote": "Jeden punkt na tydzień przy tak długim zakresie. Każdy punkt jest obliczany na podstawie Twoich zapisów i ustawień kalorycznych z tamtego dnia.",
+            "dailyNote": "Każdy dzień jest obliczany na podstawie Twoich zapisów i ustawień kalorycznych z tamtego dnia, więc poprawienie starego wpisu przelicza przeszłość.",
+            "legend": {
+                "held": "Brak ostatniego ważenia",
+                "fading": "Zanikanie",
+                "fallback": "Tylko wzór"
+            },
+            "limit": {
+                "above": "Twoje zapisy wskazują wyższą wartość. Ograniczono do {{value}} {{unit}} od wzoru; sprawdź, czy poziom aktywności nie jest zbyt niski.",
+                "below": "Twoje zapisy wskazują niższą wartość. Ograniczono do {{value}} {{unit}} od wzoru; sprawdź, czy poziom aktywności nie jest zbyt wysoki.",
+                "unknown": "Ograniczono do {{value}} {{unit}} od wzoru. Sprawdź poziom aktywności."
+            },
+            "state": {
+                "atLimit": "Na limicie",
+                "measured": "Szacunek adaptacyjny",
+                "learning": "Nadal się uczy",
+                "held": "Przeniesiony (brak ostatniego ważenia)",
+                "fading": "Wraca stopniowo do wzoru",
+                "fallback": "Szacunek ze wzoru (niezmierzony)"
+            }
         }
     },
     "exerciseLibrary": {
@@ -7857,6 +7896,37 @@
             "formLabel": "Forma",
             "title": "Gotowość i forma",
             "subtitle": "Twoja dzisiejsza gotowość, na podstawie formy treningowej, snu i spoczynkowego tętna."
+        },
+        "volume": {
+            "title": "Tygodniowa objętość mięśniowa",
+            "subtitle": "Serie robocze na mięsień w zestawieniu z {{min}}–{{max}} tygodniowo. Seria liczy się jako 1 dla mięśni głównych i 0,5 dla mięśni pomocniczych; rozgrzewki i serie zapisane jako łatwe są pomijane.",
+            "thisWeek": "Bieżący tydzień",
+            "lastWeek": "Zeszły tydzień",
+            "noSets": "Brak serii roboczych w ostatnich tygodniach.",
+            "loadFailed": "Nie udało się wczytać tygodniowej objętości mięśniowej.",
+            "status": {
+                "under": "Poniżej",
+                "inRange": "W zakresie",
+                "over": "Powyżej",
+                "building": "Budowanie"
+            },
+            "deload": {
+                "title": "Rozważ lżejszy tydzień",
+                "intro": "W przyszłym tygodniu ({{weekStart}}) spróbuj około {{setsMin}}–{{setsMax}}% zwykłej liczby serii przy {{loadMin}}–{{loadMax}}% zwykłych obciążeń.",
+                "targets": "Serie robocze na mięsień",
+                "adviceOnly": "To tylko sugestia. Nic w Twoich planach ani programach nie zostało zmienione.",
+                "ok": "Teraz deload nie jest potrzebny.",
+                "notEnoughData": "Zapisz kilka tygodni treningu siłowego, aby otrzymać sugestię deloadu.",
+                "recentlyDeloaded": "W zeszłym tygodniu trening był lżejszy, więc deload nie jest sugerowany."
+            },
+            "reason": {
+                "e1rm_dropping": "Szacowany maks. spadł o {{value}}% od szczytu: {{items}}.",
+                "e1rm_stalled": "Brak nowego szacowanego maks. od dwóch lub więcej tygodni: {{items}}.",
+                "rpe_rising": "Te same obciążenia wydają się trudniejsze ({{items}}).",
+                "high_volume": "Dwa tygodnie z rzędu powyżej {{max}} serii dla: {{items}}.",
+                "readiness_low": "Gotowość treningowa jest o {{value}}% poniżej Twojej ostatniej wartości bazowej.",
+                "hrv_low": "HRV w nocy jest o {{value}}% poniżej Twojej ostatniej wartości bazowej."
+            }
         }
     },
     "aiSettings": {
@@ -8686,7 +8756,8 @@
             "noRange": "Dodaj datę urodzenia w profilu, aby widzieć zakres tętna dla Strefy 2. Do tego czasu kieruj się testem mowy.",
             "zoneCheck": "Kontrola strefy: przebiegnij tę sama płaską, znaną trasę z tym samym wysiłkiem co poprzednio i zanotuj tempo i odczucie łatwości. Jeśli to samo tętno daje teraz szybsze tempo, Twoja wydolność tlenowa rośnie.",
             "driftNote": "Tętno dryfuje w górę o kilka uderzeń podczas długiego biegu, dlatego górna granica zakresu lekko się poluzowuje po 20 minutach."
-        }
+        },
+        "calories": "Kalorie (szac.)"
     },
     "goals": {
         "title": "Cele",
@@ -9134,7 +9205,9 @@
             "oralCareBrushesChart": "Wykres szczotkowań dziennie",
             "oralCareMinutesChart": "Wykres minut szczotkowania",
             "oralCareSummary": "Serie i inne zabiegi",
-            "sleepNeed": "Zapotrzebowanie na sen dziś w nocy"
+            "sleepNeed": "Zapotrzebowanie na sen dziś w nocy",
+            "expenditureChart": "Wykres wydatku energetycznego",
+            "strengthVolume": "Tygodniowa objętość mięśniowa"
         },
         "hydrationSections": "Raport nawodnienia",
         "measurementsSections": "Raport pomiarów",
@@ -10454,7 +10527,12 @@
             "indoor": "Bieżnia",
             "indoorNote": "Na bieżni nic nie jest śledzone przez GPS. Test jest mierzony czasowo, a po zakończeniu wpisujesz dystans z bieżni i jej nachylenie. Zapisuje się jako bieg w pomieszczeniu oznaczony jako test wydolnościowy.",
             "outdoorNote": "Na zewnątrz test jest nagrywany GPS-em telefonu, jako bieg, i oznaczany jako test wydolnościowy na aktywności.",
-            "sameAsLast": "Sugerowane, bo Twój ostatni test był taki sam."
+            "sameAsLast": "Sugerowane, bo Twój ostatni test był taki sam.",
+            "watchNote": "Zegarek rejestruje test własnym GPS i czujnikiem tętna, a telefon ocenia go, gdy bieg dotrze do niego. Zegarek zawibruje po osiągnięciu punktu i poinformuje o tym, gdy wskazówki głosowe są włączone.",
+            "inclineTitle": "Nachylenie bieżni (%)",
+            "inclineInvalid": "Podaj nachylenie od 0 do 15.",
+            "inclineHint": "Bieg na zegarku jest oceniany z tym nachyleniem. 1% liczy się tak samo jak płaski grunt na zewnątrz. Pozostaw puste, jeśli go nie znasz.",
+            "indoorWatchNote": "Zegarek rejestruje test na bieżni, a telefon ocenia go, gdy bieg dotrze do niego. Uruchom bieżnię i zegarek jednocześnie. W przypadku 5K zakończ bieg, gdy bieżnia pokaże 5 km. Po zakończeniu biegu wpisz na zegarku dystans pokazany przez bieżnię, aby wynik został z niego odczytany."
         },
         "delete": {
             "title": "Usunąć ten test?",
@@ -10474,7 +10552,8 @@
             "5k": "5 km w {{time}}",
             "cooperMiles": "{{distance}} mi w 12 minut",
             "cooperMeters": "{{distance}} m w 12 minut",
-            "30min": "{{pace}} w ostatnich 20 minutach"
+            "30min": "{{pace}} w ostatnich 20 minutach",
+            "derivedWithRace": "Tempo 5K {{race}} ({{time}}). Tempo progowe {{pace}} to wolniejsze tempo utrzymywane przez około godzinę."
         },
         "describe": {
             "5k": "Przebiegnij 5 km tak szybko, jak potrafisz równomiernie. Twój czas ustala Twoje tempa.",
@@ -11581,6 +11660,14 @@
         "bloodPressure": {
             "title": "Ciśnienie krwi",
             "description": "Rejestruj pomiary ciśnienia krwi i śledź trend."
+        },
+        "fasting": {
+            "title": "Post",
+            "description": "Odmierzaj posty z celem, historią i raportem. Gdy funkcja jest wyłączona, alerty celów są wstrzymane i wracają po jej włączeniu; rozpoczęty post trwa nadal."
+        },
+        "immunizations": {
+            "title": "Szczepienia",
+            "description": "Prowadź rejestr przyjętych szczepionek z dawką, numerem partii i datą następnego szczepienia."
         }
     },
     "offline": {
@@ -12453,7 +12540,22 @@
             "saved_one": "Zapisano {{count}} szczepienie",
             "saved_few": "Zapisano {{count}} szczepienia",
             "saved_many": "Zapisano {{count}} szczepień",
-            "scanFailed": "Nie udało się odczytać tego dokumentu."
+            "scanFailed": "Nie udało się odczytać tego dokumentu.",
+            "accountChanged": "Konto zmieniło się po odczytaniu tego dokumentu. Nic nie zostało zapisane. Zaimportuj dokument ponownie.",
+            "cameraDenied": "Dostęp do aparatu jest potrzebny, aby zrobić zdjęcie.",
+            "chooseAnother": "Wybierz inny dokument",
+            "choosePdf": "Wybierz PDF",
+            "choosePhoto": "Wybierz zdjęcie lub zrzut ekranu",
+            "include": "Uwzględnij {{name}}",
+            "nothingNew": "Nie zapisano nic nowego. Te szczepienia były już zapisane.",
+            "pickFailed": "Nie udało się otworzyć tego pliku.",
+            "reviewHint": "Sprawdź szczepienia z dokumentem. Te, które masz już zapisane na ten dzień, są domyślnie odznaczone.",
+            "saveCount_one": "Zapisz {{count}} szczepienie",
+            "saveCount_few": "Zapisz {{count}} szczepienia",
+            "saveCount_many": "Zapisz {{count}} szczepień",
+            "saveFailed": "Nie udało się potwierdzić zapisania wpisów. Sprawdź listę szczepień przed ponowną próbą.",
+            "takePhoto": "Zrób zdjęcie",
+            "tooLarge": "Ten PDF jest zbyt duży, aby go odczytać (limit 14 MB)."
         },
         "loadFailed": "Nie udało się wczytać Twoich szczepień.",
         "lot": "Numer partii",
@@ -12464,6 +12566,22 @@
             "dueSoon": "Wkrótce",
             "overdue": "Po terminie"
         },
-        "vaccine": "Szczepionka"
+        "vaccine": "Szczepionka",
+        "form": {
+            "accountChanged": "Konto zmieniło się, gdy ten formularz był otwarty. Nic nie zostało zapisane."
+        },
+        "moreActions": "Więcej działań",
+        "nextDue": "Następne szczepienie",
+        "nextDueOptional": "Następne szczepienie (opcjonalnie)",
+        "notSet": "Nie ustawiono"
+    },
+    "workoutNotes": {
+        "title": "Notatki",
+        "empty": "Brak notatek.",
+        "add": "Dodaj notatkę",
+        "edit": "Edytuj notatkę",
+        "placeholder": "Jakie były odczucia? Co warto zapamiętać?",
+        "syncedHint": "Twoja notatka zostanie zachowana przy kolejnej synchronizacji treningu.",
+        "saved": "Notatka zapisana"
     }
 }
