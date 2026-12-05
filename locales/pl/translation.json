@@ -15,7 +15,8 @@
         "symptoms": "Objawy",
         "sparkyFitnessV": "SparkyFitness v{{version}}",
         "labs": "Wyniki badań",
-        "challenges": "Wyzwania"
+        "challenges": "Wyzwania",
+        "immunizations": "Szczepienia"
     },
     "aboutDialog": {
         "title": "O SparkyFitness",
@@ -1692,7 +1693,16 @@
             "bacEliminationRateHint": "Pomiędzy {{min}} a {{max}}, zawsze w ‰ na godzinę. {{default}} to typowa średnia.",
             "bacDisplayUnit": "Jednostka alkoholu we krwi",
             "bacPermille": "Promile (‰)",
-            "bacPercent": "Procent (%)"
+            "bacPercent": "Procent (%)",
+            "weightTrendSmoothing": "Wygładzanie trendu wagi",
+            "weightTrendSma": "Średnia 7-dniowa (domyślnie)",
+            "weightTrendEma": "Wykładnicza średnia krocząca",
+            "weightTrendSmoothingHint": "Sposób wygładzania linii trendu wagi i prognozy celu na wykresach. Zmienia to tylko wygląd wykresów; cele kaloryczne są obliczane osobno.",
+            "weightTrendEmaAlpha": "Udział wagi z każdego nowego dnia",
+            "weightTrendEmaAlphaValue": "{{percent}}% z każdego nowego dnia",
+            "weightTrendEmaSmoother": "Płynniejszy",
+            "weightTrendEmaQuicker": "Szybszy",
+            "weightTrendEmaHint": "Każde nowe ważenie przesuwa trend o taką część drogi do niego. Wyższa wartość reaguje szybciej; niższa lepiej ukrywa codzienne wahania."
         },
         "waterTracking": {
             "title": "Śledzenie wody",
@@ -2390,7 +2400,13 @@
                 "rangeInvalidSkipped": "nieprawidłowy zakres: {{count}}",
                 "partialImportWithErrors": "{{success}}. Błędy: {{errors}}",
                 "importFailed": "Nie udało się zaimportować dokumentacji klinicznej",
-                "readFailed": "Nie udało się odczytać dokumentu medycznego"
+                "readFailed": "Nie udało się odczytać dokumentu medycznego",
+                "countsSummaryAll": "Parametry życiowe: {{vitals}} · Wyniki badań: {{labs}} · Szczepienia: {{immunizations}}",
+                "countsSummaryImmunizations": "Parametry życiowe: {{vitals}} · Szczepienia: {{immunizations}}",
+                "toggleImmunizations": "Przełącz import szczepień",
+                "immunizationsTab": "Szczepienia",
+                "noImmunizations": "Nie znaleziono szczepień w dokumencie",
+                "vaccine": "Szczepienie"
             }
         },
         "developerResources": {
