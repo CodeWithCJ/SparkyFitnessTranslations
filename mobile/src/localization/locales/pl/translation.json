@@ -12430,5 +12430,40 @@
     },
     "writebackVo2Max": {
         "label": "Szacowane VO2 max"
+    },
+    "immunizations": {
+        "add": "Dodaj szczepienie",
+        "administeredBy": "Podane przez",
+        "code": "Kod szczepionki (opcjonalnie)",
+        "date": "Data podania",
+        "dateFuture": "Data podania nie może być w przyszłości.",
+        "deleteFailed": "Nie udało się usunąć szczepienia",
+        "deleteMessage": "Usunąć ten wpis szczepienia? Tej operacji nie można cofnąć.",
+        "deleteTitle": "Usuń szczepienie",
+        "dose": "Numer dawki",
+        "doseInvalid": "Numer dawki musi mieścić się w zakresie od 1 do 20.",
+        "doseShort": "Dawka {{n}}",
+        "dueBeforeGiven": "Data następnego szczepienia nie może być wcześniejsza niż data podania.",
+        "empty": "Brak szczepień. Dodaj przyjęte szczepionki, aby mieć je w jednym miejscu.",
+        "import": {
+            "alreadyRecorded": "Już zapisano",
+            "cta": "Importuj z dokumentu",
+            "intro": "Wybierz PDF z dokumentacją szczepień albo zdjęcie lub zrzut ekranu. Twój dostawca AI odczyta dokument, a Ty sprawdzisz szczepienia, zanim cokolwiek zostanie zapisane. Sam plik nie jest przechowywany.",
+            "reading": "Odczytywanie dokumentu...",
+            "saved_one": "Zapisano {{count}} szczepienie",
+            "saved_few": "Zapisano {{count}} szczepienia",
+            "saved_many": "Zapisano {{count}} szczepień",
+            "scanFailed": "Nie udało się odczytać tego dokumentu."
+        },
+        "loadFailed": "Nie udało się wczytać Twoich szczepień.",
+        "lot": "Numer partii",
+        "notesPlaceholder": "Dodaj notatkę (opcjonalnie)",
+        "saveFailed": "Nie udało się zapisać szczepienia",
+        "site": "Miejsce podania",
+        "status": {
+            "dueSoon": "Wkrótce",
+            "overdue": "Po terminie"
+        },
+        "vaccine": "Szczepionka"
     }
 }
