@@ -168,6 +168,17 @@
             "subtitle": "Dla wykresów glukozy.",
             "saveFailed": "Nie udało się zapisać jednostki glukozy.",
             "loadFailed": "Nie udało się wczytać ustawienia. Dotknij, aby spróbować ponownie."
+        },
+        "weightTrendSmoothing": {
+            "title": "Wygładzanie trendu wagi",
+            "subtitle": "Jak wygładzane są linia trendu wagi i data celu na wykresach. Nie wpływa to na cele kaloryczne.",
+            "sma": "Średnia 7-dniowa",
+            "ema": "Wykładnicze",
+            "strengthTitle": "Siła wygładzania",
+            "strengthSubtitle": "Wyższy udział szybciej reaguje na nowe ważenie; niższy lepiej ukrywa codzienne wahania.",
+            "strengthValue": "{{percent}}% z każdego nowego dnia",
+            "saveFailed": "Nie udało się zapisać wygładzania trendu wagi.",
+            "loadFailed": "Nie udało się wczytać preferencji. Dotknij, aby ponowić."
         }
     },
     "languageSettings": {
@@ -272,7 +283,8 @@
             "oralCare": "Przypomnienia o szczotkowaniu",
             "mindfulness": "Timer medytacji",
             "challenges": "Wyzwania",
-            "coaches": "Trenerzy"
+            "coaches": "Trenerzy",
+            "immunizations": "Przypomnienia o szczepieniach"
         },
         "actions": {
             "completeSet": "Wykonaj serię",
@@ -338,6 +350,13 @@
             "bodyWithOwn": "{{leader}} prowadzi z wynikiem {{total}}. Jesteś #{{rank}} z wynikiem {{ownTotal}}. Tydzień kończy się dziś wieczorem.",
             "bodyYouLead": "Prowadzisz z wynikiem {{total}}. Tydzień kończy się dziś wieczorem.",
             "title": "{{name}}: kto prowadzi w tym tygodniu"
+        },
+        "immunization": {
+            "title": "Zbliża się szczepienie",
+            "dueToday": "{{name}} — szczepienie jest dziś.",
+            "dueSoon_one": "{{name}}: szczepienie za {{count}} dzień.",
+            "dueSoon_few": "{{name}}: szczepienie za {{count}} dni.",
+            "dueSoon_many": "{{name}}: szczepienie za {{count}} dni."
         }
     },
     "activeWorkout": {
@@ -895,7 +914,9 @@
             "challenges": "Wyzwania",
             "challengesSubtitle": "Rankingi grupowe ze znajomymi i rodziną",
             "bloodPressure": "Ciśnienie krwi",
-            "bloodPressureSubtitle": "Pomiary, średnie i trend"
+            "bloodPressureSubtitle": "Pomiary, średnie i trend",
+            "immunizations": "Szczepienia",
+            "immunizationsSubtitle": "Szczepienia, które przyjąłeś, i termin następnego"
         },
         "duplicateExercise": "Zduplikuj ćwiczenie",
         "symptomLog": "Zapis objawu",
@@ -959,7 +980,11 @@
         "offlineSettings": "Offline",
         "bloodPressure": "Ciśnienie krwi",
         "bloodPressureAdd": "Dodaj pomiar",
-        "bloodPressureEdit": "Edytuj pomiar"
+        "bloodPressureEdit": "Edytuj pomiar",
+        "immunizations": "Szczepienia",
+        "immunizationAdd": "Dodaj szczepienie",
+        "immunizationEdit": "Edytuj szczepienie",
+        "immunizationImport": "Importuj zapis"
     },
     "healthMetrics": {
         "steps": "Kroki",
@@ -1633,7 +1658,8 @@
         "oralCareAddReminder": "Dodaj przypomnienie",
         "challengeWeek": "Lider tygodnia",
         "challengeWeekSubtitle": "Ostatni wieczór każdego tygodnia wyzwania: kto prowadzi w każdym cotygodniowym wyzwaniu, w którym bierzesz udział",
-        "challenges": "Wyzwania"
+        "challenges": "Wyzwania",
+        "immunizations": "Szczepienia"
     },
     "workoutSettings": {
         "title": "Ustawienia treningu",
