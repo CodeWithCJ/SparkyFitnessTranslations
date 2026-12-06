@@ -44,7 +44,13 @@
             "uploading": "Hochladen...",
             "pleaseSelectAnImageFile": "Bitte wähle eine Bilddatei aus",
             "imageMustBeLessThan": "Das Bild muss kleiner als 5 MB sein",
-            "user": "Benutzer"
+            "user": "Benutzer",
+            "menstruationStatus": "Menstruationsstatus",
+            "menstruationNotSet": "Nicht festgelegt",
+            "menstruating": "Menstruierend",
+            "notMenstruating": "Keine Periode (z. B. Langzeitzyklus)",
+            "postmenopausal": "Postmenopausal",
+            "menstruationStatusHint": "Optional. Wird nur von den D-A-CH- und EFSA-Nährwertoptionen ausgewertet, um den passenden Referenzwert zu wählen."
         },
         "preferences": {
             "title": "Einstellungen",
@@ -1132,7 +1138,12 @@
                 "BALANCED": "Ausgewogen (max. 15 %)",
                 "WHO_IDEAL": "WHO-Idealwert (5 % der Kalorien)",
                 "WHO_MAXIMUM": "WHO-Maximum (10 % der Kalorien)",
-                "AHA_FIXED": "AHA-Festwert (36 g Männer / 25 g Frauen)"
+                "AHA_FIXED": "AHA-Festwert (36 g Männer / 25 g Frauen)",
+                "DACH_REFERENCE": "D-A-CH-Referenzwerte (DGE/ÖGE)",
+                "EFSA_DRV": "EFSA-Referenzwerte für die Nährstoffzufuhr"
+            },
+            "vitaminLabels": {
+                "EFSA_DRV": "EFSA-Referenzwerte für die Nährstoffzufuhr (Vitamin A als RE)"
             }
         },
         "cnf": {
@@ -6479,12 +6490,16 @@
             "mineralAlgorithms": {
                 "RDA_STANDARD": "RDA-Standard (nach Alter/Geschlecht)",
                 "ATHLETIC_PERFORMANCE": "Sportliche Leistung",
-                "HEART_HEALTH": "Herzgesundheit (natriumarm)"
+                "HEART_HEALTH": "Herzgesundheit (natriumarm)",
+                "DACH_REFERENCE": "D-A-CH-Referenzwerte (DGE/ÖGE)",
+                "EFSA_DRV": "EFSA-Referenzwerte für die Nährstoffzufuhr"
             },
             "vitaminAlgorithms": {
                 "RDA_STANDARD": "RDA-Standard",
                 "IMMUNE_SUPPORT": "Unterstützung des Immunsystems",
-                "ANTIOXIDANT_FOCUS": "Schwerpunkt Antioxidantien"
+                "ANTIOXIDANT_FOCUS": "Schwerpunkt Antioxidantien",
+                "DACH_REFERENCE": "D-A-CH-Referenzwerte (DGE/ÖGE)",
+                "EFSA_DRV": "EFSA-Referenzwerte für die Nährstoffzufuhr (Vitamin A als RE)"
             },
             "sugarAlgorithms": {
                 "WHO_GUIDELINES": "WHO-Leitlinien (max. 10%)",
@@ -7938,7 +7953,9 @@
         "errorLoadingHeight": "Die letzte Größenmessung konnte nicht geladen werden.",
         "errorLoadingWeight": "Das letzte Gewicht konnte nicht geladen werden.",
         "errorLoadingBmr": "Der zuletzt gemessene BMR konnte nicht geladen werden.",
-        "rawSeries": "Datenreihe"
+        "rawSeries": "Datenreihe",
+        "rawSeriesReadings_one": "Messreihe, {{count}} Messwert",
+        "rawSeriesReadings_other": "Messreihe, {{count}} Messwerte"
     },
     "mfaChallenge": {
         "challengeTitle": "MFA-Bestätigung",
@@ -11343,7 +11360,7 @@
         "confirmSync": "Nährwert-Sync bestätigen",
         "syncReviewHelp": "Prüfe und bestätige die aktuellen Nährwerte der gespeicherten Mahlzeit, bevor du Mealie aktualisierst. Änderungen im Tagebuch erfolgen separat.",
         "syncNeedsCompleteMeal": "Prüfe die Zutaten der gespeicherten Mahlzeit und vervollständige deren Nährwerte vor dem Synchronisieren.",
-        "sourceIngredient": "Mealie-Zutat",
+        "sourceIngredient": "Ursprungszutat",
         "savedChoice": "Gespeicherte Auswahl",
         "savedSuggestion": "Vorschlag aus früherem Import",
         "confirmSavedChoice": "Gespeicherte Auswahl bestätigen",
@@ -11374,13 +11391,13 @@
         "nutritionSummary": "Nährwertvorschau (gesamtes Rezept)",
         "totalEnergyNutrition": "{{calories}} {{energyUnit}} · P {{protein}} g · KH {{carbs}} g · F {{fat}} g",
         "nutritionPending": "Bestätige alle Zutaten mit vollständigen Nährwerten und kompatiblen Einheiten, um die Gesamtwerte des Rezepts anzuzeigen. Unbekannte Werte werden nicht als null gezählt.",
-        "title": "Mealie-Zutaten importieren",
-        "description": "Erstelle aus einem Mealie-Rezept eine wiederverwendbare Mahlzeit mit nährwertbasierten Lebensmitteln. Der Nährwert-Sync erfolgt nach dem Speichern separat.",
-        "provider": "Mealie-Anbieter",
-        "selectProvider": "Mealie-Anbieter auswählen",
+        "title": "Rezeptzutaten importieren",
+        "description": "Erstelle aus einem Rezept eine wiederverwendbare Mahlzeit mit nährwertbasierten Lebensmitteln. Der Mealie-Nährwert-Sync erfolgt nach dem Speichern separat.",
+        "provider": "Rezeptanbieter",
+        "selectProvider": "Rezeptanbieter wählen",
         "loadingProviders": "Anbieter werden geladen…",
-        "configureProvider": "Füge zuerst unter Einstellungen → Externe Anbieter einen aktiven persönlichen Mealie-Anbieter hinzu.",
-        "searchRecipes": "Mealie-Rezepte durchsuchen",
+        "configureProvider": "Füge zuerst unter Einstellungen → Externe Anbieter einen aktiven persönlichen Mealie-, Tandoor- oder Norish-Anbieter hinzu.",
+        "searchRecipes": "Rezepte durchsuchen",
         "search": "Suchen",
         "explicitUnitAmount": "Gib die Gesamtmenge für das Rezept in {{unit}} ein oder hinterlege eine explizite Einheitenumrechnung. Die Quellmenge wird nicht zwischen inkompatiblen Einheiten umgerechnet.",
         "loadingRecipes": "Rezepte werden geladen…",
@@ -11442,9 +11459,31 @@
         "recipeYield_one": "Rezept ergibt {{servings}} Portion",
         "recipeYield_other": "Rezept ergibt {{servings}} Portionen",
         "noDeclaredNutrition": "Keine Nährwerte angegeben",
-        "missingNutritionHint": "Für dieses Mealie-Rezept sind keine Nährwerte angegeben. Berechne sie anhand der zugeordneten Zutaten.",
+        "missingNutritionHint": "Dieses Rezept hat keine angegebenen Nährwerte. Berechne sie aus den zugeordneten Zutaten.",
         "importAsMeal": "Zutaten als Mahlzeit importieren",
-        "searchMacros": "Protein {{protein}} g · Kohlenhydrate {{carbs}} g · Fett {{fat}} g"
+        "searchMacros": "Protein {{protein}} g · Kohlenhydrate {{carbs}} g · Fett {{fat}} g",
+        "weightHelpLabel": "Ungefähres Gewicht nach dem Kochen",
+        "removeIngredient": "{{name}} entfernen",
+        "columnActions": "Aktionen",
+        "columnIngredient": "Rezeptzutat",
+        "columnMatched": "Zugeordnetes Lebensmittel & Menge",
+        "confirmAllSuggested": "Alle Vorschläge bestätigen",
+        "hideAlternatives": "Weitere Treffer ausblenden",
+        "matchingProgress": "Zuordnung {{done}}/{{total}}…",
+        "noFoodMatchedYet": "Noch kein Lebensmittel zugeordnet, suche oder starte Vorschläge.",
+        "perServingPreview": "Pro Portion",
+        "suggestingProgress": "Vorschläge {{done}}/{{total}}…",
+        "macroProteinShort": "E {{value}} g",
+        "macroCarbsShort": "KH {{value}} g",
+        "macroFatShort": "F {{value}} g",
+        "macroProteinVerbose": "{{value}} g Eiweiß",
+        "macroCarbsVerbose": "{{value}} g Kohlenhydrate",
+        "macroFatVerbose": "{{value}} g Fett",
+        "perServingSuffix": "pro Portion",
+        "ingredientCount_one": "{{count}} Zutat",
+        "ingredientCount_other": "{{count}} Zutaten",
+        "otherMatches_one": "{{count}} weiterer Treffer",
+        "otherMatches_other": "{{count}} weitere Treffer"
     },
     "healthActivityTypes": {
         "american_football": "American Football",
@@ -12371,7 +12410,11 @@
             "readFailed": "Datei konnte nicht geöffnet werden.",
             "reviewHint": "Prüfe die Impfungen anhand deines Nachweises. Bereits für diesen Tag erfasste Einträge sind standardmäßig abgewählt.",
             "saveFailed": "Einträge konnten nicht gespeichert werden. Es wurde nichts gespeichert.",
-            "tooLarge": "Diese Datei ist zu groß zum Auslesen (Limit: 14 MB)."
+            "tooLarge": "Diese Datei ist zu groß zum Auslesen (Limit: 14 MB).",
+            "save_one": "{{count}} Impfung speichern",
+            "save_other": "{{count}} Impfungen speichern",
+            "saved_one": "{{count}} Impfung gespeichert",
+            "saved_other": "{{count}} Impfungen gespeichert"
         },
         "dateRequired": "Gib das Impfdatum ein.",
         "dueInvalid": "Gib ein gültiges Datum für die nächste Fälligkeit ein.",
