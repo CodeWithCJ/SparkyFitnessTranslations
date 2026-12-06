@@ -11032,7 +11032,7 @@
         "incompleteCoreNutrition": "Grundnährwerte sind unvollständig. Wähle eine vollständige Lebensmittelvariante.",
         "sourceAmount": "Ursprüngliche Gesamtmenge (Rezept): {{quantity}} {{unit}}",
         "notProvided": "nicht angegeben",
-        "title": "Mealie-Zutaten importieren",
+        "title": "Rezeptzutaten importieren",
         "loadingRecipes": "Rezepte werden geladen…",
         "noRecipes": "Keine Rezepte gefunden.",
         "mealName": "Name der Mahlzeit",
@@ -11064,7 +11064,7 @@
         "recipeYield_one": "Rezept ergibt {{servings}} Portion",
         "recipeYield_other": "Rezept ergibt {{servings}} Portionen",
         "noDeclaredNutrition": "Keine Nährwerte angegeben",
-        "missingNutritionHint": "Für dieses Mealie-Rezept sind keine Nährwerte angegeben. Berechne sie anhand der zugeordneten Zutaten.",
+        "missingNutritionHint": "Dieses Rezept hat keine angegebenen Nährwerte. Berechne sie aus den zugeordneten Zutaten.",
         "importAsMeal": "Zutaten als Mahlzeit importieren",
         "searchMacros": "Protein {{protein}} g · Kohlenhydrate {{carbs}} g · Fett {{fat}} g",
         "sourceWarning": "Überprüfe das Quellrezept, bevor du die Nährwerte synchronisierst.",
@@ -11099,7 +11099,19 @@
         "next": "Nächste Seite",
         "finishReview": "Bestätige vor dem Speichern alle Zutaten.",
         "amountRequired": "Gib die Menge für das gesamte Rezept in der gewählten Einheit ein. Volumen wird niemals automatisch als Masse behandelt.",
-        "missingServings": "In der Quelle sind keine Portionen angegeben. Gib die Portionsanzahl ein, um das Rezept zum Tracken zu speichern; die Nährwert-Synchronisierung bleibt deaktiviert."
+        "missingServings": "In der Quelle sind keine Portionen angegeben. Gib die Portionsanzahl ein, um das Rezept zum Tracken zu speichern; die Nährwert-Synchronisierung bleibt deaktiviert.",
+        "removeIngredient": "{{name}} entfernen",
+        "confirmAllSuggested": "Alle Vorschläge bestätigen",
+        "matchingProgress": "Zuordnung {{done}}/{{total}}…",
+        "perServingPreview": "Pro Portion",
+        "suggestingProgress": "Vorschläge {{done}}/{{total}}…",
+        "macroProteinShort": "E {{value}} g",
+        "macroCarbsShort": "KH {{value}} g",
+        "macroFatShort": "F {{value}} g",
+        "macroProteinVerbose": "{{value}} g Eiweiß",
+        "macroCarbsVerbose": "{{value}} g Kohlenhydrate",
+        "macroFatVerbose": "{{value}} g Fett",
+        "perServingSuffix": "pro Portion"
     },
     "toolfallback": {
         "used": "Verwendetes Tool",
@@ -12283,7 +12295,9 @@
             "reviewHint": "Gleiche die Impfungen mit deinem Nachweis ab. Bereits an diesem Tag vorhandene Einträge sind standardmäßig deaktiviert.",
             "saveFailed": "Speichern der Einträge konnte nicht bestätigt werden. Prüfe deine Impfliste, bevor du es erneut versuchst.",
             "takePhoto": "Foto aufnehmen",
-            "tooLarge": "Dieses PDF ist zu groß zum Lesen (Limit: 14 MB)."
+            "tooLarge": "Dieses PDF ist zu groß zum Lesen (Limit: 14 MB).",
+            "saved_one": "{{count}} Impfung gespeichert",
+            "saved_other": "{{count}} Impfungen gespeichert"
         },
         "form": {
             "accountChanged": "Das Konto hat sich geändert, während dieses Formular geöffnet war. Es wurde nichts gespeichert."
