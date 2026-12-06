@@ -125,7 +125,9 @@
             "bacEliminationRateHint": "Zwischen {{min}} und {{max}}, immer in ‰ pro Stunde. {{default}} ist ein gängiger Durchschnittswert.",
             "bacDisplayUnit": "Einheit für Blutalkohol",
             "bacPermille": "Promille (‰)",
-            "bacPercent": "Prozent (%)"
+            "bacPercent": "Prozent (%)",
+            "weightTrendSmoothing": "Gewichtstrend-Glättung",
+            "weightTrendEmaAlphaValue": "{{percent}}% jedes neuen Tages"
         },
         "waterTracking": {
             "title": "Wassererfassung",
@@ -835,7 +837,10 @@
                 "title": "Trainingsaktivitäten (FIT)"
             },
             "importButton": "Importieren",
-            "title": "Datenimport"
+            "title": "Datenimport",
+            "clinical": {
+                "immunizationsTab": "Impfungen"
+            }
         },
         "developerResources": {
             "description": "Zugriff auf API-Dokumentation und Ressourcen",
@@ -1614,6 +1619,9 @@
             },
             "aiCoaches": {
                 "description": "KI-Coaches, die deine Ernährung, dein Training und deinen Schlaf im Blick behalten und dir eine kurze Nachricht senden, wenn es etwas Wichtiges gibt. Einrichtung unter Einstellungen → Wohlbefinden → Coaches."
+            },
+            "immunizations": {
+                "description": "Halte deine Impfungen mit Dosis, Chargennummer und nächstem Fälligkeitsdatum fest."
             }
         },
         "foodProviders": {
@@ -3815,7 +3823,8 @@
             "sleep": "Schlaf",
             "mindfulness": "Achtsamkeit",
             "symptoms": "Symptome",
-            "oralCare": "Mundpflege"
+            "oralCare": "Mundpflege",
+            "bloodPressure": "Blutdruck"
         },
         "bmr": "BMR (kcal)",
         "failedToLoadPreviousCustom": "Vorherige benutzerdefinierte Werte konnten nicht geladen werden.",
@@ -4698,7 +4707,19 @@
             "resetZoom": "Zoom zurücksetzen",
             "windowEvents": "Angezeigte Ereignisse"
         },
-        "oralCareTab": "Mundpflege"
+        "oralCareTab": "Mundpflege",
+        "expenditure": {
+            "emptyBody": "Für eine persönliche Schätzung sind mindestens {{weighIns}} Wiegewerte über {{span}} Tage und {{calorieDays}} protokollierte Ernährungstage nötig. Bis dahin nutzt die App eine Profilformel.",
+            "emptyProgress": "Bisher erfasst: {{weighIns}} Wiegewerte und {{calorieDays}} Ernährungstage.",
+            "avgIntake": "Durchschnittszufuhr",
+            "state": {
+                "measured": "Adaptive Schätzung",
+                "learning": "Lernt noch",
+                "held": "Fortgeführt (kein aktueller Wiegewert)",
+                "fading": "Kehrt zur Formel zurück",
+                "fallback": "Formelschätzung (nicht gemessen)"
+            }
+        }
     },
     "reportsTables": {
         "foodDiaryTable": "Tabelle Mahlzeitenübersicht",
@@ -12035,6 +12056,67 @@
             "lying": "Liegend",
             "reclining": "Zurückgelehnt"
         },
-        "pulseValue": "{{value}} bpm"
+        "pulseValue": "{{value}} bpm",
+        "notSet": "Nicht festgelegt"
+    },
+    "immunizations": {
+        "add": "Impfung hinzufügen",
+        "edit": "Impfung bearbeiten",
+        "administeredBy": "Verabreicht von",
+        "code": "Impfstoffcode (optional)",
+        "date": "Verabreichungsdatum",
+        "dateFuture": "Das Verabreichungsdatum darf nicht in der Zukunft liegen.",
+        "deleteFailed": "Impfung konnte nicht gelöscht werden",
+        "deleteMessage": "Diesen Impfeintrag löschen? Das kann nicht rückgängig gemacht werden.",
+        "deleteTitle": "Impfung löschen",
+        "dose": "Dosisnummer",
+        "doseInvalid": "Die Dosisnummer muss zwischen 1 und 20 liegen.",
+        "doseShort": "Dosis {{n}}",
+        "dueBeforeGiven": "Nächste Fälligkeit darf nicht vor dem Impfdatum liegen.",
+        "empty": "Noch keine Impfungen. Füge deine Impfungen hinzu, um sie an einem Ort zu sammeln.",
+        "loadFailed": "Impfungen konnten nicht geladen werden.",
+        "lot": "Chargennummer",
+        "nextDue": "Nächste Fälligkeit (optional)",
+        "notesPlaceholder": "Notiz hinzufügen (optional)",
+        "saveFailed": "Impfung konnte nicht gespeichert werden",
+        "site": "Impfstelle",
+        "status": {
+            "dueSoon": "Bald fällig",
+            "overdue": "Überfällig"
+        },
+        "vaccine": "Impfstoff",
+        "import": {
+            "alreadyRecorded": "Bereits erfasst",
+            "cta": "Aus Nachweis importieren",
+            "intro": "Wähle ein PDF deines Impfnachweises oder ein Foto bzw. einen Screenshot davon. Dein KI-Anbieter liest es aus und du prüfst die Impfungen, bevor etwas gespeichert wird. Die Datei selbst wird nicht gespeichert.",
+            "reading": "Nachweis wird gelesen …",
+            "scanFailed": "Nachweis konnte nicht gelesen werden."
+        }
+    },
+    "strengthVolume": {
+        "title": "Wöchentliches Muskelvolumen",
+        "noSets": "In den letzten Wochen wurden keine harten Sätze protokolliert.",
+        "status": {
+            "under": "Darunter",
+            "over": "Darüber",
+            "building": "Im Aufbau"
+        },
+        "deload": {
+            "title": "Leichtere Woche erwägen",
+            "intro": "Teste nächste Woche (ab {{weekStart}}) etwa {{setsMin}} bis {{setsMax}}% deiner üblichen Sätze bei {{loadMin}} bis {{loadMax}}% deiner üblichen Gewichte.",
+            "targets": "Harte Sätze pro Muskel",
+            "adviceOnly": "Das ist nur ein Vorschlag. An deinen Plänen oder Programmen wurde nichts geändert.",
+            "ok": "Aktuell kein Deload nötig.",
+            "notEnoughData": "Protokolliere ein paar Wochen Krafttraining für einen Deload-Tipp.",
+            "recentlyDeloaded": "Du hast letzte Woche bereits leichter trainiert, daher wird aktuell kein Deload empfohlen."
+        },
+        "reason": {
+            "e1rm_dropping": "Geschätztes 1RM liegt {{value}}% unter dem Höchstwert: {{items}}.",
+            "e1rm_stalled": "Seit mindestens zwei Wochen kein neues geschätztes 1RM: {{items}}.",
+            "rpe_rising": "Gleiche Gewichte fühlen sich schwerer an ({{items}}).",
+            "high_volume": "Zwei Wochen in Folge über {{max}} Sätze bei {{items}}.",
+            "readiness_low": "Trainingsbereitschaft liegt {{value}}% unter deinem jüngsten Basiswert.",
+            "hrv_low": "Nächtliche HRV liegt {{value}}% unter deinem jüngsten Basiswert."
+        }
     }
 }
