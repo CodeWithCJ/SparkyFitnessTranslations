@@ -10499,7 +10499,6 @@
     },
     "fitnessFatigue": {
         "title": "准备度与状态",
-        "subtitle": "依据训练状态、睡眠与静息心率，评估你今天的准备程度。",
         "loadFailed": "准备度与状态加载失败。",
         "outOf": "准备度（满分 100）",
         "fitness": "体能",
@@ -10509,8 +10508,7 @@
         "level": {
             "high": "可以进行高强度训练。",
             "moderate": "适合一般训练，但不建议最高强度。",
-            "low": "尚未恢复。建议轻松一天或休息。",
-            "noData": "数据不足。请记录运动与睡眠以查看准备度。"
+            "low": "尚未恢复。建议轻松一天或休息。"
         },
         "status": {
             "fresh": "状态清爽：近期训练相对你已建立的基准偏轻。",
@@ -10523,12 +10521,6 @@
             "sleep": "睡眠",
             "restingHeartRate": "静息心率",
             "hrv": "HRV"
-        },
-        "vital": {
-            "hrv": "{{current}} ms，对比你平时的 {{baseline}} ms",
-            "hrvNights": "{{current}} ms，对比你平时的 {{baseline}} ms（{{count}} 晚中位数）",
-            "restingHeartRate": "{{current}} bpm，对比你平时的 {{baseline}} bpm",
-            "restingHeartRateNights": "{{current}} bpm，对比你平时的 {{baseline}} bpm（{{count}} 晚中位数）"
         }
     },
     "runEstimates": {

@@ -10648,7 +10648,6 @@
     },
     "fitnessFatigue": {
         "title": "Disposition et forme",
-        "subtitle": "Votre disposition du jour, d'après votre forme d'entraînement, votre sommeil et votre FC au repos.",
         "loadFailed": "Échec du chargement de la disposition et de la forme.",
         "outOf": "disposition sur 100",
         "fitness": "Condition",
@@ -10658,8 +10657,7 @@
         "level": {
             "high": "Prêt pour une séance difficile.",
             "moderate": "Bien pour une séance normale, mais pas la plus dure.",
-            "low": "Pas récupéré. Une journée facile ou du repos est le meilleur choix.",
-            "noData": "Pas encore assez de données. Enregistrez vos séances et votre sommeil pour voir votre disposition."
+            "low": "Pas récupéré. Une journée facile ou du repos est le meilleur choix."
         },
         "status": {
             "fresh": "Frais : l'entraînement récent est léger par rapport à ce que vous avez construit.",
@@ -10672,12 +10670,6 @@
             "sleep": "Sommeil",
             "restingHeartRate": "FC au repos",
             "hrv": "VFC"
-        },
-        "vital": {
-            "hrv": "{{current}} ms contre {{baseline}} ms habituellement",
-            "hrvNights": "{{current}} ms contre {{baseline}} ms habituellement (médiane sur {{count}} nuits)",
-            "restingHeartRate": "{{current}} bpm contre {{baseline}} bpm habituellement",
-            "restingHeartRateNights": "{{current}} bpm contre {{baseline}} bpm habituellement (médiane sur {{count}} nuits)"
         }
     },
     "runEstimates": {
