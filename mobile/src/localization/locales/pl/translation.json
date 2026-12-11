@@ -6446,7 +6446,10 @@
         "showA11y": "Pokaż {{name}}",
         "hiddenSection": "Ukryte",
         "pickedUnavailable": "Ten objaw nie jest już dostępny. Wybierz inny.",
-        "definitionsNotLoaded": "Ładowanie Twoich objawów jeszcze się nie zakończyło. Spróbuj ponownie za chwilę."
+        "definitionsNotLoaded": "Ładowanie Twoich objawów jeszcze się nie zakończyło. Spróbuj ponownie za chwilę.",
+        "bristol": {
+            "label": "Bristol T{{n}}"
+        }
     },
     "waterIntake": {
         "updateFailed": "Błąd",
@@ -8970,6 +8973,13 @@
             "clear": "Wyczyść",
             "saved": "Docelowa masa ciała zapisana.",
             "saveFailed": "Nie udało się zapisać docelowej masy ciała."
+        },
+        "goalsSettings": {
+            "unitGramsShort": "g",
+            "unitPercentShort": "%",
+            "unitGPerKgShort": "g/kg",
+            "referenceWeightRequired": "Wpisz masę odniesienia, aby obliczyć cele g/kg.",
+            "calculatedMacroGrams": "= {{grams}} g"
         }
     },
     "reports": {
@@ -12660,5 +12670,83 @@
         "macroOver": "-{{value}} g",
         "accessibilityLabel": "Bieżące sumy dzienne",
         "toggleHint": "Dotknij, aby przełączać między sumami spożytymi a pozostałymi"
+    },
+    "dailyScores": {
+        "recovery": "Regeneracja",
+        "strain": "Obciążenie",
+        "sleep": "Sen",
+        "dialogHint": "Bliższe spojrzenie na dzisiejsze czynniki. Każdy wynik jest odniesiony do Twojej własnej niedawnej historii.",
+        "illness": "Prawidłowy wynik nie wyklucza choroby, a niski jej nie diagnozuje. Jeśli samopoczucie się nie zgadza, kieruj się samopoczuciem.",
+        "learning": "Uczenie się",
+        "learningRange": "Poznajemy Twoją zwykłą normę. Wynik pojawi się po 14 nocach danych z zegarka lub pierścienia.",
+        "needsWatch": "Wymaga zegarka lub pierścienia",
+        "noData": "Brak danych",
+        "notRecorded": "nie zapisano",
+        "device": "Twoje urządzenie",
+        "sparkyScore": "Wynik Sparky",
+        "strainCardio": "Treningi cardio",
+        "strainLifting": "Trening siłowy",
+        "strainLearning": "Nadal poznajemy Twoje najcięższe dni, więc 100 jest na razie ustawione na typową wartość domyślną.",
+        "strainAnchor": "100 to około {{anchor}} punktów obciążenia, ustalone na podstawie Twoich najcięższych dni.",
+        "effortAssumed": "Niektóre serie siłowe nie miały RPE ani RIR, więc policzono je jako ciężkie (RPE 8).",
+        "sleepNoData": "Nie zapisano snu z tej nocy.",
+        "sleepNeed": "Oceniane względem potrzeby {{hours}} godz.",
+        "sleepPart": {
+            "duration": "Czas snu",
+            "regularity": "Regularny harmonogram",
+            "interruptions": "Przebudzenia",
+            "stages": "Głęboki i REM"
+        },
+        "eyebrow": "Za Twoimi liczbami",
+        "dialogTitle": "Co wpłynęło na Twoje wyniki",
+        "heroSub": "Twój osobisty dzienny wynik · na 100",
+        "hrv": "Zmienność tętna (HRV)",
+        "restingHeartRate": "Tętno spoczynkowe",
+        "sleepContribution": "Wkład snu",
+        "strainOutside": "Poza treningami",
+        "strainBarsHint": "Słupki pokazują każdą część względem tego najcięższego dnia.",
+        "recoveryExplain": "Regeneracja łączy HRV, tętno spoczynkowe i sen. Każdy czynnik jest mierzony względem Twojej własnej niedawnej historii.",
+        "sleepReportedBy": "Dzienny wynik zgłoszony przez {{source}}",
+        "sleepSparkyOwn": "Własny wynik Sparky, ponieważ Twoje źródło nie podało żadnego",
+        "sparkyScoredIt": "Jak Sparky ocenił noc: {{score}}",
+        "weight": "{{percent}}% masy ciała",
+        "recoveryWords": {
+            "high": "Gotowy do działania",
+            "moderate": "Stabilnie",
+            "low": "Na luzie",
+            "learning": "Poznajemy Twoją normę"
+        },
+        "sleepDifferent": "Twoje urządzenie wylicza własny wynik po swojemu, więc oba mogą się różnić. Poniższe elementy wyjaśniają wynik Sparky.",
+        "howWorkedOut": "Jak wyliczane są te wyniki, wraz z każdym wzorem",
+        "explain": {
+            "hrv": "HRV z ostatnich 7 nocy w porównaniu z Twoim zwykłym zakresem z poprzednich 60 nocy. Na poziomie Twojej normy lub wyżej daje 100; spada do 0, gdy jest znacznie poniżej.",
+            "restingHeartRate": "Tętno spoczynkowe z ostatnich 7 nocy w porównaniu z Twoją normą. Na poziomie normy lub niżej daje 100; spada do 0, gdy jest znacznie powyżej.",
+            "sleepContribution": "Ile spałeś przez ostatnie 7 dni w porównaniu z potrzebnym snem. Pełna wartość przy Twojej potrzebie, niższa im większy niedobór.",
+            "cardio": "Minuty w każdej strefie tętna z Twoich treningów, ważone strefą: strefa 1 liczy się jako 1, strefa 5 jako 5.",
+            "lifting": "Średni wysiłek serii roboczych (RPE lub 10 minus zapas powtórzeń) razy minuty razy 0,5. Serie bez zapisanego wysiłku liczą się jako RPE 8.",
+            "outside": "Tętno w strefie 2 i wyżej poza treningami. Dodaje najwyżej 15% Twojego najcięższego dnia.",
+            "duration": "Czas snu w porównaniu z potrzebnym snem. Pełna wartość przy Twojej potrzebie, zero przy połowie. Dłuższy sen nigdy nie odejmuje punktów.",
+            "regularity": "Jak stabilny jest środek Twojego snu w ostatnim tygodniu. Pełna wartość w granicach 30 minut, zero przy 90 minutach lub więcej.",
+            "interruptions": "Czas czuwania po zaśnięciu i liczba przebudzeń. Jeśli Twoje źródło ich nie raportuje, używana jest wydajność snu.",
+            "stages": "Udział snu głębokiego i REM. Liczy się niewiele, bo wearables mierzą fazy snu tylko zgrubnie."
+        }
+    },
+    "machines": {
+        "title": "Maszyny",
+        "machine": "Maszyna",
+        "noMachine": "Brak maszyny",
+        "addMachine": "Dodaj maszynę",
+        "editMachine": "Edytuj maszynę",
+        "name": "Nazwa",
+        "namePlaceholder": "np. Wyciskanie na klatkę",
+        "label": "Numer",
+        "labelPlaceholder": "np. R04",
+        "brand": "Marka",
+        "notes": "Ustawienia i notatki",
+        "notesPlaceholder": "np. Siedzenie 4, oparcie 2, dolny chwyt",
+        "deleteTitle": "Usunąć tę maszynę?",
+        "deleteDescription": "Szablony treningów korzystające z tej maszyny pozostaną bez zmian; ich ćwiczenia po prostu nie będą już powiązane z maszyną.",
+        "search": "Szukaj maszyn...",
+        "photo": "Zdjęcie"
     }
 }
