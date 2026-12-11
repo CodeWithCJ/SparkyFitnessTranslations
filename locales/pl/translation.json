@@ -3926,7 +3926,8 @@
             "useLatestWeighIn": "Użyj ostatniego ważenia ({{weight}} {{unit}})",
             "referenceWeightRequired": "Wpisz masę odniesienia, aby obliczyć cele g/kg.",
             "calculatedMacroGrams": "= {{grams}} g",
-            "macroCaloriesSummary": "Suma makroskładników: {{energy}} {{unit}}"
+            "macroCaloriesSummary": "Suma makroskładników: {{energy}} {{unit}}",
+            "macroCalorieMismatch": "Kalorie nie zgadzają się z makroskładnikami (~{{expected}} {{energyUnit}})."
         },
         "mealDistribution": {
             "selectTemplate": "Wybierz szablon rozkładu",
@@ -4067,7 +4068,8 @@
         "notice": "Uwaga",
         "type": "Typ",
         "unit": "Jednostka",
-        "value": "Wartość"
+        "value": "Wartość",
+        "apply": "Zastosuj"
     },
     "diary": {
         "nutritionSummary": "Podsumowanie odżywiania",
@@ -4512,7 +4514,13 @@
             "loggedEarlier": "Zapisano ponad {{days}} dni temu",
             "trend": "Trend",
             "unavailable": "Nie udało się wczytać masy ciała."
-        }
+        },
+        "details": "Szczegóły",
+        "noContributingFoods": "Żaden zapisany produkt nie wniósł dziś tego składnika.",
+        "nutrientBreakdown": "Dzienny rozkład składników odżywczych",
+        "nutrientBreakdownDescription": "Postęp wszystkich makro- i mikroskładników dla {{date}}. Kliknij dowolny składnik, aby zobaczyć produkty, które go dostarczyły.",
+        "setTimeForEntries": "Ustaw godzinę dla wpisów",
+        "setTimeForEntriesDescription": "Wybierz wpisy w tym posiłku, które chcesz zaktualizować, i ustaw ich godzinę."
     },
     "foodDiary": {
         "title": "Dziennik posiłków",
@@ -7573,7 +7581,9 @@
         "overrideLabel": "Zastąp wartości odżywcze istniejącego produktu zaimportowanymi wartościami",
         "aggregateLabel": "Importuj jako sumy posiłków (agregat per posiłek)",
         "aggregateDescription": "Ten plik ma jeden wiersz na posiłek, bez nazwy i ilości produktu. Zapisz wartości odżywcze każdego wiersza jako jedną porcję posiłku nazwanego według jego typu.",
-        "unit": "Jednostka"
+        "unit": "Jednostka",
+        "perServingDescription": "Włącz, jeśli CSV podaje wartości odżywcze dla 1 jednostki, a nie dla łącznej zapisanej ilości.",
+        "perServingLabel": "Wartości odżywcze w CSV są na 1 jednostkę (na porcję)"
     },
     "healthDataImport": {
         "fileTooLarge": "Wybrany plik jest zbyt duży. Prześlij plik mniejszy niż 25 MB.",
@@ -8735,7 +8745,8 @@
             "low": "Przybliżona"
         },
         "aboutThisFood": "O tym produkcie",
-        "entryNotes": "Notatka do tego wpisu (opcjonalnie)"
+        "entryNotes": "Notatka do tego wpisu (opcjonalnie)",
+        "date": "Data"
     },
     "release": {
         "whatsNew": "Co nowego"
@@ -10208,7 +10219,8 @@
             "saltShort": "sól",
             "sodiumOption": "Sód (mg)",
             "saltOption": "Sól (g)",
-            "calculateFromMacros": "Oblicz z makroskładników"
+            "calculateFromMacros": "Oblicz z makroskładników",
+            "macroCalorieMismatch": "Wprowadzona energia nie zgadza się z makroskładnikami (~{{expected}} {{energyUnit}})."
         },
         "nutrientGrid": {
             "protein": "białko",
