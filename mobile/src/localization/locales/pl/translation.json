@@ -299,7 +299,12 @@
             "skip": "Pomiń",
             "logAllAsTaken": "Zapisz wszystkie jako przyjęte",
             "skipAll": "Pomiń wszystkie",
-            "remindInMinutes": "Przypomnij za {{minutes}} min"
+            "remindInMinutes": "Przypomnij za {{minutes}} min",
+            "logWater": "Zapisz wodę",
+            "logBrushing": "Zapisz szczotkowanie",
+            "openCheckin": "Wpis dnia",
+            "endFast": "Zakończ post",
+            "openCoach": "Otwórz trenera"
         },
         "permission": {
             "notificationsOff": "Powiadomienia wyłączone",
@@ -2777,7 +2782,18 @@
         "healthActivityTypeHintHealthConnect": "Używane, gdy Twoje treningi są zapisywane w Health Connect.",
         "healthActivityTypeCommon": "Częste",
         "healthActivityTypeAll": "Wszystkie aktywności",
-        "healthActivityTypeSearch": "Szukaj aktywności"
+        "healthActivityTypeSearch": "Szukaj aktywności",
+        "watchFinishConflictTitle": "Zakończenie z zegarka wymaga przeglądu",
+        "watchFinishConflictStatusInProgress": "W trakcie",
+        "watchFinishConflictFallbackName": "Trening",
+        "watchFinishConflictMessage": "{{name}} zmienił się od chwili, gdy zegarek próbował go zakończyć ({{status}}, {{completed}}/{{total}} serie, wersja {{revision}}). Mimo to zakończyć ten trening?",
+        "watchFinishConflictMessageNoRevision": "{{name}} zmienił się od chwili, gdy zegarek próbował go zakończyć ({{status}}, {{completed}}/{{total}} serie). Mimo to zakończyć ten trening?",
+        "watchFinishConflictFinishedMessage": "{{name}} został już zakończony na innym urządzeniu ({{completed}}/{{total}} serie, wersja {{revision}}).",
+        "watchFinishConflictFinishedMessageNoRevision": "{{name}} został już zakończony na innym urządzeniu ({{completed}}/{{total}} serie).",
+        "watchFinishConflictActionFinish": "Zakończ trening",
+        "watchFinishConflictActionDismiss": "Odrzuć",
+        "watchFinishConflictActionLater": "Później",
+        "shareExercisePublicly": "Udostępnij to ćwiczenie publicznie"
     },
     "cycleCard": {
         "mode": {
@@ -3593,7 +3609,9 @@
         "cycling": {
             "highDay": "Dzień wysokokaloryczny +{{amount}} {{unit}}",
             "lowDay": "Dzień niskokaloryczny −{{amount}} {{unit}}"
-        }
+        },
+        "hideFullBreakdown": "Ukryj pełny rozkład składników",
+        "showFullBreakdown": "Pokaż pełny rozkład składników"
     },
     "dateRange": {
         "removeTitle": "Wybierz zakres dat do usunięcia",
@@ -3686,7 +3704,9 @@
         "saveOnlyThisServingDesc": "Aktualizuje tylko tę porcję i odłącza ją od porcji powiązanych.",
         "saveAllPairedServings": "Wszystkie powiązane porcje",
         "saveAllPairedServingsDesc": "Aktualizuje \"{{unitLabel}}\" i powiązane z nią porcje razem.",
-        "saveAsNewServingDesc": "Pozostawia istniejące porcje bez zmian i dodaje nową."
+        "saveAsNewServingDesc": "Pozostawia istniejące porcje bez zmian i dodaje nową.",
+        "calculateFromMacros": "Oblicz z makroskładników",
+        "macroCalorieMismatch": "Wprowadzona energia nie zgadza się z makroskładnikami (~{{expected}} {{unit}})."
     },
     "exerciseHistory": {
         "noSetData": "Brak danych o seriach",
@@ -4798,6 +4818,23 @@
         "allergens": {
             "title": "Alergeny",
             "subtitle": "Otrzymuj ostrzeżenia o produktach i skanach zawierających śledzone alergeny"
+        },
+        "startQuantity": {
+            "title": "Ilość początkowa",
+            "pickerTitle": "Ilość początkowa",
+            "description": "Od jakiej ilości zaczyna się wpis po otwarciu produktu.",
+            "current": "Wielkość porcji (zwykle 100 g)",
+            "serving": "Etykietowana porcja produktu, jeśli jest podana",
+            "lastUsed": "Ilość zapisana ostatnim razem",
+            "blank": "Puste, wpisuję ilość sam"
+        },
+        "shareFoods": {
+            "title": "Udostępniaj nowe produkty publicznie",
+            "description": "Po włączeniu przełącznik udostępniania w nowym produkcie jest domyślnie włączony. Nadal możesz go zmienić dla każdego produktu."
+        },
+        "shareExercises": {
+            "title": "Udostępniaj nowe ćwiczenia publicznie",
+            "description": "Po włączeniu przełącznik udostępniania w nowym ćwiczeniu jest domyślnie włączony. Nadal możesz go zmienić dla każdego ćwiczenia."
         }
     },
     "workoutComplete": {
@@ -4914,8 +4951,11 @@
             "noMealTypesAvailable": "Brak dostępnych typów posiłków. Sprawdź ustawienia konta.",
             "foodSaveFailed": "Nie udało się zapisać produktu",
             "loadingMealTypes": "Typy posiłków są nadal wczytywane. Spróbuj ponownie za chwilę.",
-            "mealTypesLoadFailed": "Nie udało się wczytać typów posiłków. Spróbuj ponownie."
-        }
+            "mealTypesLoadFailed": "Nie udało się wczytać typów posiłków. Spróbuj ponownie.",
+            "sharingFailed": "Nie udało się zaktualizować udostępniania",
+            "sharingFailedMessage": "Produkt zapisano. Spróbuj ponownie zmienić, kto może go widzieć."
+        },
+        "shareFoodPublicly": "Udostępnij ten produkt publicznie"
     },
     "foodDetail": {
         "sharedPublicly": "Produkt udostępniony publicznie",
@@ -9042,7 +9082,8 @@
         },
         "mealDistribution": {
             "mustBe100": "Aby zapisać, suma musi wynosić 100%"
-        }
+        },
+        "macroCalorieMismatch": "Kalorie nie zgadzają się z makroskładnikami (~{{expected}} {{unit}})."
     },
     "reports": {
         "title": "Raporty",
@@ -12575,7 +12616,8 @@
         "moveMeal": "Przenieś posiłek",
         "moveTitle": "Przenieś wpisy",
         "moveTo": "Przenieś do",
-        "moving": "Przenoszenie…"
+        "moving": "Przenoszenie…",
+        "setTime": "Godzina"
     },
     "imageLightbox": {
         "zoomHint": "Uszczypnij, aby powiększyć · dotknij dwukrotnie, aby zresetować",
