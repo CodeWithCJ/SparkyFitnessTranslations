@@ -961,7 +961,9 @@
             "remindInMinutes": "In {{minutes}} Min. erinnern",
             "logWater": "Wasser erfassen",
             "logBrushing": "Zähneputzen erfassen",
-            "openCheckin": "Check-in"
+            "openCheckin": "Check-in",
+            "endFast": "Fasten beenden",
+            "openCoach": "Coach öffnen"
         },
         "permission": {
             "notificationsOff": "Benachrichtigungen aus",
@@ -2783,7 +2785,15 @@
         "healthActivityTypeHintHealthConnect": "Wird verwendet, wenn deine Trainingseinheiten an Health Connect übertragen werden.",
         "healthActivityTypeCommon": "Allgemein",
         "healthActivityTypeAll": "Alle Aktivitäten",
-        "healthActivityTypeSearch": "Suchaktivitäten"
+        "healthActivityTypeSearch": "Suchaktivitäten",
+        "watchFinishConflictTitle": "Abschluss auf der Uhr prüfen",
+        "watchFinishConflictStatusInProgress": "Läuft",
+        "watchFinishConflictFallbackName": "Training",
+        "watchFinishConflictMessage": "{{name}} wurde geändert, seit die Uhr es abschließen wollte ({{status}}, {{completed}}/{{total}} Sätze, Version {{revision}}). Dieses Training trotzdem beenden?",
+        "watchFinishConflictMessageNoRevision": "{{name}} wurde geändert, seit die Uhr es abschließen wollte ({{status}}, {{completed}}/{{total}} Sätze). Dieses Training trotzdem beenden?",
+        "watchFinishConflictFinishedMessage": "{{name}} wurde bereits auf einem anderen Gerät beendet ({{completed}}/{{total}} Sätze, Version {{revision}}).",
+        "watchFinishConflictFinishedMessageNoRevision": "{{name}} wurde bereits auf einem anderen Gerät beendet ({{completed}}/{{total}} Sätze).",
+        "watchFinishConflictActionFinish": "Training beenden"
     },
     "cycleCard": {
         "mode": {
