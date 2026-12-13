@@ -2793,7 +2793,10 @@
         "watchFinishConflictMessageNoRevision": "{{name}} wurde geändert, seit die Uhr es abschließen wollte ({{status}}, {{completed}}/{{total}} Sätze). Dieses Training trotzdem beenden?",
         "watchFinishConflictFinishedMessage": "{{name}} wurde bereits auf einem anderen Gerät beendet ({{completed}}/{{total}} Sätze, Version {{revision}}).",
         "watchFinishConflictFinishedMessageNoRevision": "{{name}} wurde bereits auf einem anderen Gerät beendet ({{completed}}/{{total}} Sätze).",
-        "watchFinishConflictActionFinish": "Training beenden"
+        "watchFinishConflictActionFinish": "Training beenden",
+        "watchFinishConflictActionDismiss": "Schließen",
+        "watchFinishConflictActionLater": "Später",
+        "shareExercisePublicly": "Diese Übung öffentlich teilen"
     },
     "cycleCard": {
         "mode": {
@@ -3545,7 +3548,9 @@
         "cycling": {
             "highDay": "Kalorienreicher Tag +{{amount}} {{unit}}",
             "lowDay": "Kalorienarmer Tag −{{amount}} {{unit}}"
-        }
+        },
+        "hideFullBreakdown": "Vollständige Nährstoffübersicht ausblenden",
+        "showFullBreakdown": "Vollständige Nährstoffübersicht anzeigen"
     },
     "dateRange": {
         "removeTitle": "Wähle einen zu entfernenden Zeitraum aus",
@@ -3637,7 +3642,9 @@
         "saveOnlyThisServingDesc": "Aktualisiert nur diese Portion und hebt ihre Verknüpfung mit anderen Portionen auf.",
         "saveAllPairedServings": "Alle verknüpften Portionen",
         "saveAllPairedServingsDesc": "Aktualisiert „{{unitLabel}}“ und verknüpfte Portionen gemeinsam.",
-        "saveAsNewServingDesc": "Bestehende Portionen bleiben unverändert. Eine neue Portion wird hinzugefügt."
+        "saveAsNewServingDesc": "Bestehende Portionen bleiben unverändert. Eine neue Portion wird hinzugefügt.",
+        "calculateFromMacros": "Aus Makros berechnen",
+        "macroCalorieMismatch": "Die eingegebene Energie passt nicht zu den Makros (~{{expected}} {{unit}})."
     },
     "exerciseHistory": {
         "noSetData": "Keine Satzdaten",
@@ -4839,6 +4846,11 @@
         "allergens": {
             "title": "Allergene",
             "subtitle": "Erhalte Warnungen bei Lebensmitteln und Scans, die von dir verfolgte Allergene enthalten"
+        },
+        "startQuantity": {
+            "title": "Startmenge",
+            "pickerTitle": "Startmenge",
+            "description": "Mit welcher Menge es losgeht, wenn du ein Lebensmittel zum Erfassen öffnest."
         }
     },
     "workoutComplete": {
