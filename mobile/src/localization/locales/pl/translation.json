@@ -934,7 +934,9 @@
             "bloodPressure": "Ciśnienie krwi",
             "bloodPressureSubtitle": "Pomiary, średnie i trend",
             "immunizations": "Szczepienia",
-            "immunizationsSubtitle": "Szczepienia, które przyjąłeś, i termin następnego"
+            "immunizationsSubtitle": "Szczepienia, które przyjąłeś, i termin następnego",
+            "workoutSplits": "Programy treningowe",
+            "workoutSplitsSubtitle": "Gotowe podziały treningowe, takie jak całe ciało, góra/dół i push/pull/legs"
         },
         "duplicateExercise": "Zduplikuj ćwiczenie",
         "symptomLog": "Zapis objawu",
@@ -1003,7 +1005,8 @@
         "immunizationAdd": "Dodaj szczepienie",
         "immunizationEdit": "Edytuj szczepienie",
         "immunizationImport": "Importuj zapis",
-        "dailyScores": "Dzienne wyniki"
+        "dailyScores": "Dzienne wyniki",
+        "workoutSplits": "Programy treningowe"
     },
     "healthMetrics": {
         "steps": "Kroki",
@@ -1072,7 +1075,8 @@
         "overnightBodyTemperature": "Temperatura ciała w nocy",
         "toothbrushing": "Szczotkowanie zębów",
         "exercise": "Ćwiczenie",
-        "waistCircumference": "Obwód talii"
+        "waistCircumference": "Obwód talii",
+        "medications": "Leki"
     },
     "healthCategories": {
         "Common": "Ogólne",
@@ -1088,7 +1092,8 @@
         "Apple": "Apple",
         "unknown": "Inne",
         "Hygiene": "Higiena",
-        "Exercise": "Ćwiczenie"
+        "Exercise": "Ćwiczenie",
+        "Medications": "Leki"
     },
     "healthSync": {
         "appleHealth": "Apple Health",
@@ -1121,7 +1126,8 @@
             "healthAppUnavailableMessage": "Zainstaluj aplikację Zdrowie, aby synchronizować dane zdrowotne.",
             "permissionErrorTitle": "Błąd uprawnień",
             "permissionErrorMessage": "Wystąpił nieoczekiwany błąd podczas żądania uprawnień do danych zdrowotnych: {{error}}"
-        }
+        },
+        "serverUpdateRequired": "Zaktualizuj serwer"
     },
     "auth": {
         "frontendUrl": "Adres URL frontendu",
@@ -1817,7 +1823,8 @@
             "notes": "Notatki",
             "delete": "Usuń lek",
             "logged": "Zapisano",
-            "today": "dzisiaj"
+            "today": "dzisiaj",
+            "importedFromAppleHealth": "Zaimportowano z Apple Health. Synchronizacja jest jednokierunkowa: zmiany wprowadzone tutaj nie aktualizują Apple Health."
         },
         "schedule": {
             "newTitle": "Nowy harmonogram",
@@ -1906,7 +1913,8 @@
             "title": "Leki",
             "viewAll": "Zobacz wszystkie",
             "viewAllA11y": "Zobacz wszystkie leki",
-            "medicationA11y": "{{name}}{{summary}}"
+            "medicationA11y": "{{name}}{{summary}}",
+            "fromAppleHealth": "Apple Health"
         },
         "types": {
             "daily": "Codziennie",
@@ -2808,7 +2816,8 @@
             "total": "Obciążenie całkowite",
             "per_hand": "Ciężar na rękę",
             "per_side": "Powtórzenia na stronę"
-        }
+        },
+        "categoryMobility": "Mobilność"
     },
     "cycleCard": {
         "mode": {
@@ -4681,7 +4690,8 @@
         },
         "foodResultCard": {
             "tapForFullNutrition": "Dotknij, aby zobaczyć pełne wartości odżywcze",
-            "tapForNutrition": "Dotknij, aby zobaczyć wartości odżywcze"
+            "tapForNutrition": "Dotknij, aby zobaczyć wartości odżywcze",
+            "otherUnits": "Inne jednostki: {{units}}"
         }
     },
     "editBarcode": {
@@ -7039,7 +7049,11 @@
         "energy": "{{value}} {{unit}}",
         "brushes_one": "{{count}} szczotkowanie",
         "brushes_few": "{{count}} szczotkowania",
-        "brushes_many": "{{count}} szczotkowań"
+        "brushes_many": "{{count}} szczotkowań",
+        "doses_one": "{{count}} dawka",
+        "doses_other": "{{count}} doses",
+        "doses_few": "{{count}} dawki",
+        "doses_many": "{{count}} dawek"
     },
     "mindfulness": {
         "timer": {
@@ -7849,7 +7863,8 @@
         },
         "views": {
             "strength": "Siłowe",
-            "cardio": "Cardio"
+            "cardio": "Cardio",
+            "mobility": "Mobilność"
         },
         "cardio": {
             "hint": "Dotknij treningu, aby zobaczyć trasę i tętno.",
@@ -7947,7 +7962,8 @@
                 "runTitle": "Najszybsze odcinki w tym biegu",
                 "fastest": "Najszybsze {{distance}}",
                 "bestEver": "Twój najlepszy wynik"
-            }
+            },
+            "noRouteStored": "Nie zapisano trasy GPS. Treningi w pomieszczeniu jej nie mają, a trening zsynchronizowany z innej aplikacji ma trasę tylko wtedy, gdy ta aplikacja ją udostępniła."
         },
         "consistency": {
             "title": "Systematyczność treningów",
@@ -8128,6 +8144,11 @@
             "zone3Steady_one": "Tempo stabilne w ciągu {{count}} miesiąca",
             "zone3Steady_few": "Tempo stabilne w ciągu {{count}} miesięcy",
             "zone3Steady_many": "Tempo stabilne w ciągu {{count}} miesięcy"
+        },
+        "mobility": {
+            "duration": "{{value}} min",
+            "empty": "Brak sesji mobilności w tym zakresie",
+            "loadFailed": "Nie udało się wczytać sesji mobilności"
         }
     },
     "aiSettings": {
@@ -13071,6 +13092,149 @@
             "cables": "Linki",
             "barTape": "Owijka kierownicy",
             "custom": "Własny"
+        }
+    },
+    "workoutSplits": {
+        "card": {
+            "add": "Dodaj do moich treningów",
+            "hideSessions": "Ukryj sesje",
+            "showSessions": "Pokaż sesje",
+            "summary": "{{days}} dni w tygodniu, {{sessions}} sesji w rotacji"
+        },
+        "filters": {
+            "any": "Wszystkie",
+            "days": "Dni w tygodniu",
+            "goal": "Cel",
+            "level": "Poziom",
+            "venue": "Gdzie trenuję"
+        },
+        "goal": {
+            "muscle": "Buduj mięśnie",
+            "strength": "Zyskaj siłę"
+        },
+        "import": {
+            "activate": "Ustaw jako mój aktywny plan",
+            "add": "Dodaj program",
+            "disclaimer": "Rozumiem, że przed rozpoczęciem nowego programu treningowego należy skonsultować się z lekarzem lub specjalistą ochrony zdrowia, zwłaszcza w przypadku choroby lub urazu. Program nie zastępuje porady medycznej, a odpowiedzialność za własne zdrowie spoczywa na mnie.",
+            "message": "Spowoduje to dodanie ćwiczeń do Twojej biblioteki, szablonu dla każdej sesji i planu, który ustawia je w kolejności. Początkowe ciężary ustawisz, zapisując pierwszy trening.",
+            "planName": "Nazwa planu",
+            "success": "Dodano program. Treningi znajdziesz w swoich szablonach i planach.",
+            "screenTitle": "Dodaj program",
+            "disclaimerAccept": "Akceptuję zastrzeżenie medyczne",
+            "error": "Nie udało się dodać programu",
+            "errorHint": "Baza ćwiczeń może być niedostępna. Spróbuj ponownie.",
+            "unknown": "Ten program jest niedostępny.",
+            "goBack": "Wróć"
+        },
+        "level": {
+            "beginner": "Początkujący",
+            "intermediate": "Średniozaawansowany"
+        },
+        "page": {
+            "intro": "Gotowe podziały siłowe na start. Każde ćwiczenie ma zakres powtórzeń: osiągnij górny zakres w każdej serii, a następna sesja zasugeruje nieco większy ciężar. Dodaj plan i zmień później wszystko, co chcesz.",
+            "none": "Żaden program nie pasuje do tych filtrów. Spróbuj innych."
+        },
+        "sessions": {
+            "arms": "Ramiona",
+            "back": "Plecy",
+            "chest": "Klatka piersiowa",
+            "full_body_a": "Całe ciało A",
+            "full_body_b": "Całe ciało B",
+            "legs": "Nogi",
+            "legs_a": "Nogi A",
+            "legs_b": "Nogi B",
+            "lower_a": "Dół A",
+            "lower_b": "Dół B",
+            "pull_a": "Pull A",
+            "pull_b": "Pull B",
+            "push_a": "Push A",
+            "push_b": "Push B",
+            "shoulders": "Barki",
+            "upper_a": "Góra A",
+            "upper_b": "Góra B",
+            "workout_a": "Trening A",
+            "workout_b": "Trening B"
+        },
+        "splits": {
+            "body_part_5": {
+                "description": "Po jednym dniu na klatkę piersiową, plecy, barki, ramiona i nogi, pięć dni w tygodniu, z większą liczbą serii na każdą partię mięśniową w jej dniu.",
+                "name": "Podział na partie mięśniowe, 5 dni"
+            },
+            "full_body_3": {
+                "description": "Trzy dni w tygodniu na całe ciało, naprzemiennie dwie sesje. Łagodna objętość z hantlami, linkami i kilkoma ćwiczeniami ze sztangą — dobry sposób, by nauczyć się ruchów.",
+                "name": "Całe ciało, 3 dni"
+            },
+            "full_body_3_garage": {
+                "description": "Trzy dni w tygodniu na całe ciało, naprzemiennie dwie sesje ze sztangą. Potrzebne są sztanga, stojak na przysiady, ławka, hantle i drążek do podciągania.",
+                "name": "Całe ciało, 3 dni"
+            },
+            "full_body_3_home": {
+                "description": "Trzy dni w tygodniu na całe ciało, naprzemiennie dwie sesje. Potrzebne są hantle, ławka i drążek do podciągania.",
+                "name": "Całe ciało, 3 dni"
+            },
+            "linear_5x5": {
+                "description": "Dwie sesje naprzemiennie przez trzy dni w tygodniu: przysiad, wyciskanie na ławce lub wyciskanie żołnierskie oraz wioślowanie lub martwy ciąg — pięć serii po pięć powtórzeń, z dodawaniem ciężaru na każdej sesji. Potrzebne są sztanga, stojak i ławka.",
+                "name": "Liniowy 5x5"
+            },
+            "push_pull_legs_3": {
+                "description": "Push, pull i legs po razie w tygodniu, trzy dni w tygodniu. Wykorzystuje sztangi, hantle, maszyny i linki.",
+                "name": "Push / pull / legs, 3 dni"
+            },
+            "push_pull_legs_3_garage": {
+                "description": "Push, pull i legs po razie w tygodniu, trzy dni w tygodniu. Potrzebne są sztanga, stojak na przysiady, ławka, hantle i drążek do podciągania.",
+                "name": "Push / pull / legs, 3 dni"
+            },
+            "push_pull_legs_3_home": {
+                "description": "Push, pull i legs po razie w tygodniu, trzy dni w tygodniu. Potrzebne są hantle, ławka i drążek do podciągania.",
+                "name": "Push / pull / legs, 3 dni"
+            },
+            "push_pull_legs_6": {
+                "description": "Push, pull i legs dwa razy w tygodniu, za każdym razem w innej wariacji, sześć dni w tygodniu. Dla trenujących z pewnym stażem.",
+                "name": "Push / pull / legs, 6 dni"
+            },
+            "upper_lower_4": {
+                "description": "Góra, dół, a potem oba ponownie z innymi ćwiczeniami, cztery dni w tygodniu. Wykorzystuje sztangi, hantle, maszyny i linki.",
+                "name": "Góra / dół, 4 dni"
+            },
+            "upper_lower_4_garage": {
+                "description": "Góra i dół, cztery dni w tygodniu, oparte na ćwiczeniach ze sztangą. Potrzebne są sztanga, stojak na przysiady, ławka, hantle i drążek do podciągania.",
+                "name": "Góra / dół, 4 dni"
+            },
+            "upper_lower_4_home": {
+                "description": "Góra i dół, cztery dni w tygodniu. Potrzebne są hantle, ławka i drążek do podciągania.",
+                "name": "Góra / dół, 4 dni"
+            }
+        },
+        "target": {
+            "hold": "{{sets}} x {{seconds}} s",
+            "reps": "{{sets}} x {{reps}}"
+        },
+        "venue": {
+            "garage": "Siłownia w garażu",
+            "gym": "Siłownia",
+            "home": "W domu"
+        }
+    },
+    "workoutPrograms": {
+        "import": {
+            "open": "Dodaj z pliku",
+            "invalid": "To nie jest plik treningów SparkyFitness.",
+            "add": "Dodaj treningi",
+            "success": "Dodano treningi. Znajdziesz je w swoich szablonach i planach.",
+            "fromFile": "Importuj z pliku",
+            "screenTitle": "Dodaj treningi",
+            "message": "Jego ćwiczenia zostaną dodane do Twojej biblioteki, a treningi staną się Twoimi szablonami i planem, które możesz później zmienić.",
+            "presetLine_one": "{{name}} ({{count}} ćwiczenie)",
+            "presetLine_other": "{{name}} ({{count}} exercises)",
+            "presetLine_few": "{{name}} ({{count}} ćwiczenia)",
+            "presetLine_many": "{{name}} ({{count}} ćwiczeń)",
+            "error": "Nie udało się dodać treningów",
+            "readFailed": "Nie udało się otworzyć pliku"
+        },
+        "share": {
+            "action": "Udostępnij jako plik",
+            "named": "Udostępnij „{{name}}” jako plik",
+            "error": "Nie udało się udostępnić treningu"
         }
     }
 }
