@@ -113,7 +113,8 @@
             "healthActivityTypeSearch": "Szukaj aktywności",
             "healthActivityTypeNoMatches": "Brak wyników",
             "loadConventionLabel": "Sposób liczenia objętości",
-            "importTooManyImagesDescription": "{{name}} zawiera {{count}} obrazów. Ćwiczenie może mieć najwyżej {{max}}. Niczego nie zaimportowano."
+            "importTooManyImagesDescription": "{{name}} zawiera {{count}} obrazów. Ćwiczenie może mieć najwyżej {{max}}. Niczego nie zaimportowano.",
+            "categoryMobility": "Mobilność"
         },
         "addWorkoutPresetDialog": {
             "searchResultsTitle": "Wyniki wyszukiwania",
@@ -1436,6 +1437,10 @@
                 "fading": "Powrót w stronę wzoru",
                 "fallback": "Szacunek ze wzoru (bez pomiaru)"
             }
+        },
+        "firstMeasurementDayError": "Nie udało się znaleźć pierwszego pomiaru.",
+        "medicationMarks": {
+            "toggle": "Oznacz zmiany dawki leków"
         }
     },
     "exerciseReportsDashboard": {
@@ -3781,7 +3786,27 @@
             "resetMfaSuccess": "MFA zresetowano pomyślnie dla użytkownika {{userName}}.",
             "resetPassword": "Zresetuj hasło",
             "resetMfaConfirm": "Zresetować MFA dla użytkownika {{userName}}?",
-            "emailMFA": "MFA e-mail"
+            "emailMFA": "MFA e-mail",
+            "seedSampleData": "Zresetuj dane przykładowe",
+            "seedSampleDataConfirm": "Zresetować dane przykładowe na koncie {{userName}}? Spowoduje to usunięcie zapisów żywienia, nawodnienia, treningów, snu, masy ciała, leków, cyklu i postu, a następnie utworzenie nowego zestawu na trzy tygodnie. Konto i dane logowania zostają. Ustawienia cyklu i wyświetlania wracają do wartości domyślnych.",
+            "seedSampleDataSuccess": "Zresetowano dane przykładowe dla użytkownika {{userName}}.",
+            "removeSampleData": "Usuń dane przykładowe",
+            "removeSampleDataConfirm": "Usunąć wszystkie zapisy żywienia, nawodnienia, treningów, snu, masy ciała, leków, cyklu i postu na koncie {{userName}}? Tej operacji nie można cofnąć. Konto i dane logowania zostają. Ustawienia cyklu i wyświetlania wracają do wartości domyślnych.",
+            "removeSampleDataSuccess": "Dane przykładowe usunięto z konta {{userName}}.",
+            "selectedCount": "Zaznaczono: {{count}}",
+            "selectAll": "Zaznacz wszystkich",
+            "selectUser": "Zaznacz użytkownika",
+            "clearSelection": "Wyczyść",
+            "bulkSeedConfirm": "Zresetować dane przykładowe na {{count}} kontach? Spowoduje to usunięcie zapisów żywienia, nawodnienia, treningów, snu, masy ciała, leków, cyklu i postu, a następnie utworzenie nowego zestawu na trzy tygodnie. Konta i dane logowania zostają. Ustawienia cyklu i wyświetlania wracają do wartości domyślnych.",
+            "bulkRemoveConfirm": "Usunąć wszystkie zapisy dziennika i zdrowia na {{count}} kontach? Tej operacji nie można cofnąć. Konta i dane logowania zostają. Ustawienia cyklu i wyświetlania wracają do wartości domyślnych.",
+            "bulkResetPasswordConfirm": "Wysłać wiadomość e-mail z resetem hasła do {{count}} użytkowników?",
+            "bulkResetMfaConfirm": "Zresetować MFA dla {{count}} użytkowników? Każdy z nich przy następnym logowaniu użyje tylko hasła.",
+            "bulkDisableConfirm": "Wyłączyć {{count}} użytkowników? Nie będą mogli się zalogować, dopóki są wyłączeni.",
+            "bulkEnableConfirm": "Włączyć {{count}} użytkowników?",
+            "bulkDeleteConfirm": "Usunąć {{count}} użytkowników i wszystkie ich dane? Tej operacji nie można cofnąć. Twoje własne konto nie zostanie objęte.",
+            "disable": "Wyłącz",
+            "enable": "Włącz",
+            "unknownUser": "Użytkownik"
         },
         "globalProviderSettings": {
             "globalDataProviders": "Globalni dostawcy danych",
@@ -5863,7 +5888,9 @@
             "reset": "Resetuj",
             "custom": "Niestandardowe",
             "clear": "Wyczyść",
-            "inactive": "Nieaktywny"
+            "inactive": "Nieaktywny",
+            "appleHealth": "Apple Health",
+            "appleHealthHint": "Zaimportowano z Apple Health. Zmiany wprowadzone tutaj nie aktualizują Apple Health."
         },
         "today": {
             "noIntake": "Nie zarejestrowano jeszcze żadnych wpisów na dziś.",
@@ -9112,7 +9139,8 @@
             "strength": "Siła i opór",
             "strengthShort": "Siła",
             "cardio": "Cardio i GPS",
-            "cardioShort": "Cardio"
+            "cardioShort": "Cardio",
+            "mobility": "Mobilność"
         },
         "interval": "Grupuj wg:",
         "moreAnalysis": "Więcej analiz",
@@ -9128,7 +9156,13 @@
             "strength": "Dzienniki treningów siłowych",
             "cardio": "Mapy aktywności cardio i GPS",
             "all": "Historia aktywności i mapy treningów"
-        }
+        },
+        "mobility": {
+            "noSessions": "Brak sesji mobilności w tym zakresie dat.",
+            "duration": "{{value}} min",
+            "totalDuration": "Łączny czas trwania"
+        },
+        "sessionLoadError": "Nie udało się wczytać sesji."
     },
     "exerciseDisplayNames": {
         "mixedCardio": "Cardio mieszane",
@@ -10234,7 +10268,8 @@
         "foodResultCard": {
             "gi": "IG: {{glycemic_index}}",
             "tapForFullNutrition": "Dotknij, aby zobaczyć pełne wartości odżywcze",
-            "tapForNutrition": "Dotknij, aby zobaczyć wartości odżywcze"
+            "tapForNutrition": "Dotknij, aby zobaczyć wartości odżywcze",
+            "otherUnits": "Inne jednostki: {{units}}"
         },
         "searchingBarcode": "Wyszukiwanie kodu kreskowego",
         "lookingUp": "Wyszukiwanie: {{barcode}}…",
@@ -10453,7 +10488,8 @@
             "n1Year": "1 rok",
             "n2Years": "2 lata",
             "n3Years": "3 lata",
-            "n5Years": "5 lat"
+            "n5Years": "5 lat",
+            "allTime": "Cały okres"
         },
         "dialog": {
             "closeWindow": "Zamknij okno",
@@ -12979,5 +13015,147 @@
         "failedToSave": "Nie udało się zapisać roweru.",
         "failedToDelete": "Nie udało się usunąć roweru.",
         "failedToAssign": "Nie udało się zaktualizować roweru dla tego przejazdu."
+    },
+    "workoutSplits": {
+        "card": {
+            "add": "Dodaj do moich treningów",
+            "hideSessions": "Ukryj sesje",
+            "showSessions": "Pokaż sesje",
+            "summary": "{{days}} dni w tygodniu, {{sessions}} sesji w rotacji"
+        },
+        "entry": {
+            "description": "Dopiero zaczynasz trening siłowy? Wybierz podział treningowy, np. całe ciało, góra/dół lub push/pull/legs, i dodaj go do swoich szablonów i planów w jednym kroku.",
+            "open": "Przeglądaj programy",
+            "title": "Gotowe programy treningowe"
+        },
+        "filters": {
+            "any": "Wszystkie",
+            "days": "Dni w tygodniu",
+            "goal": "Cel",
+            "level": "Poziom",
+            "venue": "Gdzie trenuję"
+        },
+        "goal": {
+            "muscle": "Buduj mięśnie",
+            "strength": "Zyskaj siłę"
+        },
+        "import": {
+            "activate": "Ustaw jako mój aktywny plan",
+            "add": "Dodaj program",
+            "adding": "Dodawanie...",
+            "disclaimer": "Rozumiem, że przed rozpoczęciem nowego programu treningowego należy skonsultować się z lekarzem lub specjalistą ochrony zdrowia, zwłaszcza w przypadku choroby lub urazu. Program nie zastępuje porady medycznej, a odpowiedzialność za własne zdrowie spoczywa na mnie.",
+            "message": "Spowoduje to dodanie ćwiczeń do Twojej biblioteki, szablonu dla każdej sesji i planu, który ustawia je w kolejności. Początkowe ciężary ustawisz, zapisując pierwszy trening.",
+            "planName": "Nazwa planu",
+            "success": "Dodano program. Treningi znajdziesz w swoich szablonach i planach.",
+            "title": "Dodaj {{name}}"
+        },
+        "level": {
+            "beginner": "Początkujący",
+            "intermediate": "Średniozaawansowany"
+        },
+        "page": {
+            "back": "Ćwiczenia",
+            "intro": "Gotowe podziały siłowe na start. Każde ćwiczenie ma zakres powtórzeń: osiągnij górny zakres w każdej serii, a następna sesja zasugeruje nieco większy ciężar. Dodaj plan i zmień później wszystko, co chcesz.",
+            "none": "Żaden program nie pasuje do tych filtrów. Spróbuj innych.",
+            "ownOnly": "Dodanie programu zmienia Twoją bibliotekę i plany. Przełącz się z powrotem na swoje konto, aby go dodać.",
+            "title": "Programy treningowe"
+        },
+        "sessions": {
+            "arms": "Ramiona",
+            "back": "Plecy",
+            "chest": "Klatka piersiowa",
+            "full_body_a": "Całe ciało A",
+            "full_body_b": "Całe ciało B",
+            "legs": "Nogi",
+            "legs_a": "Nogi A",
+            "legs_b": "Nogi B",
+            "lower_a": "Dół A",
+            "lower_b": "Dół B",
+            "pull_a": "Pull A",
+            "pull_b": "Pull B",
+            "push_a": "Push A",
+            "push_b": "Push B",
+            "shoulders": "Barki",
+            "upper_a": "Góra A",
+            "upper_b": "Góra B",
+            "workout_a": "Trening A",
+            "workout_b": "Trening B"
+        },
+        "splits": {
+            "body_part_5": {
+                "description": "Po jednym dniu na klatkę piersiową, plecy, barki, ramiona i nogi, pięć dni w tygodniu, z większą liczbą serii na każdą partię mięśniową w jej dniu.",
+                "name": "Podział na partie mięśniowe, 5 dni"
+            },
+            "full_body_3": {
+                "description": "Trzy dni w tygodniu na całe ciało, naprzemiennie dwie sesje. Łagodna objętość z hantlami, linkami i kilkoma ćwiczeniami ze sztangą — dobry sposób, by nauczyć się ruchów.",
+                "name": "Całe ciało, 3 dni"
+            },
+            "full_body_3_garage": {
+                "description": "Trzy dni w tygodniu na całe ciało, naprzemiennie dwie sesje ze sztangą. Potrzebne są sztanga, stojak na przysiady, ławka, hantle i drążek do podciągania.",
+                "name": "Całe ciało, 3 dni"
+            },
+            "full_body_3_home": {
+                "description": "Trzy dni w tygodniu na całe ciało, naprzemiennie dwie sesje. Potrzebne są hantle, ławka i drążek do podciągania.",
+                "name": "Całe ciało, 3 dni"
+            },
+            "linear_5x5": {
+                "description": "Dwie sesje naprzemiennie przez trzy dni w tygodniu: przysiad, wyciskanie na ławce lub wyciskanie żołnierskie oraz wioślowanie lub martwy ciąg — pięć serii po pięć powtórzeń, z dodawaniem ciężaru na każdej sesji. Potrzebne są sztanga, stojak i ławka.",
+                "name": "Liniowy 5x5"
+            },
+            "push_pull_legs_3": {
+                "description": "Push, pull i legs po razie w tygodniu, trzy dni w tygodniu. Wykorzystuje sztangi, hantle, maszyny i linki.",
+                "name": "Push / pull / legs, 3 dni"
+            },
+            "push_pull_legs_3_garage": {
+                "description": "Push, pull i legs po razie w tygodniu, trzy dni w tygodniu. Potrzebne są sztanga, stojak na przysiady, ławka, hantle i drążek do podciągania.",
+                "name": "Push / pull / legs, 3 dni"
+            },
+            "push_pull_legs_3_home": {
+                "description": "Push, pull i legs po razie w tygodniu, trzy dni w tygodniu. Potrzebne są hantle, ławka i drążek do podciągania.",
+                "name": "Push / pull / legs, 3 dni"
+            },
+            "push_pull_legs_6": {
+                "description": "Push, pull i legs dwa razy w tygodniu, za każdym razem w innej wariacji, sześć dni w tygodniu. Dla trenujących z pewnym stażem.",
+                "name": "Push / pull / legs, 6 dni"
+            },
+            "upper_lower_4": {
+                "description": "Góra, dół, a potem oba ponownie z innymi ćwiczeniami, cztery dni w tygodniu. Wykorzystuje sztangi, hantle, maszyny i linki.",
+                "name": "Góra / dół, 4 dni"
+            },
+            "upper_lower_4_garage": {
+                "description": "Góra i dół, cztery dni w tygodniu, oparte na ćwiczeniach ze sztangą. Potrzebne są sztanga, stojak na przysiady, ławka, hantle i drążek do podciągania.",
+                "name": "Góra / dół, 4 dni"
+            },
+            "upper_lower_4_home": {
+                "description": "Góra i dół, cztery dni w tygodniu. Potrzebne są hantle, ławka i drążek do podciągania.",
+                "name": "Góra / dół, 4 dni"
+            }
+        },
+        "target": {
+            "hold": "{{sets}} x {{seconds}} s",
+            "reps": "{{sets}} x {{reps}}"
+        },
+        "venue": {
+            "garage": "Siłownia w garażu",
+            "gym": "Siłownia",
+            "home": "W domu"
+        }
+    },
+    "workoutPrograms": {
+        "export": {
+            "action": "Udostępnij jako plik",
+            "success": "Zapisano jako plik. Wyślij go każdemu, kto ma SparkyFitness, aby dodać treningi do swoich."
+        },
+        "import": {
+            "open": "Dodaj z pliku",
+            "title": "Dodaj treningi z pliku",
+            "message": "Wybierz plik z treningami, który ktoś Ci udostępnił. Jego ćwiczenia zostaną dodane do Twojej biblioteki, a treningi staną się Twoimi szablonami i planem, które możesz później zmienić.",
+            "file": "Plik z treningami",
+            "invalid": "To nie jest plik treningów SparkyFitness.",
+            "presetLine": "{{name}} (ćwiczenia: {{count}})",
+            "add": "Dodaj treningi",
+            "success": "Dodano treningi. Znajdziesz je w swoich szablonach i planach.",
+            "fromFile": "Importuj z pliku"
+        }
     }
 }
