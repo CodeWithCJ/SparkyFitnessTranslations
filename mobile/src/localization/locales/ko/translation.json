@@ -1823,7 +1823,17 @@
         "removeHeader": "헤더 {{number}} 삭제",
         "hideHeaderValue": "헤더 값 숨기기",
         "showHeaderValue": "헤더 값 표시",
-        "noStandardMethods": "이 서버에는 현재 사용할 수 있는 일반 로그인 방법이 없어요. API 키를 사용하거나 관리자에게 문의해 주세요."
+        "noStandardMethods": "이 서버에는 현재 사용할 수 있는 일반 로그인 방법이 없어요. API 키를 사용하거나 관리자에게 문의해 주세요.",
+        "forgotPasswordScreen": {
+            "backToSignIn": "다시 로그인하기",
+            "send": "재설정 링크 발송",
+            "title": "비밀번호 초기화",
+            "intro": "계정 이메일을 입력하세요. 새 비밀번호를 설정할 수 있는 링크를 보내드릴게요.",
+            "emailRequired": "이메일 주소를 입력하세요.",
+            "sendFailed": "재설정 링크를 보낼 수 없어요. 서버 주소를 확인하고 다시 시도해주세요.",
+            "sent": "{{email}} 이 계정이 있다면, 비밀번호 재설정 링크를 보내드릴게요. 링크를 열고, 새로운 비밀번호를 설정 후, 여기서 다시 로그인하세요."
+        },
+        "forgotPassword": "비밀번호를 잊으셨나요?"
     },
     "mood": {
         "mostCommon": "가장 자주 느낀 기분",
@@ -4873,7 +4883,8 @@
             "bloodPressure": "혈압",
             "bloodPressureSubtitle": "측정값, 평균, 추이",
             "immunizations": "예방접종",
-            "immunizationsSubtitle": "접종한 백신과 다음 접종 예정일"
+            "immunizationsSubtitle": "접종한 백신과 다음 접종 예정일",
+            "workoutSplitsSubtitle": "미리 만들어둔 전신, 상하체, 밀기/당기기/하체 분할 운동"
         },
         "sleep": "수면",
         "healthTrendsSettings": "건강 추이",
@@ -12778,5 +12789,20 @@
         "zoomHint": "핀치로 확대 · 두 번 탭하면 초기화",
         "pause": "일시정지",
         "play": "재생"
+    },
+    "changePassword": {
+        "title": "비밀번호 변경",
+        "current": "현재 비밀번호",
+        "new": "새 비밀번호",
+        "confirm": "새 비밀번호 확인",
+        "save": "비밀번호 변경",
+        "success": "비밀번호 변경됨",
+        "currentRequired": "현재 비밀번호를 입력하세요.",
+        "tooShort": "새 비밀번호는 {{min}}자 이상이어야 합니다.",
+        "mismatch": "새 비밀번호가 일치하지 않습니다.",
+        "wrongCurrent": "현재 비밀번호가 일치하지 않습니다.",
+        "noPassword": "이 계정은 비밀번호가 없습니다. SSO나 패스키로 로그인됩니다.",
+        "failed": "비밀번호 변경에 실패했습니다. 다시 시도하세요.",
+        "signInAgain": "새 비밀번호로 다시 로그인해주세요."
     }
 }
