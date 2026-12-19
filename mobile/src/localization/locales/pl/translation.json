@@ -1044,7 +1044,8 @@
         "immunizationEdit": "Edytuj szczepienie",
         "immunizationImport": "Importuj zapis",
         "dailyScores": "Dzienne wyniki",
-        "workoutSplits": "Programy treningowe"
+        "workoutSplits": "Programy treningowe",
+        "runProgramBrowse": "Wszystkie programy"
     },
     "healthMetrics": {
         "steps": "Kroki",
@@ -10135,6 +10136,17 @@
             "later": "Przenieś mój cel na {{date}}",
             "lower": "Zaplanuj zamiast tego {{distance}}",
             "continue": "Kontynuuj mimo to"
+        },
+        "browse": {
+            "open": "Przeglądaj wszystkie programy",
+            "openHint": "Obejrzyj dowolny program tydzień po tygodniu. Twój plan pozostaje bez zmian.",
+            "intro": "Przeglądaj dowolny program tydzień po tygodniu. Nic tutaj nie zmienia planu, który realizujesz.",
+            "current": "Bieżący program",
+            "showWeeks": "Pokaż wszystkie tygodnie",
+            "hideWeeks": "Ukryj tygodnie",
+            "week": "Tydzień {{week}}",
+            "workoutRun": "Bieg {{number}} · {{total}} min, {{effort}} min wysiłku",
+            "workoutWalk": "Spacer {{number}} · {{total}} min, {{effort}} min szybkiego marszu"
         }
     },
     "speechVoice": {
@@ -10412,7 +10424,10 @@
         },
         "goBack": "Wróć",
         "followRoadsTooMany": "Prowadzenie wzdłuż dróg mieści do {{max}} punktów. Cofnij punkty albo wyłącz „Wzdłuż dróg”, aby zapisać.",
-        "mapAttribution": "© OpenMapTiles © OpenStreetMap"
+        "mapAttribution": "© OpenMapTiles © OpenStreetMap",
+        "sendToGarmin": "Wyślij do Garmina",
+        "sentToGarmin": "Wysłano do Garmina. W Garmin Connect wybierz „Wyślij do urządzenia” dla tej trasy, a następnie zsynchronizuj zegarek.",
+        "sendToGarminFailed": "Nie udało się wysłać trasy do Garmina"
     },
     "compareReport": {
         "screen": {
@@ -11083,7 +11098,12 @@
             "needsResting": "Strefy rezerwy tętna wymagają spoczynkowego tętna.",
             "customFloors": "Każda strefa musi zaczynać się powyżej poprzedniej, od 30 do 250 bpm.",
             "saveFailed": "Nie udało się zapisać. Sprawdź wartości i spróbuj ponownie."
-        }
+        },
+        "garminImport": "Użyj stref Garmina",
+        "garminReading": "Wczytywanie z Garmin Connect…",
+        "garminImported": "Wpisano strefy z Garmina. Zapisz, aby je zachować.",
+        "garminHint": "Uzupełnia strefy, maksymalne tętno i puste tętno spoczynkowe danymi z Twojego konta Garmin, zapisując strefy jako niestandardowe. Zapisz, aby je zachować.",
+        "garminFailed": "Garmin Connect nie udostępnił stref tętna. Sprawdź, czy Twoje konto Garmin jest połączone i zsynchronizowane, a następnie spróbuj ponownie."
     },
     "workoutEffort": {
         "value": "{{rating}}/10"
@@ -13321,7 +13341,8 @@
             "add": "Dodaj do moich treningów",
             "hideSessions": "Ukryj sesje",
             "showSessions": "Pokaż sesje",
-            "summary": "{{days}} dni w tygodniu, {{sessions}} sesji w rotacji"
+            "summary": "{{days}} dni w tygodniu, {{sessions}} sesji w rotacji",
+            "sessionMinutes": "{{name}} · około {{minutes}} min"
         },
         "filters": {
             "any": "Wszystkie",
@@ -13354,7 +13375,8 @@
         },
         "page": {
             "intro": "Gotowe podziały siłowe na start. Każde ćwiczenie ma zakres powtórzeń: osiągnij górny zakres w każdej serii, a następna sesja zasugeruje nieco większy ciężar. Dodaj plan i zmień później wszystko, co chcesz.",
-            "none": "Żaden program nie pasuje do tych filtrów. Spróbuj innych."
+            "none": "Żaden program nie pasuje do tych filtrów. Spróbuj innych.",
+            "finder": "Znajdź mój program"
         },
         "sessions": {
             "arms": "Ramiona",
@@ -13435,6 +13457,28 @@
             "garage": "Siłownia w garażu",
             "gym": "Siłownia",
             "home": "W domu"
+        },
+        "finder": {
+            "balanced": "Zrównoważony program",
+            "bestMatch": "Najlepsze dopasowanie.",
+            "differs": "Najbliższe dopasowanie: {{differences}}.",
+            "differsDays": "{{days}} dni w tygodniu",
+            "differsGoal": "program: {{goal}}",
+            "differsLevel": "poziom: {{level}}",
+            "experience": "Doświadczenie treningowe",
+            "focus": "Partia mięśniowa do skupienia",
+            "intro": "Odpowiedz na kilka pytań i otrzymaj najlepiej dopasowany gotowy program, dostosowany do czasu, jaki chcesz przeznaczyć na trening, oraz partii mięśniowej, której chcesz poświęcić więcej uwagi.",
+            "matches": "Spełnia wszystkie podane kryteria.",
+            "minutes": "Długość treningu",
+            "title": "Znajdź mój program",
+            "minutesShort": "{{minutes}} min"
+        },
+        "focus": {
+            "arms": "Ramiona",
+            "chest": "Klatka piersiowa",
+            "core": "Brzuch i tułów",
+            "legs": "Nogi",
+            "shoulders": "Barki"
         }
     },
     "workoutPrograms": {
@@ -13481,5 +13525,33 @@
         "saveFailed": "Nie udało się zapisać jednostki",
         "equals": "1 {{name}} =",
         "skipHint": "Pomiń, aby samodzielnie wprowadzić wartości odżywcze dla tej jednostki."
+    },
+    "garminPush": {
+        "alreadySent": "Ten program jest już w Twoim kalendarzu Garmina.",
+        "sentThrough": "Wysłano do Garmina do {{date}}. Ponowne wysłanie zastąpi te treningi.",
+        "error": "Nie udało się wysłać treningu do Garmin Connect",
+        "nothing": "Brak treningu do wysłania",
+        "planSentHint_one": "{{count}} trening od {{from}} do {{to}} jest w Twoim kalendarzu Garmina i dotrze na Twój zegarek przy następnej synchronizacji.",
+        "planSentHint_other": "{{count}} workouts from {{from}} to {{to}} are on your Garmin calendar and will reach your watch with its next sync.",
+        "planSentHint_few": "{{count}} treningi od {{from}} do {{to}} są w Twoim kalendarzu Garmina i dotrą na Twój zegarek przy następnej synchronizacji.",
+        "planSentHint_many": "{{count}} treningów od {{from}} do {{to}} jest w Twoim kalendarzu Garmina i dotrze na Twój zegarek przy następnej synchronizacji.",
+        "planSentUnmatched_one": "{{count}} trening od {{from}} do {{to}} jest w Twoim kalendarzu Garmina. Garmin nie ma dokładnego odpowiednika dla: {{exercises}}. Są wysyłane jako ogólne kroki, a ich nazwy są zapisywane jako notatki.",
+        "planSentUnmatched_other": "{{count}} workouts from {{from}} to {{to}} are on your Garmin calendar. Garmin has no exact match for: {{exercises}}. They are sent as generic steps with their names as notes.",
+        "planSentUnmatched_few": "{{count}} treningi od {{from}} do {{to}} są w Twoim kalendarzu Garmina. Garmin nie ma dokładnego odpowiednika dla: {{exercises}}. Są wysyłane jako ogólne kroki, a ich nazwy są zapisywane jako notatki.",
+        "planSentUnmatched_many": "{{count}} treningów od {{from}} do {{to}} jest w Twoim kalendarzu Garmina. Garmin nie ma dokładnego odpowiednika dla: {{exercises}}. Są wysyłane jako ogólne kroki, a ich nazwy są zapisywane jako notatki.",
+        "send": "Wyślij do Garmina",
+        "sendPlan": "Wyślij kolejne 4 tygodnie do Garmina",
+        "sendAll": "Wyślij wszystkie do Garmina",
+        "sendAllTreadmill": "Wyślij wszystkie biegi w pomieszczeniu do Garmina",
+        "sendTreadmill": "Wyślij bieg w pomieszczeniu do Garmina",
+        "sendWeek": "Wyślij tydzień do Garmina",
+        "sending": "Wysyłanie…",
+        "sent": "Wysłano do Garmin Connect",
+        "sentHint": "{{name}} trafi na Twój zegarek przy następnej synchronizacji, w sekcji Trening → Treningi.",
+        "sentUnmatched": "{{name}} trafi na Twój zegarek przy następnej synchronizacji. Garmin nie ma dokładnego odpowiednika dla: {{exercises}}. Są wysyłane jako ogólne kroki, a ich nazwy są zapisywane jako notatki.",
+        "weekSentHint_one": "{{count}} trening jest w Twoim kalendarzu Garmina i dotrze na Twój zegarek przy następnej synchronizacji.",
+        "weekSentHint_other": "{{count}} workouts are on your Garmin calendar and will reach your watch with its next sync.",
+        "weekSentHint_few": "{{count}} treningi są w Twoim kalendarzu Garmina i dotrą na Twój zegarek przy następnej synchronizacji.",
+        "weekSentHint_many": "{{count}} treningów jest w Twoim kalendarzu Garmina i dotrze na Twój zegarek przy następnej synchronizacji."
     }
 }
