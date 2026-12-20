@@ -1975,7 +1975,12 @@
             "remaining2": "{{energyUnitString}} verbleibend",
             "bmrMeasured": "BMR: {{bmr}} {{energyUnit}} (gemessen)",
             "bmrAlgorithm": "BMR: {{bmr}} {{energyUnit}} (Algorithmus)",
-            "goalWithBurned": "{{base}} + {{burned}} verbrannt"
+            "goalWithBurned": "{{base}} + {{burned}} verbrannt",
+            "deficitEstimate": "Geschätztes Defizit: {{deficit}} {{energyUnit}} · ≈ {{grams}} g Körperfett",
+            "surplusEstimate": "Geschätzter Überschuss: {{surplus}} {{energyUnit}}",
+            "deficitEstimateNote": "Einschließlich Ruheverbrauch. Grobe Schätzung mit {{kcalPerKg}} kcal pro kg. Kein medizinischer Rat.",
+            "deficitEstimateTodayNote": "Einschließlich Ruheverbrauch. Schätzung für den ganzen Tag, falls du heute nichts mehr isst. Grobe Schätzung mit {{kcalPerKg}} kcal pro kg. Kein medizinischer Rat.",
+            "deficitEstimateInfoLabel": "Über diese Schätzung"
         },
         "editExerciseEntryDialog": {
             "setLabel": "Satz",
@@ -2359,7 +2364,12 @@
             "linkError": "Die Trainings konnten nicht verknüpft werden.",
             "unlinked": "Verknüpfung gelöst. Jedes Training zählt wieder seine eigenen Kalorien.",
             "unlinkError": "Die Verknüpfung konnte nicht gelöst werden.",
-            "loadError": "Synchronisierte Trainings konnten nicht geladen werden."
+            "loadError": "Synchronisierte Trainings konnten nicht geladen werden.",
+            "actionSynced": "Mit demselben Training aus einer anderen Quelle verknüpfen",
+            "titleSynced": "Dasselbe Training aus einer anderen Quelle verknüpfen",
+            "descriptionSynced": "Hat auch eine andere App oder ein anderes Gerät dieses Training synchronisiert, verknüpfe beide, damit die Kalorien nur einmal zählen. Beide Schätzungen bleiben erhalten.",
+            "noneSynced": "Für diesen Tag wurden keine Trainings aus einer anderen Quelle gefunden.",
+            "otherWorkout": "Das andere Training ({{value}})"
         },
         "vo2Estimate": {
             "include": "Für VO₂-max-Schätzung nutzen",
@@ -3337,7 +3347,48 @@
             "referenceWeightRequired": "Gib ein Bezugsgewicht ein, um g/kg-Ziele zu berechnen.",
             "calculatedMacroGrams": "= {{grams}} g",
             "macroCaloriesSummary": "Makros gesamt: {{energy}} {{unit}}",
-            "macroCalorieMismatch": "Kalorien passen nicht zu den Makros (~{{expected}} {{energyUnit}})."
+            "macroCalorieMismatch": "Kalorien passen nicht zu den Makros (~{{expected}} {{energyUnit}}).",
+            "bodyFatGoal": "Körperfettziel",
+            "bodyFatGoalDescription": "Dein angestrebter Körperfettanteil, für die Körperrekomposition. Das Diagramm „Körperfettanteil (%)“ unter „Berichte“ zeigt ihn als Ziellinie, berechnet, wann du ihn voraussichtlich erreichst, und schätzt, welchem Gewicht er bei deiner aktuellen fettfreien Masse entspricht.",
+            "bodyFatGoalMethodNote": "Körperfettwerte unterscheiden sich je nach Methode stark (smarte Waage, Hautfaltenmessung, Umfangsformeln, DEXA) und schwanken sogar auf derselben Waage von Tag zu Tag. Vergleiche nur Werte derselben Methode, die auf dieselbe Weise gemessen wurden.",
+            "bodyFatGoalInputLabel": "Körperfettziel (%)",
+            "bodyFatGoalInvalid": "Gib ein Körperfettziel von {{min}}% bis {{max}}% ein.",
+            "bodyFatGoalSave": "Körperfettziel speichern",
+            "bodyFatGoalClear": "Entfernen",
+            "bodyFatGoalSaved": "Körperfettziel gespeichert.",
+            "bodyFatGoalSaveFailed": "Körperfettziel konnte nicht gespeichert werden.",
+            "goalWeightDateLabel": "Zieldatum (optional)",
+            "goalWeightDateHint": "Wähle einen Tag, um zu sehen, welches Wochentempo dafür nötig ist. Dein Kalorienziel ändert sich nur, wenn du dieses Tempo übernimmst.",
+            "goalWeightPlanLoadFailed": "Der Plan für dein Zielgewicht konnte nicht geladen werden.",
+            "goalWeightPlan": {
+                "calorieGoal": "Kalorienziel",
+                "reached": "Du hast {{goal}} erreicht.",
+                "datePassed": "Dein Zieldatum ({{date}}) ist vorbei. Wähle ein neues Datum, um das nötige Tempo zu sehen.",
+                "requiredLoss": "Um {{goal}} bis {{date}} zu erreichen: {{pace}} {{unit}} pro Woche abnehmen (etwa {{energy}} {{energyUnit}} pro Tag unter deinem Erhaltungsbedarf).",
+                "requiredGain": "Um {{goal}} bis {{date}} zu erreichen: {{pace}} {{unit}} pro Woche zunehmen (etwa {{energy}} {{energyUnit}} pro Tag über deinem Erhaltungsbedarf).",
+                "setting": "Deine Einstellung „{{mode}}“: etwa {{pace}} {{unit}} pro Woche, damit erreichst du {{goal}} ungefähr am {{date}}.",
+                "settingNoReach": "Deine Einstellung „{{mode}}“ bringt dich diesem Ziel nicht näher.",
+                "settingTooSlow": "Deine Einstellung „{{mode}}“ bringt dich diesem Ziel näher, aber zu langsam, um es innerhalb von zwei Jahren zu erreichen.",
+                "noSetting": "Sobald ein geschätzter Erhaltungsbedarf und ein Kalorienziel vorliegen, werden sie hier mit deinem Datum verglichen.",
+                "onCourse": "Mit deinem Kalorienziel liegst du für dieses Datum auf Kurs.",
+                "onPath": "Du liegst im Plan.",
+                "ahead_one": "{{count}} Tag vor dem Plan.",
+                "ahead_other": "{{count}} Tage vor dem Plan.",
+                "behind_one": "{{count}} Tag hinter dem Plan.",
+                "behind_other": "{{count}} Tage hinter dem Plan.",
+                "wrongDirectionLoss": "Dein Kalorienziel ist nicht auf Abnehmen eingestellt; für dieses Ziel musst du abnehmen.",
+                "wrongDirectionGain": "Dein Kalorienziel ist nicht auf Zunehmen eingestellt; für dieses Ziel musst du zunehmen.",
+                "paceYellow": "Für dieses Datum sind {{percent}}% deines Körpergewichts pro Woche nötig, das ist eher schnell.",
+                "paceRed": "Für dieses Datum sind {{percent}}% deines Körpergewichts pro Woche nötig, das ist sehr schnell. Ein späteres Datum ist leichter durchzuhalten.",
+                "belowFloor": "Bei diesem Tempo lägen die Kalorien unter dem sicheren Mindestwert.",
+                "belowFloorEarliest": "Bei diesem Tempo lägen die Kalorien unter dem sicheren Mindestwert. Oberhalb davon ist das Ziel frühestens ungefähr am {{date}} erreichbar.",
+                "belowFloorOff": "Bei diesem Tempo lägen die Kalorien unter dem üblichen sicheren Mindestwert. Deine Sicherheitsuntergrenze ist ausgeschaltet, daher wird nichts begrenzt.",
+                "useFastestAllowed": "Schnellstes erlaubtes Tempo verwenden: {{pace}} {{unit}} pro Woche abnehmen",
+                "useLossPace": "{{pace}} {{unit}} pro Woche abnehmen",
+                "useGainPace": "{{pace}} {{unit}} pro Woche zunehmen",
+                "useHighCut": "„{{mode}}“ verwenden",
+                "switchToMaintain": "Kalorienziel auf „{{mode}}“ umstellen"
+            }
         },
         "mealDistribution": {
             "selectTemplate": "Wähle eine Vorlage zur Verteilung",
@@ -5294,7 +5345,14 @@
         "sourceMarkers": {
             "legend": "Quellen:",
             "tooltip": "Quelle: {{source}}"
-        }
+        },
+        "bodyFatTrendSummary": "Trend {{value}}",
+        "bodyFatTrendWithRate": "Trend {{value}} · {{rate}} pro Woche",
+        "bodyFatTrendWithForecast": "Trend {{value}} · Ziel voraussichtlich {{date}}",
+        "bodyFatTrendRateAndForecast": "Trend {{value}} · {{rate}} pro Woche · Ziel voraussichtlich {{date}}",
+        "bodyFatGoal": "Ziel {{goal}}",
+        "bodyFatGoalWithImpliedWeight": "Ziel {{goal}} · etwa {{weight}} bei deiner aktuellen fettfreien Masse (Schätzung)",
+        "goalLine": "Ziel"
     },
     "reportsTables": {
         "foodDiaryTable": "Tabelle Mahlzeitenübersicht",
@@ -6193,7 +6251,7 @@
             "weeklyOn": "Wöchentlich an {{days}}",
             "everyNDays": "Alle {{n}} Tage",
             "cyclic": "Zyklus: {{on}} Tage aktiv, {{off}} Tage inaktiv",
-            "monthly": "Monatlich am {{day}}",
+            "monthly": "Monatlich am {{day}}.",
             "prn": "Nach Bedarf",
             "taper": "Ausschleichen / Titration",
             "mealRelationSuffix": " ({{meal}})"
@@ -6562,7 +6620,7 @@
             "hypersomnia": "<strong>Schlafbedarf-Zusammenhang:</strong> Stärkere Müdigkeit kann zu längerem nötigen Schlaf oder Ruhephasen führen.",
             "sleepInsufficient": "Nicht genügend Schlaf- oder Müdigkeitsdaten vorhanden, um den Zusammenhang in diesem Bereich zu berechnen.",
             "doseDependentNausea": "<strong>Dosisabhängige Übelkeit:</strong> Höhere Dosen gehen mit stärkerer Übelkeit einher. Besprich mögliche Dosisanpassungen oder eine aufgeteilte Tagesdosis mit deinem Arzt.",
-            "adaptationBenefit": "<strong>Gewöhnungseffekt:</strong> Keine negativen Auswirkungen erkennbar. Der Körper hat sich gut an die Dosierung angepasst, ohne Nebenwirkungen zu zeigen.",
+            "adaptationBenefit": "<strong>Gewöhnungseffekt:</strong> Kein Zusammenhang zwischen höherer Dosis und stärkerer Übelkeit. Der Körper hat sich gut an die Dosierung angepasst, ohne Nebenwirkungen zu zeigen.",
             "doseInsufficient": "Erfordert aktive GLP-1-Dosiseinträge und erfasste Übelkeit in diesem Zeitraum.",
             "configNauseaDose": "Diagramm: Übelkeit vs. Dosis",
             "configWeightGoal": "Diagramm: Gewicht vs. Ziel",
@@ -6635,7 +6693,7 @@
             "before": "Vor der Mahlzeit",
             "none": "Unabhängig von Mahlzeiten",
             "with": "Zur Mahlzeit",
-            "awayFromMeals": "Unabhängig von Mahlzeiten"
+            "awayFromMeals": "Zwischen den Mahlzeiten"
         },
         "print": {
             "dates": "Berichtszeitraum:",
@@ -7157,7 +7215,7 @@
             "menstrual_rest": "Du befindest dich in deiner Menstruationsphase. Ruhe und sanfte Bewegung können hilfreich sein.",
             "follicular_energy": "Die Energie steigt oft in der Follikelphase – eine gute Woche für härtere Trainingseinheiten.",
             "fertile_window": "Du befindest dich in deinem fruchtbaren Fenster.",
-            "ovulation_peak": "Der Eisprung steht vor der Tür – dies ist dein Tag mit der höchsten Fruchtbarkeit.",
+            "ovulation_peak": "Der Eisprung ist ungefähr jetzt – dies ist dein fruchtbarster Tag.",
             "luteal_dip": "Energie und Schlaf können in der späten Lutealphase nachlassen. Sei nachsichtig mit dir.",
             "luteal_pms": "PMS-Symptome können jetzt auftreten. Verfolge, wie du dich fühlst.",
             "generic_log": "Erfasse noch heute deine Daten, um deine Vorhersagen im Laufe der Zeit zu verbessern."
@@ -8394,7 +8452,13 @@
         "zeppbridgeTestButton": "Verbindung testen",
         "zeppbridgeDisconnectConfirm": "Möchtest du ZeppBridge wirklich trennen? Dadurch wird die Integration deaktiviert, bis du sie wieder aktivierst. Bereits importierte Daten bleiben erhalten.",
         "zeppbridgeDuplicateNote": "Wenn die Zepp-App ebenfalls in Apple Health oder Health Connect schreibt und du das hier auch synchronisierst, können dieselbe Nacht oder dasselbe Training doppelt erscheinen. Nutze nur eine der beiden Quellen.",
-        "zeppbridgeThirdPartyNote": "Drittanbieter-Integration: Erfordert <repo>ZeppBridge</repo>, ein unabhängiges Projekt ohne Support durch SparkyFitness, das auf deinem eigenen Gerät laufen muss."
+        "zeppbridgeThirdPartyNote": "Drittanbieter-Integration: Erfordert <repo>ZeppBridge</repo>, ein unabhängiges Projekt ohne Support durch SparkyFitness, das auf deinem eigenen Gerät laufen muss.",
+        "garminWeightPushHint": "Jede Nacht werden die letzten drei Tage gesendet. Wiegungen, die Garmin schon hat, werden übersprungen, damit kein synchronisiertes Gewicht doppelt vorkommt.",
+        "garminWeightPushLabel": "Mein Gewicht und Körperfett an Garmin Connect senden",
+        "garminWeightPushNow": "Jetzt senden",
+        "garminWeightPushResult": "{{sent}} gesendet, {{skipped}} schon bei Garmin",
+        "garminWeightPushRunError": "Dein Gewicht konnte nicht an Garmin gesendet werden.",
+        "garminWeightPushToggleError": "Die Garmin-Gewichtseinstellung konnte nicht gespeichert werden."
     },
     "mealCreation": {
         "convertToMeal": "Mahlzeit aus Tagebuch erstellen",
@@ -11090,7 +11154,7 @@
         }
     },
     "barcodeLookup": {
-        "title": "Strichcode Ergebnisse",
+        "title": "Barcode-Ergebnisse",
         "yourFoods": "Deine Lebensmittel",
         "fallback": "Ausweichquelle",
         "basis": "Pro {{quantity}} {{unit}}",
@@ -11638,9 +11702,9 @@
         "rangeInvalid": "Gib Zahlen ein, wobei der niedrigere Wert nicht größer sein darf als der höhere Wert.",
         "rangeLow": "Niedrig",
         "rangeOptional": "Referenzbereich (optional)",
-        "referenceRange": "Referenzbereich:{{range}}",
+        "referenceRange": "Referenzbereich: {{range}}",
         "saveFailed": "Das Laborergebnis konnte nicht gespeichert werden",
-        "searchPlaceholder": "Suchmarker (HbA1c, LDL, …)",
+        "searchPlaceholder": "Marker suchen (HbA1c, LDL, …)",
         "status": {
             "high": "Hoch",
             "inRange": "Im Normbereich",
@@ -11680,7 +11744,7 @@
             "calcium": "Kalzium",
             "magnesium": "Magnesium",
             "phosphorus": "Phosphor",
-            "bun": "Harnstoff-Kreatinin-Quotient",
+            "bun": "Harnstoff-Stickstoff (BUN)",
             "uric_acid": "Harnsäure",
             "albumin": "Albumin",
             "total_protein": "Gesamteiweiß",
@@ -12773,7 +12837,7 @@
                 }
             },
             "weekly_review": {
-                "weekly": "Deine Woche: Du hast dein Ziel an rund {{followed_target_percent}}% der Zeit an {{days_logged}} erfassten Tagen erreicht.",
+                "weekly": "Deine Woche: Im gewichteten Durchschnitt hast du an {{days_logged}} erfassten Tagen etwa {{average_intake_percent_of_target}}% deines Kalorienziels aufgenommen.",
                 "weekly_no_target": "Es ist kein tägliches Kalorienziel gesetzt, daher gibt es keinen Vergleichswert für deine {{days_logged}} erfassten Tage. Lege eines fest, um deine Zieltreue zu sehen."
             },
             "training": {
