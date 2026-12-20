@@ -304,7 +304,7 @@
             "powder": "Pulver"
         },
         "mealRelation": {
-            "awayFromMeals": "Unabhängig von Mahlzeiten"
+            "awayFromMeals": "Zwischen den Mahlzeiten"
         },
         "title": "Medikamente",
         "medication": "Medikament",
@@ -478,7 +478,7 @@
             "nutrientCount_other": "{{count}} Nährstoffe",
             "scheduleResetFailed": "Dosen des Zeitplans konnten nicht zurückgesetzt werden: {{error}}",
             "scheduleRestoreFailed": "Die Dosis für {{schedules}} konnte nicht wiederhergestellt werden. Lege sie im Zeitplan erneut fest.",
-            "unnamedSchedule": "ein Zeitplan",
+            "unnamedSchedule": "einen Zeitplan",
             "modeUpdateNotApplied": "Der angeforderte Supplement-Modus wurde nicht angewendet.",
             "nutrientsNotSaved": "Das Supplement wurde erstellt, aber seine Nährwerte wurden nicht gespeichert, da dieses Konto keinen Tagebuchzugriff hat.",
             "nutrientsNotUpdated": "Die Nährstoffänderungen wurden nicht gespeichert.",
@@ -1705,7 +1705,8 @@
         "workoutSplits": "Trainingsprogramme",
         "dailyScoresForDay": "Tageswerte · {{day}}",
         "customReports": "Eigene Diagramme",
-        "runProgramBrowse": "Alle Programme"
+        "runProgramBrowse": "Alle Programme",
+        "aiServiceForm": "KI-Dienst"
     },
     "healthCategories": {
         "Common": "Allgemein",
@@ -3712,7 +3713,12 @@
             "added": "+{{amount}} {{unit}} Stillzeit",
             "included": "Stillzeit: im gemessenen Verbrauch enthalten"
         },
-        "fromExercise": "+{{grams}} g durch Training"
+        "fromExercise": "+{{grams}} g durch Training",
+        "deficitEstimate": "Geschätztes Defizit: {{deficit}} {{unit}} · ≈ {{grams}} g Körperfett",
+        "surplusEstimate": "Geschätzter Überschuss: {{surplus}} {{unit}}",
+        "deficitEstimateNote": "Einschließlich Ruheverbrauch. Grobe Schätzung mit {{kcalPerKg}} kcal pro kg. Kein medizinischer Rat.",
+        "deficitEstimateTodayNote": "Einschließlich Ruheverbrauch. Schätzung für den ganzen Tag, falls du heute nichts mehr isst. Grobe Schätzung mit {{kcalPerKg}} kcal pro kg. Kein medizinischer Rat.",
+        "deficitEstimateInfoLabel": "Über diese Schätzung"
     },
     "dateRange": {
         "removeTitle": "Wähle einen zu entfernenden Zeitraum aus",
@@ -7254,7 +7260,9 @@
     },
     "time": {
         "hoursShort": "h",
-        "minutesShort": "min"
+        "minutesShort": "min",
+        "am": "AM",
+        "pm": "PM"
     },
     "exerciseImage": {
         "playAnimation": "Übungsanimation abspielen",
@@ -7399,7 +7407,7 @@
             "targetOnly": "Ziel {{target}}",
             "factorTraining": "Training",
             "factorRecentSleep": "letzte Nächte",
-            "factorHrv": "HFV",
+            "factorHrv": "HRV",
             "factorNaps": "Nickerchen",
             "needRaisedBy": "Erhöht durch {{factors}}",
             "needLoweredBy": "Gesunken durch {{factors}}",
@@ -8298,7 +8306,9 @@
         "server": {
             "loading": "Wird geprüft…",
             "error": "KI-Anbieter konnte nicht geprüft werden.",
-            "none": "Kein KI-Anbieter konfiguriert"
+            "none": "Kein KI-Anbieter konfiguriert",
+            "inUseTitle": "Derzeit verwendet",
+            "inUseDescription": "Der Dienst, den dein Chat und andere KI-Textfunktionen gerade verwenden. Für Fotos und Etiketten kannst du oben einen anderen wählen. Etikettenscans können stattdessen auf diesem Handy laufen, siehe unten."
         },
         "onDevice": {
             "title": "Auf dem Gerät (Apple Intelligence)",
@@ -8446,7 +8456,7 @@
         "sequential": "Fortlaufend",
         "weeklyHint": "Die Trainings wiederholen sich jede Woche an denselben Tagen.",
         "sequentialHint": "Die Trainings bilden einen Zyklus. Bei jedem Training machst du die nächste Einheit.",
-        "prefillDiary": "In mein Tagebuch erfassen",
+        "prefillDiary": "In mein Tagebuch eintragen",
         "prefillDiaryHint": "Trägt die Trainings jedes Tages schon vorab ins Tagebuch ein. Ist das aus, wirst du beim Start eines Trainings gefragt.",
         "weeklyPlan": "Wochenplan",
         "restDay": "Nichts geplant. Ein Ruhetag.",
@@ -8458,7 +8468,7 @@
         "assignmentRequired": "Füge dem Plan mindestens ein Training hinzu.",
         "presetNotice": "Du kannst Trainings aus deiner Bibliothek oder einzelne Übungen mit eigenen Sätzen hinzufügen.",
         "deleteTitle": "Trainingsplan löschen",
-        "deleteMessage": "{{name}} löschen? Anstehende Trainings, die dieser Plan in dein Tagebuch erfasst hat, werden entfernt.",
+        "deleteMessage": "{{name}} löschen? Anstehende Trainings, die dieser Plan in dein Tagebuch eingetragen hat, werden entfernt.",
         "deleteSuccess": "Trainingsplan gelöscht",
         "deleteFailed": "Trainingsplan konnte nicht gelöscht werden",
         "title": "Trainingspläne",
@@ -9110,7 +9120,14 @@
             "zoneCheck": "Zonen-Check: Lauf diese Einheit auf einer flachen, bekannten Strecke mit derselben Anstrengung wie beim letzten Mal und notier dir Tempo und wie leicht es sich anfühlte. Bist du bei gleicher Herzfrequenz schneller, wächst deine aerobe Fitness.",
             "driftNote": "Bei einem langen Lauf steigt die Herzfrequenz um ein paar Schläge, deshalb wird die Obergrenze nach 20 Minuten etwas großzügiger."
         },
-        "calories": "Kalorien (geschätzt)"
+        "calories": "Kalorien (geschätzt)",
+        "heat": {
+            "title": "An Hitze anpassen",
+            "slower": "Heiß und schwül ({{temperature}}, Taupunkt {{dewPoint}}): Tempobereiche {{percent}}% langsamer",
+            "asSet": "Heiß und schwül ({{temperature}}, Taupunkt {{dewPoint}}): Tempobereiche wie von dir eingestellt",
+            "tooHot": "Zu heiß und schwül für Tempovorgaben ({{temperature}}, Taupunkt {{dewPoint}}): Lauf nach Herzfrequenz oder Gefühl oder verschiebe den Lauf auf eine kühlere Tageszeit. Für diesen Lauf sind die Tempovorgaben ausgeschaltet.",
+            "tooHotKept": "Zu heiß und schwül für Tempovorgaben ({{temperature}}, Taupunkt {{dewPoint}}): Lauf nach Herzfrequenz oder Gefühl oder verschiebe den Lauf auf eine kühlere Tageszeit."
+        }
     },
     "goals": {
         "title": "Ziele",
@@ -9139,7 +9156,8 @@
             "meals": "Kalorienverteilung auf Mahlzeiten",
             "presets": "Zielvorlagen",
             "weekly": "Wochenpläne",
-            "goalWeight": "Zielgewicht"
+            "goalWeight": "Zielgewicht",
+            "bodyFat": "Körperfettziel"
         },
         "meals": {
             "mustBe100": "Die Mahlzeitenanteile müssen zusammen 100 % ergeben.",
@@ -9275,7 +9293,13 @@
             "description": "Dein angestrebtes Gewicht. Gewichtsdiagramme nutzen es, um deinen Fortschritt anzuzeigen.",
             "placeholder": "Zielgewicht ({{unit}})",
             "invalid": "Gib ein Gewicht über null ein.",
-            "clear": "Löschen"
+            "clear": "Löschen",
+            "dateLabel": "Zieldatum (optional)",
+            "pickDate": "Datum auswählen",
+            "removeDate": "Datum entfernen",
+            "dateHint": "Wähle einen Tag, um zu sehen, welches Wochentempo dafür nötig ist. Dein Kalorienziel ändert sich nur, wenn du dieses Tempo übernimmst.",
+            "saveHint": "Änderungen werden oben mit „Speichern“ übernommen.",
+            "dateNeedsWeight": "Gib zum Zieldatum auch ein Zielgewicht ein."
         },
         "goalsSettings": {
             "unitGramsShort": "g",
@@ -9289,7 +9313,42 @@
         "mealDistribution": {
             "mustBe100": "Muss zum Speichern 100 % ergeben"
         },
-        "macroCalorieMismatch": "Kalorien passen nicht zu den Makros (~{{expected}} {{unit}})."
+        "macroCalorieMismatch": "Kalorien passen nicht zu den Makros (~{{expected}} {{unit}}).",
+        "goalWeightPlan": {
+            "reached": "Du hast {{goal}} erreicht.",
+            "datePassed": "Dein Zieldatum ({{date}}) ist vorbei. Wähle ein neues Datum, um das nötige Tempo zu sehen.",
+            "requiredLoss": "Um {{goal}} bis {{date}} zu erreichen: {{pace}} {{unit}} pro Woche abnehmen (etwa {{energy}} pro Tag unter deinem Erhaltungsbedarf).",
+            "requiredGain": "Um {{goal}} bis {{date}} zu erreichen: {{pace}} {{unit}} pro Woche zunehmen (etwa {{energy}} pro Tag über deinem Erhaltungsbedarf).",
+            "setting": "Deine Einstellung „{{mode}}“: etwa {{pace}} {{unit}} pro Woche, damit erreichst du {{goal}} ungefähr am {{date}}.",
+            "settingNoReach": "Deine Einstellung „{{mode}}“ bringt dich diesem Ziel nicht näher.",
+            "settingTooSlow": "Deine Einstellung „{{mode}}“ bringt dich diesem Ziel näher, aber zu langsam, um es innerhalb von zwei Jahren zu erreichen.",
+            "noSetting": "Sobald ein geschätzter Erhaltungsbedarf und ein Kalorienziel vorliegen, werden sie hier mit deinem Datum verglichen.",
+            "onCourse": "Mit deinem Kalorienziel liegst du für dieses Datum auf Kurs.",
+            "onPath": "Du liegst im Plan.",
+            "ahead_one": "{{count}} Tag vor dem Plan.",
+            "ahead_other": "{{count}} Tage vor dem Plan.",
+            "behind_one": "{{count}} Tag hinter dem Plan.",
+            "behind_other": "{{count}} Tage hinter dem Plan.",
+            "wrongDirectionLoss": "Dein Kalorienziel ist nicht auf Abnehmen eingestellt; für dieses Ziel musst du abnehmen.",
+            "wrongDirectionGain": "Dein Kalorienziel ist nicht auf Zunehmen eingestellt; für dieses Ziel musst du zunehmen.",
+            "paceYellow": "Für dieses Datum sind {{percent}}% deines Körpergewichts pro Woche nötig, das ist eher schnell.",
+            "paceRed": "Für dieses Datum sind {{percent}}% deines Körpergewichts pro Woche nötig, das ist sehr schnell. Ein späteres Datum ist leichter durchzuhalten.",
+            "belowFloor": "Bei diesem Tempo lägen die Kalorien unter dem sicheren Mindestwert.",
+            "belowFloorEarliest": "Bei diesem Tempo lägen die Kalorien unter dem sicheren Mindestwert. Oberhalb davon ist das Ziel frühestens ungefähr am {{date}} erreichbar.",
+            "useLossPace": "{{pace}} {{unit}} pro Woche abnehmen",
+            "useGainPace": "{{pace}} {{unit}} pro Woche zunehmen",
+            "useHighCut": "„{{mode}}“ verwenden",
+            "switchToMaintain": "Kalorienziel auf „{{mode}}“ umstellen",
+            "belowFloorOff": "Bei diesem Tempo lägen die Kalorien unter dem üblichen sicheren Mindestwert. Deine Sicherheitsuntergrenze ist ausgeschaltet, daher wird nichts begrenzt.",
+            "useFastestAllowed": "Schnellstes erlaubtes Tempo verwenden: {{pace}} {{unit}} pro Woche abnehmen"
+        },
+        "bodyFat": {
+            "description": "Dein angestrebter Körperfettanteil, für die Körperrekomposition. Das Diagramm „Körperfett“ unter „Berichte“ zeigt ihn als Ziellinie, berechnet, wann du ihn voraussichtlich erreichst, und schätzt, welchem Gewicht er bei deiner aktuellen fettfreien Masse entspricht.",
+            "methodNote": "Körperfettwerte unterscheiden sich je nach Methode stark (smarte Waage, Hautfaltenmessung, Umfangsformeln, DEXA) und schwanken sogar auf derselben Waage von Tag zu Tag. Vergleiche nur Werte derselben Methode, die auf dieselbe Weise gemessen wurden.",
+            "placeholder": "Körperfettziel (%)",
+            "invalid": "Gib ein Körperfettziel von {{min}}% bis {{max}}% ein.",
+            "clearHint": "Lass das Feld leer und speichere, um das Ziel zu entfernen."
+        }
     },
     "reports": {
         "title": "Berichte",
@@ -9631,7 +9690,13 @@
         "insightWaistDown": "Dein Taillenumfang ist um {{amount}} gesunken.",
         "insightWaistUp": "Dein Taillenumfang ist um {{amount}} gestiegen.",
         "insightToGoal": "Du bist {{amount}} von deinem Zielgewicht entfernt.",
-        "insightSteps": "An den Tagen mit erfassten Schritten bist du im Schnitt {{steps}} Schritte gegangen."
+        "insightSteps": "An den Tagen mit erfassten Schritten bist du im Schnitt {{steps}} Schritte gegangen.",
+        "bodyFatGoal": "Körperfettziel",
+        "bodyFatToGoal": "Noch {{amount}} Prozentpunkte",
+        "impliedGoalWeight": "Zielgewicht bei dieser fettfreien Masse",
+        "impliedGoalWeightHint": "Eine Schätzung aus deinem letzten Gewicht und Körperfettwert bei gleichbleibender fettfreier Masse. Körperfettwerte unterscheiden sich je nach Methode.",
+        "bodyFatChartTitle": "Körperfett",
+        "bodyFatChartEmpty": "Keine Körperfettwerte für diesen Zeitraum"
     },
     "substancesReport": {
         "title": "Koffein und Alkohol",
@@ -9810,7 +9875,22 @@
             "start": "Starten",
             "title": "Woche {{week}}, Lauf {{run}} · {{minutes}} min",
             "titleWalk": "Woche {{week}}, Gehen {{walk}} · {{minutes}} min",
-            "titleCustom": "{{title}} · {{minutes}} min"
+            "titleCustom": "{{title}} · {{minutes}} min",
+            "easeReadiness": {
+                "low": "Deine Bereitschaft ist heute niedrig ({{score}}): {{reason}}. Den heutigen Lauf um {{percent}}% verkürzen?",
+                "moderate": "Deine Bereitschaft ist heute mittel ({{score}}): {{reason}}. Den heutigen Lauf um {{percent}}% verkürzen?",
+                "action": "Heute verkürzen",
+                "dismiss": "Plan beibehalten",
+                "reason": {
+                    "sleep": "du hast zuletzt im Schnitt {{slept}} geschlafen, weniger als deinen Bedarf von {{need}}",
+                    "sleepShort": "du hast zuletzt wenig geschlafen",
+                    "hrv": "deine HRV liegt bei {{current}} ms statt der üblichen {{baseline}} ms",
+                    "hrvLow": "deine HRV ist niedriger als üblich",
+                    "restingHeartRate": "deine Ruheherzfrequenz liegt bei {{current}} bpm statt der üblichen {{baseline}} bpm",
+                    "restingHeartRateHigh": "deine Ruheherzfrequenz ist höher als üblich",
+                    "form": "deine Trainingsform ist niedrig"
+                }
+            }
         },
         "calendar": {
             "title": "Zeitplan",
@@ -10789,7 +10869,12 @@
         "linkError": "Trainings konnten nicht verknüpft werden.",
         "unlinkError": "Verknüpfung der Trainings konnte nicht gelöst werden.",
         "caloriesWithUnit": "{{value}} {{unit}}",
-        "customLabelWithUnit": "Gesamtwert der Einheit ({{unit}})"
+        "customLabelWithUnit": "Gesamtwert der Einheit ({{unit}})",
+        "actionSynced": "Mit demselben Training aus einer anderen Quelle verknüpfen",
+        "titleSynced": "Dasselbe Training aus einer anderen Quelle verknüpfen",
+        "descriptionSynced": "Hat auch eine andere App oder ein anderes Gerät dieses Training synchronisiert, verknüpfe beide, damit die Kalorien nur einmal zählen. Beide Schätzungen bleiben erhalten.",
+        "noneSynced": "Für diesen Tag wurden keine Trainings aus einer anderen Quelle gefunden.",
+        "otherWorkout": "Das andere Training ({{value}})"
     },
     "guidedCheckIn": {
         "stepOfTotal": "Check-in: Schritt {{step}} von {{total}}",
@@ -11085,9 +11170,9 @@
         "rangeInvalid": "Gib Zahlen ein, wobei der niedrigere Wert nicht größer sein darf als der höhere Wert.",
         "rangeLow": "Niedrig",
         "rangeOptional": "Referenzbereich (optional)",
-        "referenceRange": "Referenzbereich:{{range}}",
+        "referenceRange": "Referenzbereich: {{range}}",
         "saveFailed": "Das Laborergebnis konnte nicht gespeichert werden",
-        "searchPlaceholder": "Suchmarker (HbA1c, LDL, …)",
+        "searchPlaceholder": "Marker suchen (HbA1c, LDL, …)",
         "status": {
             "high": "Hoch",
             "inRange": "Im Normbereich",
@@ -11127,7 +11212,7 @@
             "calcium": "Kalzium",
             "magnesium": "Magnesium",
             "phosphorus": "Phosphor",
-            "bun": "Harnstoff-Kreatinin-Quotient",
+            "bun": "Harnstoff-Stickstoff (BUN)",
             "uric_acid": "Harnsäure",
             "albumin": "Albumin",
             "total_protein": "Gesamteiweiß",
@@ -11239,8 +11324,8 @@
         "rangeForSex": "Vorausgefüllt für {{sex}} Erwachsene basierend auf deinem Profil. Da Labore abweichen können, passe den Bereich bei Bedarf an deinen Befund an.",
         "rangeNoSex": "Dieser Wert unterscheidet sich je nach Geschlecht. Hinterlege dein Geschlecht im Profil für einen passenden Bereich oder übernimm den Bereich aus deinem Befund.",
         "sex": {
-            "female": "weiblich",
-            "male": "männlich"
+            "female": "weibliche",
+            "male": "männliche"
         }
     },
     "actionTags": {
@@ -13812,5 +13897,106 @@
         "planSentUnmatched_other": "{{count}} Trainings ({{from}}–{{to}}) sind im Garmin-Kalender. Kein exakter Treffer für: {{exercises}}. Werden als allgemeine Schritte mit Namen als Notiz gesendet.",
         "weekSentHint_one": "{{count}} Training ist im Garmin-Kalender und erscheint beim nächsten Sync auf der Uhr.",
         "weekSentHint_other": "{{count}} Trainings sind im Garmin-Kalender und erscheinen beim nächsten Sync auf der Uhr."
+    },
+    "aiServices": {
+        "saveFailed": "Der KI-Dienst konnte nicht gespeichert werden.",
+        "deleteTitle": "Diesen KI-Dienst löschen?",
+        "deleteDescription": "Sein API-Schlüssel wird ebenfalls gelöscht. War es der verwendete Dienst, wechseln die KI-Funktionen zu einem anderen Dienst, den du nutzen kannst, falls es einen gibt.",
+        "deleteFailed": "Der KI-Dienst konnte nicht gelöscht werden.",
+        "test": {
+            "apiKeyMissing": "Der API-Schlüssel fehlt oder ist ungültig. Gib einen gültigen Schlüssel ein und versuche es erneut.",
+            "customUrlMissing": "Dieser Diensttyp benötigt eine URL.",
+            "upstreamError": "Der KI-Dienst hat einen Fehler gemeldet. Prüfe API-Schlüssel, Modell und URL.",
+            "timeout": "Der KI-Dienst hat nicht rechtzeitig geantwortet. Prüfe die URL und ob der Server erreichbar ist.",
+            "unsupported": "Dieser Diensttyp wird nicht unterstützt.",
+            "unknown": "Der Verbindungstest ist fehlgeschlagen. Prüfe die Einstellungen und versuche es erneut.",
+            "running": "Wird getestet…",
+            "button": "Verbindung testen",
+            "ok": "Verbunden. Der Dienst hat geantwortet.",
+            "requestFailed": "Der Test konnte nicht ausgeführt werden. Prüfe deine Verbindung."
+        },
+        "model": {
+            "recommended": "{{model}} (empfohlen)",
+            "other": "Anderes Modell…",
+            "default": "Standard des Dienstes",
+            "placeholder": "Modellname"
+        },
+        "problem": {
+            "name": "Gib dem Dienst einen Namen.",
+            "apiKey": "Gib den API-Schlüssel ein.",
+            "customUrl": "Gib die Server-URL ein.",
+            "model": "Gib den Modellnamen ein."
+        },
+        "fields": {
+            "name": "Name",
+            "namePlaceholder": "Mein KI-Dienst",
+            "type": "Diensttyp",
+            "apiKey": "API-Schlüssel",
+            "apiKeyEditHint": "Leer lassen, um den gespeicherten Schlüssel zu behalten. Ein neuer Schlüssel wird verschlüsselt gespeichert.",
+            "apiKeyOptional": "Für die meisten selbst gehosteten Server nicht nötig.",
+            "customUrl": "Server-URL",
+            "model": "Modell",
+            "reasoningEffort": "Denkaufwand",
+            "reasoningEffortHint": "Mehr Aufwand gibt Fragen zu Lebensmitteln und Mahlzeiten mehr Denkzeit, kann aber langsamer sein und mehr kosten.",
+            "toolProfile": "Chat-Tools",
+            "toolProfileHint": "„Core“ behält nur die Tools zum Erfassen von Essen, Training und Messwerten, für lokale oder langsamere Modelle.",
+            "voice": "Für Spracheingabe anbieten",
+            "voiceHint": "Nur einschalten, wenn das Modell Audio verarbeiten kann. Es erscheint dann in den Spracheinstellungen.",
+            "systemPrompt": "Zusätzliche Anweisungen",
+            "systemPromptHint": "Optional. Ergänzt die Anweisungen, die Sparky erhält.",
+            "enabled": "Aktiviert",
+            "enabledHint": "Nur aktivierte Dienste lassen sich für den Chat und andere KI-Funktionen auswählen."
+        },
+        "toolProfile": {
+            "full": "Vollständig (alle Tools)",
+            "core": "Core (schneller, weniger Tools)"
+        },
+        "ollama": {
+            "contextTitle": "Kontextfenster von Ollama vergrößern",
+            "contextBody": "Ollama nutzt standardmäßig einen Kontext von 4096 Token und schneidet alles Längere ohne Hinweis ab, wodurch Tool-Aufrufe fehlschlagen. Stelle auf dem Ollama-Server einen größeren Kontext ein (zum Beispiel 16384)."
+        },
+        "editTitle": "KI-Dienst bearbeiten",
+        "addTitle": "KI-Dienst hinzufügen",
+        "loadFailed": "Deine KI-Dienste konnten nicht geladen werden.",
+        "notFound": "KI-Dienst nicht gefunden.",
+        "updateFailed": "Der KI-Dienst konnte nicht geändert werden.",
+        "sharedName": "{{name}} (von deinem Admin)",
+        "loading": "KI-Dienste werden geladen…",
+        "title": "KI-Dienste",
+        "noneEnabled": "Es ist noch kein KI-Dienst eingerichtet. Füge unten einen hinzu, um Chat, Fotoerfassung und Etikettenscans zu nutzen.",
+        "noneEnabledSaved": "Keiner deiner KI-Dienste ist eingeschaltet. Schalte unten einen ein, um Chat, Fotoerfassung und Etikettenscans zu nutzen.",
+        "noneSharedOff": "Dein Admin hat KI-Dienste eingerichtet, aber alle sind ausgeschaltet.",
+        "noneShared": "Dein Admin hat für diesen Server noch keinen KI-Dienst eingerichtet.",
+        "activeLabel": "Für Chat und KI-Funktionen verwendet",
+        "pickOne": "Dienst auswählen",
+        "visionLabel": "Für Fotos und Etiketten verwendet",
+        "sameAsActive": "Standard",
+        "enableNamed": "{{name}} aktivieren",
+        "add": "KI-Dienst hinzufügen",
+        "perUserOff": "Dein Admin verwaltet die KI-Dienste auf diesem Server, daher kannst du keine eigenen hinzufügen.",
+        "sharedTitle": "Von deinem Admin",
+        "sharedOff": "{{details}} · von deinem Admin ausgeschaltet",
+        "types": {
+            "openai": "OpenAI",
+            "openaiCompatible": "OpenAI-kompatibel",
+            "anthropic": "Anthropic",
+            "google": "Google Gemini",
+            "mistral": "Mistral AI",
+            "groq": "Groq",
+            "ollama": "Ollama",
+            "openrouter": "OpenRouter",
+            "xai": "xAI (Grok)",
+            "perplexity": "Perplexity AI",
+            "meta": "Meta",
+            "opencodeGo": "OpenCode Go",
+            "custom": "Benutzerdefiniert"
+        },
+        "effort": {
+            "low": "Niedrig",
+            "medium": "Mittel (empfohlen)",
+            "high": "Hoch",
+            "xhigh": "Sehr hoch",
+            "max": "Maximal"
+        }
     }
 }
