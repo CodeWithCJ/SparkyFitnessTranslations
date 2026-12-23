@@ -2982,7 +2982,10 @@
             "a11yWeight": "Jednostka ciężaru: {{unit}}. Stuknij dwukrotnie, aby w tym treningu użyć {{other}}.",
             "a11yDistance": "Jednostka dystansu: {{unit}}. Stuknij dwukrotnie, aby w tym treningu użyć {{other}}.",
             "switchedHint": "Wyświetlane w {{unit}} tylko w tym treningu."
-        }
+        },
+        "saveConflictTitle": "Trening zmieniono w innym miejscu",
+        "saveConflictMessage": "Serwer ma inną kopię tego treningu. Zapisać mimo to serie z tego telefonu czy zachować je na telefonie do późniejszego porównania?",
+        "savePhonesSets": "Zapisz serie z tego telefonu"
     },
     "cycleCard": {
         "mode": {
@@ -3229,7 +3232,22 @@
         "unitPickerLabel": "Jednostka: {{unit}}",
         "notes": "Notatki (opcjonalnie)",
         "notesPlaceholder": "np. przepis albo sposób przygotowania",
-        "linkedMealLoadFailed": "Nie udało się wczytać tego połączonego posiłku. Spróbuj ponownie."
+        "linkedMealLoadFailed": "Nie udało się wczytać tego połączonego posiłku. Spróbuj ponownie.",
+        "nutrition": {
+            "perServing": "Na porcję",
+            "wholeMeal": "Cały posiłek",
+            "total": "Razem",
+            "protein": "Białko",
+            "carbs": "Węglowodany",
+            "fat": "Tłuszcz",
+            "grams": "{{value}} g",
+            "share": "({{percent}})"
+        },
+        "ingredientsTitle": "Składniki",
+        "noIngredients": "Dodaj produkty wchodzące w skład tego posiłku. Wartości odżywcze są obliczane na ich podstawie.",
+        "importRecipe": "Importuj przepis z linku, tekstu lub zdjęcia",
+        "fewerServings": "Mniej porcji",
+        "moreServings": "Więcej porcji"
     },
     "nutrition": {
         "protein": "białko",
@@ -3794,7 +3812,8 @@
         "caffeine": "Kofeina",
         "waterContent": "Zawartość wody",
         "alcohol": "Alkohol",
-        "addedSugars": "Dodane cukry"
+        "addedSugars": "Dodane cukry",
+        "netCarbs_short": "Węgl. netto"
     },
     "foodNutrition": {
         "hideExtra": "Ukryj dodatkowe składniki odżywcze",
@@ -3934,7 +3953,48 @@
         "nutriScoreCategoryFatOilNut": "Tłuszcz, olej i orzechy",
         "nutriScoreCategoryCheese": "Ser",
         "nutriScoreCategoryRedMeat": "Czerwone mięso",
-        "nutriScoreCategoryUnset": "Nie ustawiono"
+        "nutriScoreCategoryUnset": "Nie ustawiono",
+        "sourceSync": "Synchronizuj ze źródła",
+        "sourceSyncing": "Synchronizowanie…",
+        "sourceSyncTitle": "Zsynchronizować ze źródła?",
+        "sourceSyncNow": "Synchronizuj teraz",
+        "sourceSyncNowDesc": "Każda porcja przyjmuje wartości odżywcze źródła, a porcje wymienione przez źródło są dodawane. Twoje porcje, porcja domyślna i nazwa pozostają. Niezapisane zmiany na tym ekranie zostaną odrzucone.",
+        "sourceSyncWithDiary": "Synchronizuj i zaktualizuj wcześniejsze wpisy w dzienniku",
+        "sourceSyncWithDiaryDesc": "Nadpisuje też wpisy w dzienniku zapisane z tym produktem.",
+        "sourceSyncUpdated": "Zsynchronizowano ze źródła",
+        "sourceSyncUnchanged": "Już odpowiada źródłu",
+        "sourceSyncNotSynced": "Nie zsynchronizowano",
+        "sourceSyncFailed": "Nie udało się zsynchronizować tego produktu ze źródła.",
+        "sourceSyncUnconfirmed": "Produkt mógł zostać częściowo zapisany. Otwórz go ponownie, aby sprawdzić.",
+        "sourceSyncServingsUpdated_one": "Zaktualizowano {{count}} porcję",
+        "sourceSyncServingsUpdated_other": "{{count}} servings updated",
+        "sourceSyncServingsUpdated_few": "Zaktualizowano {{count}} porcje",
+        "sourceSyncServingsUpdated_many": "Zaktualizowano {{count}} porcji",
+        "sourceSyncServingsAdded_one": "Dodano {{count}} porcję",
+        "sourceSyncServingsAdded_other": "{{count}} added",
+        "sourceSyncServingsAdded_few": "Dodano {{count}} porcje",
+        "sourceSyncServingsAdded_many": "Dodano {{count}} porcji",
+        "sourceSyncDiaryEntries_one": "Zaktualizowano {{count}} wpis w dzienniku",
+        "sourceSyncDiaryEntries_other": "{{count}} diary entries updated",
+        "sourceSyncDiaryEntries_few": "Zaktualizowano {{count}} wpisy w dzienniku",
+        "sourceSyncDiaryEntries_many": "Zaktualizowano {{count}} wpisów w dzienniku",
+        "sourceSyncWarnings": {
+            "no_unit_conversion": "Niektóre porcje nie pasują do niczego w źródle i pozostały bez zmian.",
+            "meal_serving_conversion": "Niektórych składników posiłku nie udało się przekonwertować i pozostały bez zmian.",
+            "diary_sync_superseded": "Niektórych wpisów w dzienniku nie zaktualizowano, ponieważ produkt zmienił się w trakcie synchronizacji.",
+            "meal_update_failed": "Nie udało się zaktualizować Twoich posiłków korzystających z tego produktu.",
+            "diary_update_failed": "Nie udało się zaktualizować poprzednich wpisów w dzienniku."
+        },
+        "sourceSyncReasons": {
+            "no_active_provider": "Dla źródła tego produktu nie skonfigurowano aktywnego dostawcy.",
+            "source_not_found": "Źródło nie ma już tego produktu.",
+            "source_changed": "Źródło produktu zmieniło się w trakcie synchronizacji.",
+            "missing_core_nutrition": "Źródło nie ma kalorii ani makroskładników dla tego produktu.",
+            "no_unit_conversion": "Żadna porcja tego produktu nie pasuje do źródła.",
+            "missing_variant": "Ten produkt nie ma porcji do zaktualizowania.",
+            "provider_error": "Nie udało się odczytać ze źródła.",
+            "food_not_found": "Nie znaleziono produktu w Twojej bibliotece."
+        }
     },
     "exerciseHistory": {
         "noSetData": "Brak danych o seriach",
@@ -4699,7 +4759,9 @@
         "pickers": {
             "selectServing": "Wybierz porcję",
             "selectMeal": "Wybierz posiłek",
-            "convertTo": "Przelicz na"
+            "convertTo": "Przelicz na",
+            "loggedServing": "{{serving}} — zapisana",
+            "currentServing": "{{serving}} — bieżąca"
         },
         "cooked": {
             "switch": "Zważone po ugotowaniu",
@@ -6335,7 +6397,8 @@
         "copyToDays_one": "Kopiuj na {{count}} dzień",
         "copyToDays_other": "Copy to {{count}} days",
         "copyToDays_few": "Kopiuj na {{count}} dni",
-        "copyToDays_many": "Kopiuj na {{count}} dni"
+        "copyToDays_many": "Kopiuj na {{count}} dni",
+        "chooseTargetMeal": "Wybierz docelowy posiłek"
     },
     "ingredientRow": {
         "lastWarning": "To ostatni składnik. Dodaj kolejny, aby móc zapisać, albo użyj opcji usunięcia całego posiłku.",
@@ -6428,7 +6491,12 @@
         "successDays_other": "Meal copied to {{count}} days",
         "successDays_few": "Posiłek skopiowany na {{count}} dni",
         "successDays_many": "Posiłek skopiowany na {{count}} dni",
-        "failedDaysList": "Nie skopiowano: {{days}}"
+        "failedDaysList": "Nie skopiowano: {{days}}",
+        "confirmedDays_one": "Potwierdzono {{copied}} z {{count}} dnia",
+        "confirmedDays_other": "Confirmed {{copied}} of {{count}} days",
+        "confirmedDays_few": "Potwierdzono {{copied}} z {{count}} dni",
+        "confirmedDays_many": "Potwierdzono {{copied}} z {{count}} dni",
+        "checkDays": "Sprawdź dziennik przed ponowną próbą: {{days}}"
     },
     "foodDelete": {
         "failed": "Nie udało się usunąć produktu",
@@ -8318,7 +8386,11 @@
                 "paceIn": "Tempo ({{unit}})",
                 "hr": "Tętno",
                 "lapA11y": "Okrążenie {{lap}}, pokaż je na wykresach"
-            }
+            },
+            "speed": "Prędkość",
+            "kmh": "{{value}} km/h",
+            "mph": "{{value}} mph",
+            "minimum": "Min. {{value}}"
         },
         "consistency": {
             "title": "Systematyczność treningów",
@@ -11452,6 +11524,14 @@
             "outdoor": "Na zewnątrz",
             "inclineAdjusted": "Bieżnia, nachylenie {{incline}}%, skorygowane",
             "inclineNotAdjusted": "Bieżnia, nachylenie {{incline}}%, bez korekty"
+        },
+        "fromActivity": {
+            "title": "Użyj jako test wydolnościowy",
+            "intro": "Ten bieg zawiera intensywny odcinek, który może wyznaczyć Twoje tempa treningowe. Liczy się najszybszy odcinek o wymaganej długości, więc w krótkim biegu może obejmować rozgrzewkę lub schłodzenie.",
+            "introIndoor": "Ten bieg na bieżni zawiera intensywny odcinek, który może wyznaczyć Twoje tempa treningowe. Liczy się najszybszy odcinek o wymaganej długości, więc w krótkim biegu może obejmować rozgrzewkę lub schłodzenie. Bez podanego nachylenia liczy się jako bieg.",
+            "where": "Od {{start}} do {{end}} biegu · Tempo progowe {{threshold}}",
+            "save": "Zapisz jako mój test wydolnościowy",
+            "saveFailed": "Nie udało się zapisać testu wydolnościowego. Spróbuj ponownie."
         }
     },
     "heartRateZones": {
@@ -12562,6 +12642,10 @@
         "routines": {
             "title": "Rutyny",
             "description": "Zaplanowane nawyki do odhaczenia, takie jak mycie zębów czy pielęgnacja skóry, z przypomnieniami i seriami. Gdy funkcja jest wyłączona, przypomnienia o rutynach są wstrzymane i wracają po jej włączeniu."
+        },
+        "recipesTab": {
+            "title": "Karta Przepisy",
+            "description": "Pokazuj przepisy zamiast karty Biblioteka. Produkty, ćwiczenia i reszta Biblioteki pozostają oddalone o jedno dotknięcie."
         }
     },
     "offline": {
@@ -14620,5 +14704,167 @@
         "suggestionAdaptive": "Adaptacyjne TDEE: jeśli Twój cel kaloryczny jest adaptacyjny, może wciąż dostosowywać się do Twoich najnowszych danych.",
         "suggestionNoise": "Wahania wody i pomiaru na wadze: sól, węglowodany, trening, sen i hormony mogą przez tydzień lub dwa ukrywać zmianę.",
         "suggestionMaintenance": "Czas na utrzymaniu: zaplanowany okres na kaloriach utrzymania też jest rozsądnym wyborem."
+    },
+    "recipes": {
+        "prepTime": "Czas przygotowania (min)",
+        "cookTime": "Czas gotowania (min)",
+        "tags": "Tagi",
+        "sourceUrl": "Link źródłowy",
+        "steps": "Kroki",
+        "stepNumber": "Krok {{number}}",
+        "editor": {
+            "title": "Przepis (opcjonalnie)",
+            "description": "Dodaj kroki, czasy i tagi, aby zachować ten posiłek jako przepis. Wartości odżywcze nadal pochodzą z powyższych składników.",
+            "tagsPlaceholder": "np. obiad, wegetariańskie, szybkie",
+            "noSteps": "Brak kroków.",
+            "moveUp": "Przenieś krok wyżej",
+            "moveDown": "Przenieś krok niżej",
+            "removeStep": "Usuń krok",
+            "stepPlaceholder": "Co zrobić w tym kroku",
+            "section": "Sekcja",
+            "timer": "Minutnik (min)",
+            "addStep": "Dodaj krok",
+            "sectionShortPlaceholder": "Sekcja (opcjonalnie)"
+        },
+        "view": {
+            "prep": "Przygotowanie {{minutes}} min",
+            "cook": "Gotowanie {{minutes}} min",
+            "total": "Łącznie {{minutes}} min",
+            "timer": "{{minutes}} min {{seconds}} s",
+            "timerMinutes": "{{minutes}} min",
+            "openSource": "Otwórz oryginalny przepis"
+        },
+        "errors": {
+            "prepMinutes": "Czas przygotowania musi być liczbą całkowitą minut, maksymalnie tydzień.",
+            "cookMinutes": "Czas gotowania musi być liczbą całkowitą minut, maksymalnie tydzień.",
+            "sourceUrl": "Link źródłowy musi zaczynać się od http:// lub https://.",
+            "timer": "Minutnik kroku musi być liczbą minut, maksymalnie jeden dzień.",
+            "steps": "Jeden z kroków przepisu jest zbyt długi lub kroków jest zbyt wiele.",
+            "title": "Sprawdź przepis"
+        },
+        "scaler": {
+            "title": "Gotuj dla",
+            "fewer": "Mniej porcji",
+            "more": "Więcej porcji",
+            "servings_one": "{{servings}} porcja",
+            "servings_other": "{{servings}} servings",
+            "servings_few": "{{servings}} porcje",
+            "servings_many": "{{servings}} porcji",
+            "note": "Ilości tylko do gotowania. Zapisany przepis i jego wartości odżywcze na porcję się nie zmieniają."
+        },
+        "import": {
+            "title": "Importuj przepis",
+            "description": "Odczytaj przepis ze strony internetowej, tekstu lub zdjęcia. Następnie dopasuj każdy składnik do produktu przed zapisaniem.",
+            "tabUrl": "Link internetowy",
+            "tabText": "Wklej tekst",
+            "tabPhoto": "Zdjęcie",
+            "urlLabel": "Adres internetowy przepisu",
+            "urlHint": "Twój serwer otwiera stronę, więc witryna przepisu widzi Twój serwer, a nie przeglądarkę. Strony bez danych przepisu są odczytywane przez Twoją usługę AI, jeśli jest skonfigurowana.",
+            "textLabel": "Tekst przepisu",
+            "textPlaceholder": "Wklej składniki i kroki",
+            "aiHint": "Odczytane przez Twoją usługę AI.",
+            "photoLabel": "Zdjęcie przepisu",
+            "photoTooLarge": "To zdjęcie jest większe niż 10 MB.",
+            "submit": "Odczytaj przepis",
+            "matchDescription": "Znajdź produkt dla każdego wiersza przepisu. Wartości odżywcze pochodzą z wybranych produktów; pominięte wiersze nie są liczone.",
+            "findFood": "Znajdź produkt",
+            "skipLine": "Pomiń {{line}}",
+            "errors": {
+                "INVALID_URL": "Wprowadź adres internetowy zaczynający się od http:// lub https://.",
+                "URL_BLOCKED": "Ten adres należy do sieci prywatnej i nie może zostać odczytany.",
+                "FETCH_FAILED": "Nie udało się połączyć ze stroną. Sprawdź adres i spróbuj ponownie.",
+                "NOT_HTML": "Ten adres nie prowadzi do strony internetowej.",
+                "TOO_LARGE": "Ta strona jest zbyt duża, aby ją odczytać.",
+                "NO_RECIPE_FOUND": "Nie znaleziono tam żadnego przepisu.",
+                "AI_UNAVAILABLE": "Skonfiguruj usługę AI w Ustawieniach, aby odczytywać przepisy z tekstu lub zdjęć.",
+                "AI_FAILED": "Usługa AI nie mogła odczytać przepisu. Spróbuj ponownie.",
+                "IMAGE_UNREADABLE": "Nie udało się odczytać tego zdjęcia. Spróbuj mniejszego pliku JPEG, PNG lub WebP.",
+                "generic": "Nie udało się odczytać przepisu. Spróbuj ponownie."
+            },
+            "takePhoto": "Zrób zdjęcie",
+            "choosePhoto": "Wybierz zdjęcie",
+            "cameraDenied": "Zezwól na dostęp do aparatu w Ustawieniach, aby zrobić zdjęcie.",
+            "photoFailed": "Nie udało się otworzyć tego zdjęcia.",
+            "matchTitle_one": "Do dopasowania: {{count}} składnik",
+            "matchTitle_other": "Ingredients to match ({{count}})",
+            "matchTitle_few": "Do dopasowania: {{count}} składniki",
+            "matchTitle_many": "Do dopasowania: {{count}} składników",
+            "findFoodFor": "Znajdź produkt dla: {{line}}"
+        },
+        "title": "Przepis",
+        "tab": {
+            "title": "Przepisy",
+            "newRecipe": "Nowy przepis",
+            "openLibrary": "Otwórz Bibliotekę"
+        },
+        "library": {
+            "minutes": "{{minutes}} min",
+            "servings_one": "{{servings}} porcja",
+            "servings_other": "{{servings}} serv",
+            "servings_few": "{{servings}} porcje",
+            "servings_many": "{{servings}} porcji",
+            "protein": "B {{grams}} g",
+            "carbs": "W {{grams}} g",
+            "fat": "T {{grams}} g",
+            "filterAll": "Wszystkie",
+            "filterQuick": "Szybkie (20 min lub mniej)",
+            "filterHighProtein": "Wysokobiałkowe",
+            "importTitle": "Importuj przepis",
+            "noFilterMatch": "Brak przepisów pasujących do tego filtra",
+            "showAll": "Pokaż wszystkie",
+            "importBodySources": "Wklej link do przepisu, tekst lub zdjęcie albo pobierz przepis z serwera Mealie i dopasuj jego składniki do swoich produktów.",
+            "importSource": "Link, tekst lub zdjęcie",
+            "importMealie": "Importuj składniki z Mealie"
+        },
+        "addIngredient": {
+            "title": "Dodaj składnik",
+            "fromRecipe": "Z przepisu: {{line}}",
+            "change": "Wybierz inny produkt",
+            "portion": "Porcja",
+            "amount": "Ilość w {{unit}}",
+            "addToMeal": "Dodaj do posiłku",
+            "searchPlaceholder": "Szukaj w swoich produktach",
+            "search": "Szukaj w swoich produktach",
+            "scan": "Zeskanuj kod kreskowy",
+            "matching": "Pasujące produkty",
+            "recent": "Ostatnie produkty",
+            "addFood": "Dodaj {{name}}",
+            "noMatches": "Żaden z Twoich produktów nie pasuje.",
+            "moreSources": "Szukaj w źródłach online lub utwórz produkt",
+            "protein": "B: {{value}} g",
+            "carbs": "W: {{value}} g",
+            "fat": "T: {{value}} g"
+        }
+    },
+    "mfaRequirement": {
+        "title": "Wymagane logowanie dwuetapowe",
+        "keyBody": "Twój serwer wymaga logowania dwuetapowego, a klucza API nie da się użyć do jego skonfigurowania. Skonfiguruj je na stronie internetowej: ten klucz znów zadziała, gdy to zrobisz.",
+        "openWebsite": "Otwórz stronę internetową"
+    },
+    "mfaSetup": {
+        "title": "Skonfiguruj logowanie dwuetapowe",
+        "startIntro": "Twój serwer wymaga logowania dwuetapowego dla każdego konta. Skonfiguruj aplikację uwierzytelniającą, aby kontynuować.",
+        "passwordPlaceholder": "Hasło Twojego konta",
+        "passwordLabel": "Hasło do konta",
+        "setUpAuthenticator": "Skonfiguruj aplikację uwierzytelniającą",
+        "useEmailCodes": "Użyj kodów e-mail",
+        "openWebsite": "Skonfiguruj je na stronie internetowej",
+        "couldNotOpenWebsite": "Nie udało się otworzyć strony internetowej.",
+        "recheck": "Skonfigurowałem to na stronie",
+        "notSetUpYet": "Logowanie dwuetapowe nie jest jeszcze skonfigurowane na tym koncie.",
+        "authenticatorIntro": "Dodaj to konto do aplikacji uwierzytelniającej, a następnie wprowadź wyświetlony 6-cyfrowy kod.",
+        "openAuthenticator": "Otwórz aplikację uwierzytelniającą",
+        "noAuthenticatorApp": "Nie znaleziono aplikacji uwierzytelniającej. Skopiuj klucz i dodaj go ręcznie.",
+        "keyHint": "Aplikacja się nie otworzyła? Skopiuj ten klucz i dodaj go ręcznie:",
+        "copyKey": "Kopiuj klucz",
+        "keyCopied": "Skopiowano klucz",
+        "codeLabel": "6-cyfrowy kod",
+        "verify": "Zweryfikuj i włącz",
+        "doneIntro": "Logowanie dwuetapowe jest włączone. Zapisz kody odzyskiwania: są pokazywane tylko raz.",
+        "sessionNotSaved": "Aplikacja nie mogła zachować Twojej sesji. Zostaniesz poproszony o ponowne zalogowanie z kodem.",
+        "copyCodes": "Kopiuj kody odzyskiwania",
+        "codesCopied": "Skopiowano kody odzyskiwania",
+        "continue": "Kontynuuj",
+        "failed": "Coś poszło nie tak. Spróbuj ponownie."
     }
 }
