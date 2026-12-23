@@ -13966,5 +13966,77 @@
             "high": "Das ist viel Flüssigkeit pro Stunde. Mehr zu trinken, als du verlierst, kann schädlich sein.",
             "printLine": "Trinken: {{summary}}"
         }
+    },
+    "recipes": {
+        "prepTime": "Vorbereitung (Min.)",
+        "cookTime": "Zubereitung (Min.)",
+        "tags": "Schlagwörter",
+        "sourceUrl": "Quelllink",
+        "steps": "Schritte",
+        "stepNumber": "Schritt {{number}}",
+        "editor": {
+            "title": "Rezept (optional)",
+            "description": "Füge Schritte, Zeiten und Schlagwörter hinzu, um diese Mahlzeit als Rezept zu speichern. Die Nährwerte stammen weiter aus den Zutaten oben.",
+            "tagsPlaceholder": "z. B. Abendessen, vegetarisch, schnell",
+            "noSteps": "Noch keine Schritte.",
+            "moveUp": "Schritt nach oben",
+            "moveDown": "Schritt nach unten",
+            "removeStep": "Schritt entfernen",
+            "stepPlaceholder": "Anleitung für diesen Schritt",
+            "section": "Abschnitt",
+            "timer": "Timer (Min.)",
+            "addStep": "Schritt hinzufügen"
+        },
+        "view": {
+            "prep": "Vorbereitung: {{minutes}} Min.",
+            "cook": "Zubereitung: {{minutes}} Min.",
+            "total": "Gesamt: {{minutes}} Min.",
+            "timer": "{{minutes}} Min. {{seconds}} s",
+            "timerMinutes": "{{minutes}} Min.",
+            "openSource": "Originalrezept öffnen"
+        },
+        "errors": {
+            "prepMinutes": "Die Vorbereitungszeit muss eine ganze Minutenzahl sein (max. eine Woche).",
+            "cookMinutes": "Die Zubereitungszeit muss eine ganze Minutenzahl sein (max. eine Woche).",
+            "sourceUrl": "Der Quelllink muss mit http:// oder https:// beginnen.",
+            "timer": "Ein Schritt-Timer muss eine Minutenzahl sein (max. ein Tag).",
+            "steps": "Ein Rezeptschritt ist zu lang oder es gibt zu viele Schritte."
+        },
+        "scaler": {
+            "title": "Kochen für",
+            "fewer": "Weniger Portionen",
+            "more": "Mehr Portionen",
+            "note": "Mengen nur zum Kochen. Das gespeicherte Rezept und die Nährwerte pro Portion bleiben unverändert."
+        },
+        "import": {
+            "title": "Rezept importieren",
+            "description": "Rezept von einer Webseite, aus Text oder einem Foto importieren. Danach ordnest du jede Zutat vor dem Speichern einem Lebensmittel zu.",
+            "tabUrl": "Weblink",
+            "tabText": "Text einfügen",
+            "tabPhoto": "Foto",
+            "urlLabel": "Webadresse des Rezepts",
+            "urlHint": "Dein Server ruft die Seite auf, sodass die Rezeptseite deinen Server statt deines Browsers sieht. Seiten ohne Rezeptdaten werden – falls eingerichtet – von deinem KI-Dienst gelesen.",
+            "textLabel": "Rezepttext",
+            "textPlaceholder": "Zutaten und Schritte einfügen",
+            "aiHint": "Wird von deinem KI-Dienst gelesen.",
+            "photoLabel": "Foto eines Rezepts",
+            "photoTooLarge": "Dieses Foto ist größer als 10 MB.",
+            "submit": "Rezept einlesen",
+            "matchDescription": "Suche für jede Rezeptzeile das passende Lebensmittel. Die Nährwerte stammen aus deiner Auswahl; übersprungene Zeilen werden nicht gezählt.",
+            "findFood": "Lebensmittel suchen",
+            "skipLine": "{{line}} überspringen",
+            "errors": {
+                "INVALID_URL": "Gib eine Webadresse ein, die mit http:// oder https:// beginnt.",
+                "URL_BLOCKED": "Diese Adresse liegt in einem privaten Netzwerk und kann nicht gelesen werden.",
+                "FETCH_FAILED": "Die Seite war nicht erreichbar. Prüfe die Adresse und versuche es erneut.",
+                "NOT_HTML": "Diese Adresse ist keine Webseite.",
+                "TOO_LARGE": "Diese Seite ist zu groß zum Lesen.",
+                "NO_RECIPE_FOUND": "Dort wurde kein Rezept gefunden.",
+                "AI_UNAVAILABLE": "Richte in den Einstellungen einen KI-Dienst ein, um Rezepte aus Text oder Fotos zu lesen.",
+                "AI_FAILED": "Der KI-Dienst konnte das Rezept nicht lesen. Versuche es erneut.",
+                "IMAGE_UNREADABLE": "Dieses Foto konnte nicht gelesen werden. Versuche ein kleineres JPEG, PNG oder WebP.",
+                "generic": "Das Rezept konnte nicht gelesen werden. Versuche es erneut."
+            }
+        }
     }
 }
