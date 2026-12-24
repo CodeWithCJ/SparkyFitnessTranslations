@@ -1543,7 +1543,19 @@
             "suggestionAdaptive": "Adaptacyjne TDEE: jeśli Twój cel kaloryczny jest adaptacyjny, może wciąż dostosowywać się do Twoich najnowszych danych.",
             "suggestionNoise": "Wahania wody i pomiaru na wadze: sól, węglowodany, trening, sen i hormony mogą przez tydzień lub dwa ukrywać zmianę.",
             "suggestionMaintenance": "Czas na utrzymaniu: zaplanowany okres na kaloriach utrzymania też jest rozsądnym wyborem."
-        }
+        },
+        "trackingFilterOff": "Wyłączone",
+        "trackingFilter": "Wyklucz dni zapisane poniżej tego udziału celu kalorycznego",
+        "averagedDays": "Uśredniono {{included}} z {{total}} dni",
+        "excludedIntake": "Wykluczone dni · Ustaw Jedzenie na pełne lub częściowe w Dzienniku, aby zastąpić szacunek śledzenia.",
+        "statusUnavailable": "Dzienny status niedostępny. Użyto tylko zapisanych kalorii.",
+        "goalDataUnavailable": "Dane celu niedostępne. Wyłącz filtr, aby zobaczyć wykresy z zapisanych kalorii.",
+        "bmi": "BMI",
+        "waistToHeightRatio": "Stosunek talii do wzrostu",
+        "waistToHipRatio": "Stosunek talii do bioder",
+        "relativeFatMass": "Względna masa tłuszczowa (szacunek)",
+        "bodyFatEstimatePercentage": "Tkanka tłuszczowa % (szacunek)",
+        "referenceLine": "Wartość referencyjna"
     },
     "exerciseReportsDashboard": {
         "compareTo": "Porównaj z",
@@ -3821,6 +3833,29 @@
             "confirmDeleteDesc": "Spowoduje to usunięcie zaimportowanej wersji BLS z tej instancji. Produkty zapisane już w dziennikach zostaną zachowane jako migawki.",
             "importFailedToStart": "Nie udało się rozpocząć importu.",
             "deleteFailed": "Nie udało się usunąć katalogu."
+        },
+        "chatWrite": {
+            "title": "Gdy Sparky chce zmienić Twoje dane",
+            "modes": {
+                "always_allow": "Zawsze zezwalaj",
+                "ask_for_edit_delete": "Pytaj przed zastąpieniem lub usunięciem",
+                "always_ask": "Pytaj przed każdą zmianą",
+                "read_only": "Tylko do odczytu"
+            },
+            "hints": {
+                "always_allow": "Sparky od razu dodaje, zmienia i usuwa dane, bez pytania.",
+                "ask_for_edit_delete": "Nowe produkty, woda i treningi zapisują się od razu. Zmiana lub usunięcie istniejących danych czeka na Twoją zgodę.",
+                "always_ask": "Każda zmiana czeka na Twoją zgodę, łącznie z nowymi produktami i wodą.",
+                "read_only": "Sparky może przeglądać Twoje dane i odpowiadać na pytania."
+            },
+            "limits": {
+                "always_allow": "Brak kroku Zezwól/Odmów dla Twoich danych i brak przycisku cofania. Nadal pyta przed zmianą danych członka rodziny, którego nie wskazano, lub po odczytaniu internetu albo zewnętrznego narzędzia.",
+                "ask_for_edit_delete": "Nie pyta przed dodaniem. Odhaczenie nawyków, ulubione i oceny treningów również zapisują się bez pytania.",
+                "always_ask": "Nie pyta, gdy tylko odczytuje Twoje dane lub odpowiada na pytania.",
+                "read_only": "Nie może nic dodać, zmienić ani usunąć. Przyciski, które dotkniesz samodzielnie, nadal działają."
+            },
+            "loadError": "Nie udało się wczytać tego ustawienia czatu.",
+            "saveError": "Nie udało się zapisać tego ustawienia czatu."
         }
     },
     "admin": {
@@ -5192,7 +5227,29 @@
         "mindfulnessSection": {
             "hrvMs": "HRV {{hrv_rmssd}} ms"
         },
-        "failedToCalculateBodyFatWithError": "Nie udało się obliczyć tkanki tłuszczowej: {{error}}"
+        "failedToCalculateBodyFatWithError": "Nie udało się obliczyć tkanki tłuszczowej: {{error}}",
+        "derivedIndices": {
+            "title": "Wskaźniki pochodne",
+            "hint": "Obliczane na podstawie powyższych pomiarów; dla pustego pola używana jest Twoja ostatnio zapisana wartość. Wartości tkanki tłuszczowej są szacunkowe.",
+            "bmi": "BMI",
+            "waistToHeight": "Stosunek talii do wzrostu",
+            "waistToHip": "Stosunek talii do bioder",
+            "relativeFatMass": "Względna masa tłuszczowa",
+            "navyBodyFat": "Tkanka tłuszczowa % (szacunek Navy)",
+            "bodyFatBmiEstimate": "Tkanka tłuszczowa % (szacunek BMI)",
+            "estimate": "Szacunek",
+            "waistToHeightReference": "Wartość referencyjna {{reference}}",
+            "waistToHipReference": "Wartość referencyjna poniżej {{threshold}}",
+            "missingInputs": "Wpisz masę ciała i wzrost (oraz talię/biodra, jeśli potrzebne), aby zobaczyć wskaźniki pochodne.",
+            "bmiCategory": {
+                "underweight": "Niedowaga",
+                "normal": "Prawidłowa",
+                "overweight": "Nadwaga",
+                "obesity_1": "Otyłość stopnia I",
+                "obesity_2": "Otyłość stopnia II",
+                "obesity_3": "Otyłość stopnia III"
+            }
+        }
     },
     "sleepTimelineEditor": {
         "sleepTimeline": "Oś czasu snu",
@@ -7022,6 +7079,28 @@
             "qid": "4x dziennie (QID)",
             "prn": "W razie potrzeby",
             "custom": "Niestandardowa"
+        },
+        "stock": {
+            "title": "Zapas",
+            "low": "Niski zapas",
+            "out": "Brak zapasu",
+            "servings": "porcje",
+            "units": "jednostki",
+            "daysLeft_one": "Pozostał około {{count}} dzień",
+            "daysLeft_other": "About {{count}} days left",
+            "daysLeft_few": "Pozostały około {{count}} dni",
+            "daysLeft_many": "Pozostało około {{count}} dni",
+            "notTracked": "Policz, ile masz, a Sparky odejmie każdą dawkę zapisaną jako przyjęta.",
+            "refill": "Uzupełnij",
+            "edit": "Edytuj zapas",
+            "track": "Śledź zapas",
+            "onHand": "Na stanie ({{unit}})",
+            "unitsPerDose": "Zużywane na dawkę",
+            "unitsPerDoseHint": "Ile z policzonych jednostek zużywa jedna dawka. Puste oznacza 1.",
+            "lowThreshold": "Niski przy ({{unit}}) lub poniżej",
+            "lowDays": "Niski, gdy pozostało dni:",
+            "stop": "Zatrzymaj śledzenie",
+            "added": "Dodana ilość ({{unit}})"
         }
     },
     "cycle": {
@@ -7655,7 +7734,23 @@
             "calorieBuyback2": "Odzyskiwanie kalorii: <span>{{addBurnedCalories}}</span>",
             "perDay": "{{unit}} / dzień"
         },
-        "sexCycleHint": "Wybranie opcji Kobieta włącza też śledzenie cyklu. Możesz to wyłączyć w Ustawienia → Funkcje."
+        "sexCycleHint": "Wybranie opcji Kobieta włącza też śledzenie cyklu. Możesz to wyłączyć w Ustawienia → Funkcje.",
+        "tracking": {
+            "title": "Co chcesz śledzić?",
+            "description": "Odznacz to, czego nie potrzebujesz. Będzie to wtedy ukryte na tej stronie i w aplikacji mobilnej. Powiadomienia na telefonie przestaną przychodzić przy następnym otwarciu aplikacji. Nic nie zostanie usunięte, a zmianę możesz wprowadzić w dowolnym momencie w Ustawienia → Funkcje, osobno dla każdej aplikacji.",
+            "medications": "Leki, suplementy i dawki GLP-1",
+            "labResults": "Wyniki badań krwi w czasie",
+            "immunizations": "Szczepienia i termin następnego szczepienia",
+            "bloodPressure": "Pomiary ciśnienia i ich trend",
+            "oralCare": "Szczotkowanie i nitkowanie",
+            "routines": "Pielęgnacja osobista do odhaczania każdego dnia",
+            "symptoms": "Samopoczucie i czynniki, które je wywołują",
+            "fasting": "Minutnik postu i historia",
+            "mindfulness": "Oddychanie i medytacja",
+            "offInMobileApp": "Obecnie wyłączone w aplikacji mobilnej",
+            "offOnWebsite": "Obecnie wyłączone na stronie",
+            "skip": "Pomiń ten krok"
+        }
     },
     "chat": {
         "toolCategories": {
@@ -8743,7 +8838,8 @@
             "today": "Dzisiaj",
             "tomorrow": "Jutro"
         },
-        "titleFood": "Kopiuj {{food}}"
+        "titleFood": "Kopiuj {{food}}",
+        "sameMeal": "Wybierz inną datę lub typ posiłku."
     },
     "copied": "Skopiowano!",
     "customNutrients": {
@@ -8873,7 +8969,13 @@
         "garminWeightPushNow": "Wyślij teraz",
         "garminWeightPushResult": "Wysłano: {{sent}}, już w Garminie: {{skipped}}",
         "garminWeightPushRunError": "Nie udało się wysłać masy ciała do Garmina.",
-        "garminWeightPushToggleError": "Nie udało się zapisać ustawienia wysyłania masy ciała do Garmina."
+        "garminWeightPushToggleError": "Nie udało się zapisać ustawienia wysyłania masy ciała do Garmina.",
+        "garminWaterPushHint": "Co godzinę wysyłana jest woda zapisana tutaj z ostatnich trzech dni. Woda z Garmina lub innej aplikacji nigdy nie jest odsyłana.",
+        "garminWaterPushLabel": "Wysyłaj moją wodę do Garmin Connect",
+        "garminWaterPushNow": "Wyślij wodę teraz",
+        "garminWaterPushResult": "Wysłano {{count}} dzień/dni",
+        "garminWaterPushRunError": "Nie udało się wysłać wody do Garmina.",
+        "garminWaterPushToggleError": "Nie udało się zapisać ustawienia wysyłania wody do Garmina."
     },
     "mealCreation": {
         "convertToMeal": "Utwórz posiłek z dziennika",
@@ -10558,7 +10660,9 @@
             "couldNotDeleteSchedule": "Nie udało się usunąć harmonogramu.",
             "scheduleDeleted": "Harmonogram usunięty.",
             "couldNotUpdateSchedule": "Nie udało się zaktualizować harmonogramu.",
-            "scheduleUpdated": "Harmonogram zaktualizowany."
+            "scheduleUpdated": "Harmonogram zaktualizowany.",
+            "couldNotUpdateStock": "Nie udało się zaktualizować zapasu.",
+            "stockUpdated": "Zapas zaktualizowany."
         },
         "usePregnancy": {
             "failedToLoadAppointments": "Nie udało się wczytać wizyt.",
@@ -13249,6 +13353,10 @@
             "resetConfirmTitle": "Wyczyścić dzisiejsze wiadomości trenera?",
             "resetConfirmDescription": "Dzisiejsze wiadomości trenera zostaną usunięte z czatu wraz z ewentualnymi sugestiami i pytaniami, a dzisiejszy licznik zacznie się od nowa od zera. Zmiany, które już zastosowano, pozostaną.",
             "resetConfirm": "Wyczyść"
+        },
+        "writeMode": {
+            "title": "Zmiany w Twoich danych",
+            "same": "Tak jak Sparky"
         }
     },
     "bloodPressure": {
@@ -14256,6 +14364,21 @@
                 "IMAGE_UNREADABLE": "Nie udało się odczytać tego zdjęcia. Spróbuj mniejszego pliku JPEG, PNG lub WebP.",
                 "generic": "Nie udało się odczytać przepisu. Spróbuj ponownie."
             }
+        },
+        "cook": {
+            "start": "Zacznij gotować",
+            "description": "Gotuj krok po kroku.",
+            "stepsTab": "Kroki",
+            "ingredientsTab": "Składniki",
+            "noSteps": "Ten przepis nie ma jeszcze kroków.",
+            "stepOf": "Krok {{step}} z {{total}}",
+            "startTimer": "Rozpocznij minutnik",
+            "stopTimer": "Zatrzymaj minutnik",
+            "timerDone": "Czas minął",
+            "timerChipShort": "Krok {{step}} · {{time}}",
+            "previous": "Poprzedni",
+            "next": "Następny",
+            "finish": "Gotowanie zakończone"
         }
     },
     "foodSourceSync": {
@@ -14315,6 +14438,51 @@
             "provider_error": "Nie udało się odczytać od dostawcy",
             "update_failed": "Nie udało się zapisać odświeżonego produktu",
             "worker_timeout": "Przetwarzanie przekroczyło limit czasu"
+        }
+    },
+    "mealCopy": {
+        "toDate": "Kopiuj posiłek na datę",
+        "retryTitle": "Ponowić pierwotną kopię?",
+        "now": "Użyj bieżącej godziny",
+        "times": "Zachowaj oryginalne godziny",
+        "warning": "Pierwotna kopia mogła już zostać zapisana. Ponów ją bezpiecznie lub rozpocznij nową kopię z bieżącym wyborem. Nowa kopia może dodać kolejną porcję.",
+        "legacyTitle": "Wykryto starszy serwer",
+        "legacy": "Ten serwer może skopiować tylko część wyboru. Ponowienie może dodać duplikaty. Sprawdź dziennik przed ponownym skopiowaniem.",
+        "all": "Wszystkie posiłki",
+        "retry": "Ponów pierwotną kopię",
+        "new": "Rozpocznij nową kopię",
+        "continue": "Kontynuuj",
+        "refreshDiary": "Odśwież dziennik przed ponownym skopiowaniem.",
+        "replayed": "Już zapisano. Nie dodano żadnych dodatkowych wpisów.",
+        "result": "Skopiowane posiłki: {{copied}} · Pominięte puste posiłki: {{skipped}}",
+        "uncertain": "Kopia niepotwierdzona. Sprawdź dziennik lub ponów pierwotną kopię."
+    },
+    "mealTypes": {
+        "defaultLabel": "{{name}} (Domyślny)",
+        "customLabel": "{{name}} (Własny)"
+    },
+    "shoppingList": {
+        "title": "Lista zakupów",
+        "description": "Dodaj przepis z jego widoku lub wpisz tutaj pozycję.",
+        "addPlaceholder": "Dodaj pozycję, np. 2 l mleka",
+        "addLabel": "Dodaj pozycję",
+        "add": "Dodaj",
+        "loadError": "Nie udało się wczytać listy zakupów.",
+        "empty": "Nic do kupienia. Dodaj pozycje tutaj lub dodaj przepis z jego widoku.",
+        "inBasket": "W koszyku ({{number}})",
+        "clearTicked": "Usuń odhaczone",
+        "clearAll": "Wyczyść listę",
+        "clearAllConfirm": "Wyczyścić całą listę, odhaczone i nieodhaczone?",
+        "fromRecipe": "Dla {{recipe}}",
+        "remove": "Usuń {{name}}",
+        "addRecipe": "Dodaj składniki do listy zakupów",
+        "addedRecipe": "Dodano do listy zakupów",
+        "retry": "Spróbuj ponownie",
+        "errors": {
+            "full": "Twoja lista zakupów jest pełna.",
+            "tooLarge": "Ta ilość jest zbyt duża dla listy.",
+            "unavailable": "Nie można odczytać jednego ze składników tego przepisu.",
+            "generic": "Nie udało się zmienić listy zakupów."
         }
     }
 }
