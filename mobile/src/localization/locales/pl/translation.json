@@ -308,7 +308,8 @@
             "coaches": "Trenerzy",
             "immunizations": "Przypomnienia o szczepieniach",
             "fueling": "Przypomnienia o paliwie",
-            "routines": "Przypomnienia o rutynach"
+            "routines": "Przypomnienia o rutynach",
+            "cooking": "Minutniki gotowania"
         },
         "actions": {
             "completeSet": "Wykonaj serię",
@@ -400,6 +401,15 @@
         "routine": {
             "title": "Przypomnienie o rutynie",
             "body": "Czas na {{name}}"
+        },
+        "cookingTimer": {
+            "title": "Minutnik gotowania zakończony",
+            "body": "Minutnik gotowania w SparkyFitness zakończył odliczanie."
+        },
+        "refill": {
+            "title": "Kończy się zapas",
+            "body": "Czas uzupełnić {{name}}.",
+            "bodyHidden": "Czas uzupełnić zapas leku."
         }
     },
     "activeWorkout": {
@@ -1010,7 +1020,9 @@
             "workoutSplits": "Programy treningowe",
             "workoutSplitsSubtitle": "Gotowe podziały treningowe, takie jak całe ciało, góra/dół i push/pull/legs",
             "fuelingPlan": "Plan paliwa",
-            "fuelingPlanSubtitle": "Węglowodany i przypomnienia na długie biegi i zawody"
+            "fuelingPlanSubtitle": "Węglowodany i przypomnienia na długie biegi i zawody",
+            "shoppingList": "Lista zakupów",
+            "shoppingListSubtitle": "Co kupić do Twoich przepisów"
         },
         "duplicateExercise": "Zduplikuj ćwiczenie",
         "symptomLog": "Zapis objawu",
@@ -1844,7 +1856,9 @@
         "immunizationRemindersSubtitle": "Przypomnienie tydzień przed terminem szczepienia oraz w dniu terminu",
         "routines": "Rutyny",
         "routineReminders": "Przypomnienia o rutynach",
-        "routineRemindersSubtitle": "Przypomnienie w każdej zaplanowanej porze rutyny"
+        "routineRemindersSubtitle": "Przypomnienie w każdej zaplanowanej porze rutyny",
+        "fastingLiveTimer": "Minutnik postu",
+        "fastingLiveTimerSubtitle": "Pokazuj licznik na żywo podczas postu."
     },
     "workoutSettings": {
         "title": "Ustawienia treningu",
@@ -1886,7 +1900,9 @@
         "variationSuggestionsAccessibility": "Sugestie zamiany ćwiczeń",
         "headphoneHeartRate": "Tętno ze słuchawek",
         "headphoneHeartRateSubtitle": "Pokazuj tętno z AirPods Pro 3 podczas treningu siłowego. Otwiera sesję treningową na iPhonie; gdy sparowany jest Apple Watch, uruchamia się tylko wtedy, gdy zegarek nic nie przesyła.",
-        "headphoneHeartRateAccessibility": "Tętno ze słuchawek"
+        "headphoneHeartRateAccessibility": "Tętno ze słuchawek",
+        "liveEvents": "Webhooki treningu na żywo",
+        "liveEventsHint": "Wysyłaj zdarzenia treningu, serii i minutnika przerwy na swój serwer dla subskrybowanych webhooków. Wymaga połączenia."
     },
     "restPeriod": {
         "title": "Czas przerwy",
@@ -2375,7 +2391,8 @@
             "barNone": "{{date}}: brak dawek",
             "barTaken": "{{date}}: przyjęto {{taken}} z {{due}}",
             "viewingDate": "Wyświetlanie {{date}}",
-            "backToToday": "Powrót do dzisiaj"
+            "backToToday": "Powrót do dzisiaj",
+            "needsConnection": "Połącz się, aby zobaczyć starsze dni."
         },
         "checklist": {
             "titleToday": "Dzisiejsza lista dawek",
@@ -2472,6 +2489,28 @@
             "qid": "4x dziennie (QID)",
             "prn": "W razie potrzeby",
             "custom": "Niestandardowa"
+        },
+        "stock": {
+            "title": "Zapas",
+            "low": "Niski zapas",
+            "out": "Brak zapasu",
+            "servings": "porcje",
+            "units": "jednostki",
+            "daysLeft_one": "Pozostał około {{count}} dzień",
+            "daysLeft_other": "About {{count}} days left",
+            "daysLeft_few": "Pozostały około {{count}} dni",
+            "daysLeft_many": "Pozostało około {{count}} dni",
+            "notTracked": "Policz, ile masz, a Sparky odejmie każdą dawkę zapisaną jako przyjęta.",
+            "refill": "Uzupełnij",
+            "edit": "Edytuj zapas",
+            "track": "Śledź zapas",
+            "onHand": "Na stanie ({{unit}})",
+            "unitsPerDose": "Zużywane na dawkę",
+            "lowThreshold": "Niski przy ({{unit}}) lub poniżej",
+            "lowDays": "Niski, gdy pozostało dni:",
+            "stop": "Zatrzymaj śledzenie",
+            "added": "Dodana ilość ({{unit}})",
+            "saveFailed": "Nie udało się zaktualizować zapasu"
         }
     },
     "scheduleSummary": {
@@ -2985,7 +3024,9 @@
         },
         "saveConflictTitle": "Trening zmieniono w innym miejscu",
         "saveConflictMessage": "Serwer ma inną kopię tego treningu. Zapisać mimo to serie z tego telefonu czy zachować je na telefonie do późniejszego porównania?",
-        "savePhonesSets": "Zapisz serie z tego telefonu"
+        "savePhonesSets": "Zapisz serie z tego telefonu",
+        "finishReplacedTitle": "Wcześniejszy trening nie został zakończony",
+        "finishReplacedMessage": "Rozpoczęto inny trening, zanim ten zdążono zakończyć."
     },
     "cycleCard": {
         "mode": {
@@ -4703,7 +4744,9 @@
         "lunch": "Obiad",
         "snacks": "Przekąski",
         "dinner": "Kolacja",
-        "other": "Inne"
+        "other": "Inne",
+        "defaultLabel": "{{name}} (Domyślny)",
+        "customLabel": "{{name}} (Własny)"
     },
     "foodEntryAdd": {
         "errors": {
@@ -8671,6 +8714,28 @@
             "familyOff": "Narzędzia zewnętrzne są wyłączone, gdy przeglądasz czyjś profil.",
             "retry": "Spróbuj ponownie",
             "loading": "Wczytywanie narzędzi zewnętrznych…"
+        },
+        "chatWrite": {
+            "title": "Gdy Sparky chce zmienić Twoje dane",
+            "modes": {
+                "always_allow": "Zawsze zezwalaj",
+                "ask_for_edit_delete": "Pytaj przed zastąpieniem lub usunięciem",
+                "always_ask": "Pytaj przed każdą zmianą",
+                "read_only": "Tylko do odczytu"
+            },
+            "hints": {
+                "always_allow": "Sparky od razu dodaje, zmienia i usuwa dane, bez pytania.",
+                "ask_for_edit_delete": "Nowe produkty, woda i treningi zapisują się od razu. Zmiana lub usunięcie istniejących danych czeka na Twoją zgodę.",
+                "always_ask": "Każda zmiana czeka na Twoją zgodę, łącznie z nowymi produktami i wodą.",
+                "read_only": "Sparky może przeglądać Twoje dane i odpowiadać na pytania."
+            },
+            "limits": {
+                "always_allow": "Brak kroku Zezwól/Odmów dla Twoich danych i brak przycisku cofania. Nadal pyta przed zmianą danych członka rodziny, którego nie wskazano, lub po odczytaniu internetu albo zewnętrznego narzędzia.",
+                "ask_for_edit_delete": "Nie pyta przed dodaniem. Odhaczenie nawyków, ulubione i oceny treningów również zapisują się bez pytania.",
+                "always_ask": "Nie pyta, gdy tylko odczytuje Twoje dane lub odpowiada na pytania.",
+                "read_only": "Nie może nic dodać, zmienić ani usunąć. Przyciski, które dotkniesz samodzielnie, nadal działają."
+            },
+            "saveError": "Nie udało się zapisać. Spróbuj ponownie."
         }
     },
     "voiceSettings": {
@@ -9830,7 +9895,23 @@
         "insightStreak_one": "Twoja najdłuższa seria zapisów trwała {{count}} dzień.",
         "insightStreak_few": "Twoja najdłuższa seria zapisów trwała {{count}} dni.",
         "insightStreak_many": "Twoja najdłuższa seria zapisów trwała {{count}} dni.",
-        "kcalWithUnit": "{{value}} {{unit}}"
+        "kcalWithUnit": "{{value}} {{unit}}",
+        "noCompletedDays": "W tym okresie żaden dzień nie kwalifikuje się do średniej",
+        "daysIncluded": "Uwzględnione dni",
+        "coverage": "Uśredniono {{included}} z {{total}} dni · Wyszarzone słupki wykluczone",
+        "reviewDays": "Przejrzyj dni i filtr śledzenia",
+        "threshold": "Wyklucz dni zapisane poniżej tego udziału celu kalorycznego. To tylko szacunek kompletności zapisów.",
+        "included": "Uwzględnione",
+        "unlogged": "Brak zapisanych produktów",
+        "unfinished": "Dzień w toku",
+        "belowGoal": "Poniżej filtra",
+        "partial": "Niepełne",
+        "complete": "Pełne",
+        "auto": "Automatycznie",
+        "unavailable": "Dzienny status niedostępny. Użyto tylko zapisanych kalorii.",
+        "comparisonUnavailable": "Porównanie z poprzednim okresem jest niedostępne, ponieważ nie udało się wczytać dziennego statusu śledzenia dla obu okresów.",
+        "saveUnconfirmed": "Nie udało się potwierdzić zmiany. Najnowszy dzienny status może być jeszcze niedostępny.",
+        "saveFailed": "Nie udało się zapisać dziennego statusu."
     },
     "moodReport": {
         "title": "Nastrój",
@@ -12680,7 +12761,7 @@
         "presetUpdateQueued": "Zapisany trening zostanie zaktualizowany po powrocie do sieci",
         "presetUpdateSkipped": "Zapisany trening „{{name}}” nie został zaktualizowany, ponieważ zmieniono go gdzie indziej",
         "presetUpdated": "Zaktualizowano zapisany trening „{{name}}”",
-        "diaryNote": "Produkty, treningi i biegi z ostatniego tygodnia są dostępne offline. Sen i pozostałe wpisy wymagają połączenia.",
+        "diaryNote": "Produkty, treningi i biegi z ostatniego tygodnia są dostępne offline. Leki, nastrój, pomiary i objawy można zapisywać przyciskiem + oraz na Pulpicie. Sen i pozostałe wpisy wymagają połączenia.",
         "diaryNothingSaved": "Nic nie zapisano na ten dzień",
         "finishedTitle": "Zapisano na tym telefonie",
         "finishedMessage": "Prześle się, gdy serwer będzie dostępny.",
@@ -12692,7 +12773,7 @@
         "notReadyMessage": "Połącz się z serwerem raz, aby ten telefon mógł zapisać to, czego wymaga trening.",
         "banner": "Offline: wyświetlanie danych zapisanych na tym telefonie",
         "bannerHint": "Sprawdza połączenie ponownie",
-        "intro": "Treningi, zapisane biegi i jazdy, produkty, posiłki, nowe produkty i napoje można zapisywać bez połączenia. Są przechowywane na tym telefonie i przesyłane, gdy serwer będzie dostępny.",
+        "intro": "Treningi, zapisane biegi i jazdy, produkty, posiłki, nowe produkty, napoje, leki, nastrój, wpisy Pamiętnika, pomiary i objawy można zapisywać bez połączenia. Są przechowywane na tym telefonie i przesyłane, gdy serwer będzie dostępny.",
         "waitingHeading": "Czeka na przesłanie",
         "nothingWaiting": "Nic nie czeka",
         "nothingWaitingSubtitle": "Wszystko z tego telefonu zostało już przesłane.",
@@ -12742,7 +12823,18 @@
             "water": "Napój",
             "run": "Bieg",
             "watchRun": "Bieg na zegarku",
-            "runFollowUp": "Szczegóły biegu"
+            "runFollowUp": "Szczegóły biegu",
+            "medicationSetup": "Lek",
+            "schedule": "Harmonogram leku",
+            "pen": "Pióro lub fiolka",
+            "titration": "Krok tytracji",
+            "stock": "Zapas leku",
+            "measurement": "Pomiary",
+            "journal": "Wpis Pamiętnika",
+            "mood": "Wpis nastroju",
+            "medication": "Dawka leku",
+            "injection": "Iniekcja",
+            "symptom": "Wpis objawu"
         },
         "libraryNote": "Treningi, ćwiczenia, produkty, posiłki, programy treningowe i kalendarz treningów zapisane na tym telefonie są dostępne offline. Programy i plany można zmieniać po połączeniu. Cała reszta Biblioteki wymaga połączenia.",
         "ownerless": {
@@ -12774,7 +12866,30 @@
             "message": "Usunięcie tego biegu skasuje go bezpowrotnie. Jeśli zdążył dotrzeć na Twój serwer, zostanie usunięty również tam.",
             "notNow": "Już przesłano",
             "notNowHint": "Usuń ponownie, aby go usunąć."
-        }
+        },
+        "needsConnection": "To wymaga połączenia.",
+        "savedTitle": "Zapisano na tym telefonie",
+        "savedMessage": "Zostanie przesłane, gdy serwer będzie dostępny.",
+        "dose": {
+            "taken": "przyjęta",
+            "skipped": "pominięta",
+            "notLogged": "niezapisana",
+            "message": "Na tym telefonie {{name}} ma status: {{status}}. Na innym urządzeniu zapisano inaczej. Którą wersję chcesz zachować?",
+            "keepPhone": "Zachowaj z tego telefonu",
+            "keepServer": "Zachowaj z drugiego urządzenia"
+        },
+        "medicationsHeading": "Leki przechowywane offline",
+        "medicationsIntro": "Twoje leki wraz z harmonogramami, ich dawkami z ostatnich 90 dni oraz iniekcjami, piórami i planem dawkowania GLP-1 są przechowywane, więc możesz z nich korzystać bez połączenia. Odświeżają się po każdym połączeniu.",
+        "medicationsKeptTitle": "Leki",
+        "medicationsKeptValue_one": "{{count}} lek",
+        "medicationsKeptValue_other": "{{count}} medications",
+        "medicationsKeptValue_few": "{{count}} leki",
+        "medicationsKeptValue_many": "{{count}} leków",
+        "doseDaysKeptTitle": "Dni z dawkami",
+        "doseDaysKeptValue_one": "{{count}} dzień z dawkami",
+        "doseDaysKeptValue_other": "{{count}} days of doses",
+        "doseDaysKeptValue_few": "{{count}} dni z dawkami",
+        "doseDaysKeptValue_many": "{{count}} dni z dawkami"
     },
     "copyFromYesterday": {
         "title": "Skopiuj z wczoraj",
@@ -13306,7 +13421,8 @@
                 }
             },
             "weekly_review": {
-                "weekly_no_target": "Nie ustawiono dziennego celu kalorycznego, więc nie ma z czym porównać Twoich {{days_logged}} zapisanych dni. Ustaw cel, aby zobaczyć, jak dokładnie go przestrzegasz."
+                "weekly_no_target": "Nie ustawiono dziennego celu kalorycznego, więc nie ma z czym porównać Twoich {{days_logged}} zapisanych dni. Ustaw cel, aby zobaczyć, jak dokładnie go przestrzegasz.",
+                "weekly_average_intake": "Twój tydzień: Twoje średnie ważone spożycie wyniosło około {{average_intake_percent_of_target}}% celu kalorycznego w ciągu {{days_logged}} zapisanych dni."
             },
             "training": {
                 "weekly_plan_review": "Cotygodniowe spojrzenie na Twój plan treningowy.",
@@ -13427,6 +13543,10 @@
             "description": "Powiadomienie pojawia się, gdy trener napisze. Na iPhonie może dotrzeć chwilę po godzinie sprawdzenia.",
             "all": "Powiadamiaj mnie o wiadomościach trenerów",
             "coach": "Powiadamiaj mnie o {{name}}"
+        },
+        "writeMode": {
+            "title": "Zmiany w Twoich danych",
+            "same": "Tak jak Sparky"
         }
     },
     "diarySelection": {
@@ -14832,6 +14952,24 @@
             "protein": "B: {{value}} g",
             "carbs": "W: {{value}} g",
             "fat": "T: {{value}} g"
+        },
+        "cook": {
+            "start": "Zacznij gotować",
+            "stepsTab": "Kroki",
+            "ingredientsTab": "Składniki",
+            "noSteps": "Ten przepis nie ma jeszcze kroków.",
+            "stepOf": "Krok {{step}} z {{total}}",
+            "startTimer": "Rozpocznij minutnik",
+            "stopTimer": "Zatrzymaj minutnik",
+            "timerDone": "Czas minął",
+            "timerChipShort": "Krok {{step}} · {{time}}",
+            "previous": "Poprzedni",
+            "next": "Następny",
+            "finish": "Gotowanie zakończone",
+            "title": "Gotowanie",
+            "loading": "Wczytywanie przepisu...",
+            "loadError": "Nie udało się wczytać przepisu",
+            "timerChip": "Minutnik kroku {{step}}, pozostało {{time}}"
         }
     },
     "mfaRequirement": {
@@ -14864,5 +15002,46 @@
         "codesCopied": "Skopiowano kody odzyskiwania",
         "continue": "Kontynuuj",
         "failed": "Coś poszło nie tak. Spróbuj ponownie."
+    },
+    "mealCopy": {
+        "retryTitle": "Ponowić pierwotną kopię?",
+        "now": "Użyj bieżącej godziny",
+        "times": "Zachowaj oryginalne godziny",
+        "warning": "Pierwotna kopia mogła już zostać zapisana. Ponów ją bezpiecznie lub rozpocznij nową kopię z bieżącym wyborem. Nowa kopia może dodać kolejną porcję.",
+        "legacyTitle": "Wykryto starszy serwer",
+        "legacy": "Ten serwer może skopiować tylko część wyboru. Ponowienie może dodać duplikaty. Sprawdź dziennik przed ponownym skopiowaniem.",
+        "all": "Wszystkie posiłki",
+        "retry": "Ponów pierwotną kopię",
+        "new": "Rozpocznij nową kopię",
+        "continue": "Kontynuuj",
+        "replayed": "Już zapisano. Nie dodano żadnych dodatkowych wpisów.",
+        "unconfirmed": "Nie udało się potwierdzić kopii",
+        "result": "Skopiowano {{copied}} · Pominięto puste: {{skipped}}",
+        "uncertain": "Sprawdź dziennik lub ponów pierwotną kopię."
+    },
+    "shoppingList": {
+        "title": "Lista zakupów",
+        "addPlaceholder": "Dodaj pozycję, np. 2 l mleka",
+        "addLabel": "Dodaj pozycję",
+        "add": "Dodaj",
+        "inBasket": "W koszyku ({{number}})",
+        "clearTicked": "Usuń odhaczone",
+        "clearAll": "Wyczyść listę",
+        "fromRecipe": "Dla {{recipe}}",
+        "remove": "Usuń {{name}}",
+        "addRecipe": "Dodaj składniki do listy zakupów",
+        "addedRecipe": "Dodano do listy zakupów",
+        "errors": {
+            "full": "Twoja lista zakupów jest pełna.",
+            "generic": "Nie udało się zmienić listy zakupów."
+        },
+        "loadError": "Nie udało się wczytać listy zakupów",
+        "empty": "Nic do kupienia. Dodaj pozycje tutaj lub dodaj przepis z jego strony.",
+        "clearAllTitle": "Wyczyścić listę?",
+        "clearAllMessage": "Wszystkie pozycje zostaną usunięte, odhaczone i nieodhaczone."
+    },
+    "fastingLiveTimer": {
+        "title": "Post",
+        "goalAt": "Cel o {{time}}"
     }
 }
