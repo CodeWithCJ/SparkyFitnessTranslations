@@ -13,7 +13,34 @@
         "loading": "Läser in...",
         "next": "Nästa",
         "save": "Spara",
-        "success": "Klart"
+        "success": "Klart",
+        "kcalUnit": "kcal",
+        "kJUnit": "kJ",
+        "energy": "Energi",
+        "saving": "Sparar…",
+        "apply": "Tillämpa",
+        "reset": "Återställ",
+        "continue": "Fortsätt",
+        "retry": "Försök igen",
+        "details": "Detaljer",
+        "clear": "Rensa",
+        "loadMore": "Läs in fler",
+        "tryAgain": "Försök igen.",
+        "pleaseTryAgain": "Försök igen.",
+        "removeFromFavorites": "Ta bort från favoriter",
+        "addToFavorites": "Lägg till i favoriter",
+        "notSet": "Inte angivet",
+        "done": "Klar",
+        "none": "Inget",
+        "food": "Mat",
+        "dismiss": "Stäng",
+        "remove": "Ta bort",
+        "units": {
+            "cm": "cm"
+        },
+        "undo": "Ångra",
+        "all": "Alla",
+        "search": "Sök"
     },
     "recipeImport": {
         "inactive": "Inaktiv",
@@ -176,11 +203,51 @@
         "searchMacrosNetCarbs": "Protein {{protein}} g · Nettokolhydrater {{carbs}} g · Fett {{fat}} g"
     },
     "barcodeSources": {
-        "local": "Dina livsmedel"
+        "local": "Dina livsmedel",
+        "otherSources": "Andra källor"
     },
     "foodSearch": {
         "sections": {
-            "yourFoods": "Dina livsmedel"
+            "yourFoods": "Dina livsmedel",
+            "favorites": "Favoriter",
+            "yourMeals": "Dina måltider",
+            "topMatches": "Bästa träffar"
+        },
+        "foodResultCard": {
+            "tapForFullNutrition": "Tryck för fullständiga näringsvärden",
+            "tapForNutrition": "Tryck för näringsvärden",
+            "otherUnits": "Andra enheter: {{units}}"
+        },
+        "menu": {
+            "allProviders": "Alla leverantörer"
+        },
+        "accessibility": {
+            "favorite": "Favorit",
+            "verifiedFood": "Verifierat livsmedel"
+        },
+        "search": {
+            "placeholder": "Sök livsmedel..."
+        },
+        "multiSelect": {
+            "select": "Välj",
+            "cancel": "Avbryt",
+            "clear": "Rensa",
+            "selectAll": "Markera alla"
+        },
+        "states": {
+            "couldNotLoad": "Kunde inte läsa in",
+            "noResults": "Inga resultat"
+        },
+        "filter": {
+            "all": "Alla",
+            "family": "Familj",
+            "public": "Offentlig"
+        },
+        "labels": {
+            "caloriesShort": "kcal",
+            "foods": "livsmedel",
+            "meals": "måltider",
+            "meal": "Måltid"
         }
     },
     "mealCopy": {
@@ -198,6 +265,2267 @@
     },
     "mealTypes": {
         "defaultLabel": "{{name}} (standard)",
-        "customLabel": "{{name}} (egen)"
+        "customLabel": "{{name}} (egen)",
+        "breakfast": "Frukost",
+        "lunch": "Lunch",
+        "snacks": "Mellanmål",
+        "dinner": "Middag"
+    },
+    "muscles": {
+        "biceps": "Biceps",
+        "calves": "Vader",
+        "chest": "Bröst",
+        "forearms": "Underarmar",
+        "neck": "Nacke",
+        "shoulders": "Axlar",
+        "triceps": "Triceps"
+    },
+    "settings": {
+        "nutriScore": {
+            "regionNone": "Ingen"
+        },
+        "language": {
+            "system": "System"
+        },
+        "title": "Inställningar",
+        "rows": {
+            "food": "Mat",
+            "diary": "Dagbok",
+            "wellness": "Välmående",
+            "workout": "Träningspass",
+            "goals": "Mål",
+            "reports": "Rapporter"
+        },
+        "theme": {
+            "light": "Ljust",
+            "system": "System"
+        }
+    },
+    "navigation": {
+        "settings": "Inställningar",
+        "foods": "Livsmedel",
+        "meals": "Måltider",
+        "exercises": "Övningar",
+        "diary": "Dagbok",
+        "details": "Detaljer",
+        "add": "Lägg till",
+        "journal": "Journal"
+    },
+    "familyDiary": {
+        "back": "Tillbaka",
+        "selectAll": "Markera alla",
+        "continue": "Fortsätt"
+    },
+    "notifications": {
+        "channels": {
+            "challenges": "Utmaningar"
+        },
+        "actions": {
+            "skip": "Hoppa över",
+            "markDone": "Klar"
+        }
+    },
+    "activeWorkout": {
+        "liveActivity": {
+            "complete": "Slutför",
+            "workout": "Träningspass",
+            "exercise": "Övning",
+            "set": "Set",
+            "setOf": "av",
+            "skip": "Hoppa över",
+            "next": "Nästa"
+        },
+        "bar": {
+            "clear": "Rensa",
+            "pause": "Pausa",
+            "resume": "Återuppta",
+            "next": "Nästa"
+        },
+        "header": {
+            "back": "Tillbaka",
+            "gymLocation": "Gym/plats"
+        },
+        "exerciseCard": {
+            "addSet": "Lägg till set"
+        },
+        "rail": {
+            "add": "Lägg till"
+        },
+        "setRow": {
+            "distance": "Distans",
+            "duration": "Varaktighet",
+            "reps": "Reps",
+            "weight": "Vikt"
+        },
+        "columns": {
+            "set": "Set"
+        },
+        "now": {
+            "label": "Nu"
+        },
+        "focus": {
+            "media": {
+                "pause": "Pausa",
+                "play": "Spela"
+            },
+            "chips": {
+                "add": "Lägg till"
+            },
+            "previous": "Föregående",
+            "next": "Nästa",
+            "preview": {
+                "set": "Set",
+                "reps": "Reps"
+            },
+            "rest": {
+                "resumeButton": "Återuppta",
+                "pauseButton": "Pausa",
+                "skipShort": "Hoppa över"
+            },
+            "hold": {
+                "left": "kvar",
+                "cancel": "Avbryt"
+            },
+            "exercises": {
+                "title": "Övningar"
+            },
+            "setTypes": {
+                "colSet": "Set",
+                "colReps": "Reps"
+            },
+            "effort": {
+                "max": "Max",
+                "skip": "Hoppa över",
+                "save": "Spara"
+            }
+        }
+    },
+    "addSheet": {
+        "food": "Mat",
+        "exercise": "Träning",
+        "measurements": "Mätningar",
+        "workout": "Träningspass",
+        "wellness": "Välmående",
+        "symptoms": "Symtom",
+        "mood": "Humör",
+        "progressPhotos": "Framstegsbilder",
+        "journal": "Journal",
+        "mindfulness": "Mindfulness",
+        "scanShort": "Skanna",
+        "symptomsHint": "Logga",
+        "checkIn": "Daglig incheckning",
+        "oralCare": "Munvård"
+    },
+    "screens": {
+        "foods": "Livsmedel",
+        "meals": "Måltider",
+        "exercises": "Övningar",
+        "addFood": "Lägg till livsmedel",
+        "editFood": "Redigera livsmedel",
+        "editExercise": "Redigera Övning",
+        "editMeal": "Redigera måltid",
+        "createMeal": "Skapa måltid",
+        "meal": "Måltid",
+        "startWorkout": "Starta träningspass",
+        "workout": "Träningspass",
+        "measurements": "Mätningar",
+        "medications": "Mediciner",
+        "medication": "Medicin",
+        "symptomLog": "Logga symtom",
+        "moodLog": "Humör",
+        "library": {
+            "create": "Skapa",
+            "food": "Mat",
+            "meal": "Måltid",
+            "exercise": "Övning",
+            "foods": "Livsmedel",
+            "meals": "Måltider",
+            "exercises": "Övningar",
+            "medications": "Mediciner",
+            "reports": "Rapporter",
+            "equipment": "Utrustning",
+            "labResults": "Labbresultat",
+            "challenges": "Utmaningar",
+            "bloodPressure": "Blodtryck",
+            "immunizations": "Vaccinationer",
+            "shoppingList": "Inköpslista"
+        },
+        "sleep": "Sömn",
+        "progressPhotos": "Framstegsbilder",
+        "progressPhotoCompare": "Jämför",
+        "progressPhotoTimelapse": "Timelapse",
+        "reports": "Rapporter",
+        "moodReport": "Humör",
+        "hydrationReport": "Vätska",
+        "measurementsReport": "Mätningar",
+        "allergenSettings": "Allergener",
+        "runProgramWorkout": "Träningspass",
+        "compareReport": "Jämför",
+        "labResults": "Labbresultat",
+        "bloodPressure": "Blodtryck",
+        "immunizations": "Vaccinationer"
+    },
+    "activityShare": {
+        "removePhoto": "Ta bort"
+    },
+    "healthMetrics": {
+        "steps": "Steg",
+        "weight": "Vikt",
+        "mindfulness": "Mindfulness",
+        "distance": "Distans",
+        "floorsClimbed": "Trappor",
+        "height": "Längd",
+        "hydration": "Vätska",
+        "vo2Max": "VO2 max",
+        "speed": "Hastighet",
+        "power": "Effekt",
+        "boneMass": "Benmassa",
+        "exercise": "Träning",
+        "medications": "Mediciner"
+    },
+    "healthCategories": {
+        "Body Measurements": "Kroppsmått",
+        "Exercise": "Träning",
+        "Medications": "Mediciner"
+    },
+    "healthSync": {
+        "allTime": "Hela perioden"
+    },
+    "auth": {
+        "clientCertificate": {
+            "remove": "Ta bort"
+        },
+        "headerValuePlaceholder": "Värde"
+    },
+    "dashboard": {
+        "food": "Mat",
+        "consumed": "Intaget",
+        "hydration": "Vätska",
+        "exercise": "Träning",
+        "calories": "Kalorier",
+        "customAmount": "Anpassad mängd",
+        "reportsLink": "Rapporter"
+    },
+    "syncScreen": {
+        "commonError": "Fel",
+        "timeRanges": {
+            "today": "I dag"
+        },
+        "removal": {
+            "removed": "Borttaget"
+        }
+    },
+    "date": {
+        "today": "I dag",
+        "yesterday": "I går"
+    },
+    "calorieSettings": {
+        "modes": {
+            "adaptive": "Adaptivt mål",
+            "dynamic": "Dynamiskt mål",
+            "fixed": "Fast mål",
+            "percentage": "Procentuell återintjäning",
+            "tdee": "Enhetsprognos"
+        },
+        "goalMode": {
+            "methodManual": "Manuellt"
+        },
+        "safetyFloor": {
+            "custom": "Anpassad"
+        },
+        "weeklyGoal": {
+            "kilograms": "kg",
+            "grams": "g"
+        },
+        "cycling": {
+            "replaceCustomConfirm": "Ersätt",
+            "today": "I dag",
+            "customShort": "Anpassad"
+        },
+        "breastfeeding": {
+            "selectDate": "Välj"
+        }
+    },
+    "dashboardSettings": {
+        "hydration": "Vätska",
+        "wellness": "Välmående",
+        "medications": "Mediciner",
+        "symptoms": "Symtom",
+        "mood": "Humör",
+        "progressPhotos": "Framstegsbilder",
+        "caffeine": "Koffein",
+        "mindfulness": "Mindfulness",
+        "trainingLoad": "Träningsbelastning",
+        "oralCare": "Munvård",
+        "challenges": "Utmaningar"
+    },
+    "liveDailyTotals": {
+        "leftShort": "kvar"
+    },
+    "errorBoundary": {
+        "tryAgain": "Försök igen"
+    },
+    "notificationSettings": {
+        "medications": "Mediciner",
+        "hydration": "Vätska",
+        "waterReminderStart": "Starttid",
+        "oralCare": "Munvård",
+        "challenges": "Utmaningar"
+    },
+    "restPeriod": {
+        "custom": "Anpassad"
+    },
+    "diary": {
+        "retry": "Försök igen",
+        "title": "Dagbok",
+        "addFood": "Lägg till livsmedel"
+    },
+    "scheduleSummary": {
+        "daily": "Dagligen",
+        "monthlyOnDay": "Varje månad dag {{day}}",
+        "asNeeded": "Vid behov"
+    },
+    "devTools": {
+        "toast": {
+            "reset": "Återställ"
+        }
+    },
+    "workout": {
+        "gymLocation": "Gym/plats",
+        "date": "Datum",
+        "namePlaceholder": "Träningspass",
+        "notes": "Anteckningar",
+        "log": "Logga",
+        "retry": "Försök igen",
+        "watchFinishConflictFallbackName": "Träningspass",
+        "watchFinishConflictActionDismiss": "Stäng",
+        "metricVolume": "Volym",
+        "reorderDoneText": "Klar",
+        "set": "Set",
+        "duration": "Tid (min)",
+        "distance": "Distans",
+        "calories": "Kalorier",
+        "description": "Beskrivning",
+        "instructions": "Instruktioner",
+        "category": "Kategori",
+        "equipment": "Utrustning",
+        "level": "Nivå",
+        "force": "Kraftriktning",
+        "mechanic": "Mekanik",
+        "source": "Källa",
+        "editExercise": "Redigera övning",
+        "makePublic": "Gör offentlig",
+        "advanced": "Avancerat",
+        "all": "Alla",
+        "family": "Familj",
+        "public": "Offentlig",
+        "online": "Online",
+        "recent": "Senaste",
+        "exercises": "Övningar",
+        "search": "Sök",
+        "startWorkout": "Starta träningspass",
+        "failedLoadExercises": "Det gick inte att ladda övningar",
+        "presetDescription": "Beskrivning",
+        "makePresetPublic": "Gör offentlig",
+        "volume": "Volym",
+        "updatePreset": "Uppdatera",
+        "of": "av",
+        "setsLabel": "Set",
+        "caloriesLabel": "Kalorier",
+        "distanceLabel": "Distans",
+        "durationLabel": "Varaktighet",
+        "details": "Detaljer",
+        "name": "Namn",
+        "categoryGeneral": "Allmänt",
+        "categoryStrength": "Styrka",
+        "categoryCardio": "Kondition",
+        "categoryYoga": "Yoga",
+        "categoryPowerlifting": "Styrkelyft",
+        "categoryOlympicWeightlifting": "Olympisk tyngdlyftning",
+        "categoryStrongman": "Strongman",
+        "categoryPlyometrics": "Plyometri",
+        "categoryStretching": "Stretching",
+        "modalityReps": "Reps",
+        "modalityDuration": "Varaktighet",
+        "levelBeginner": "Nybörjare",
+        "levelIntermediate": "Medel",
+        "levelExpert": "Expert",
+        "forcePull": "Drag",
+        "forcePush": "Press",
+        "forceStatic": "Statisk",
+        "mechanicCompound": "Flerledsövning",
+        "mechanicIsolation": "Isolering",
+        "muscles": "Muskler",
+        "next": "Nästa",
+        "pleaseTryAgain": "Försök igen.",
+        "steps": "Steg",
+        "weight": "Vikt",
+        "repsLabel": "Reps",
+        "setLabel": "Set",
+        "exercise": "Övning",
+        "setTypeNormal": "Normal",
+        "makePrivate": "Gör privat",
+        "sharePublic": "Dela offentligt",
+        "kg": "kg",
+        "reps": "Reps",
+        "caloriesShort": "kcal",
+        "sessionStatus": {
+            "partial": "Delvis"
+        },
+        "resumeFailedMessage": "Försök igen."
+    },
+    "fastingCard": {
+        "viewDetails": "Visa detaljer",
+        "details": "Detaljer"
+    },
+    "fastingOutcome": {
+        "reasons": {
+            "hunger": "Hunger"
+        }
+    },
+    "fastingEdit": {
+        "time": "Tid",
+        "saving": "Sparar...",
+        "saveChanges": "Spara ändringar"
+    },
+    "mealBuilder": {
+        "linkedMeal": "Länkad måltid",
+        "editTitle": "Redigera måltid",
+        "createTitle": "Skapa måltid",
+        "mealName": "Måltidens namn",
+        "descriptionOptional": "Beskrivning (valfritt)",
+        "totalServings": "Totalt antal portioner",
+        "unit": "Enhet",
+        "servingUnit": "portion",
+        "foodsInMeal": "Livsmedel i måltiden",
+        "removeIngredient": "Ta bort {{name}}",
+        "editIngredient": "Redigera {{name}}",
+        "addFood": "Lägg till livsmedel",
+        "perServing": "Per portion",
+        "errors": {
+            "invalidServingSizeMessage": "Standardportionen måste vara större än noll.",
+            "invalidTotalServingsMessage": "Totalt antal portioner måste vara större än noll.",
+            "invalidTotalAmountMessage": "Total mängd måste vara större än noll."
+        },
+        "units": {
+            "serving": "portion",
+            "g": "g",
+            "cup": "kopp",
+            "piece": "styck"
+        },
+        "notes": "Anteckningar (valfritt)",
+        "nutrition": {
+            "perServing": "Per portion",
+            "total": "Totalt",
+            "protein": "Protein",
+            "carbs": "Kolhydrater",
+            "fat": "Fett",
+            "grams": "{{value}} g"
+        },
+        "ingredientsTitle": "Ingredienser",
+        "fewerServings": "Färre portioner",
+        "moreServings": "Fler portioner"
+    },
+    "nutrition": {
+        "protein": "protein",
+        "carbs": "kolhydrater",
+        "fat": "fett",
+        "proteinAmount": "protein",
+        "carbsAmount": "kolhydrater",
+        "netCarbsAmount": "nettokolhydrater",
+        "fatAmount": "fett",
+        "left": "kvar",
+        "calories": "kalorier"
+    },
+    "foodSummary": {
+        "fromTime": "från {{time}}",
+        "caloriesShort": "kcal"
+    },
+    "exerciseSummary": {
+        "title": "Övning",
+        "planUpNext": "Nästa i programmet",
+        "suggestedPlanSession": "Föreslaget",
+        "scheduledToday": "Schemalagt i dag"
+    },
+    "foodRow": {
+        "caloriesShort": "kcal",
+        "deleteFood": "Ta bort livsmedel"
+    },
+    "exerciseRow": {
+        "deleteExercise": "Radera övning"
+    },
+    "featureSettings": {
+        "cycle": {
+            "discreetTitle": "Välmående"
+        },
+        "medications": {
+            "title": "Mediciner"
+        },
+        "labResults": {
+            "title": "Labbresultat"
+        },
+        "oralCare": {
+            "title": "Munvård"
+        },
+        "mindfulness": {
+            "title": "Mindfulness"
+        },
+        "bloodPressure": {
+            "title": "Blodtryck"
+        },
+        "immunizations": {
+            "title": "Vaccinationer"
+        },
+        "symptoms": {
+            "title": "Symtom"
+        }
+    },
+    "measurements": {
+        "fields": {
+            "weight": "Vikt",
+            "height": "Längd",
+            "neck": "Nacke",
+            "waist": "Midja",
+            "hips": "Höfter",
+            "steps": "Steg"
+        },
+        "date": "Datum",
+        "useLast": "Använd senaste",
+        "bodyFat": {
+            "calculate": "Beräkna",
+            "profileRequired": "Ange kön i din profil för att använda den här beräkningen.",
+            "bmiRequiredFields": "Vikt, längd, ålder och kön krävs för BMI-metoden.",
+            "navyRequiredFields": "Kön, längd, midjemått, halsmått och (för kvinnor) höftmått krävs för U.S. Navy-metoden.",
+            "uncomputable": "Måtten ger ingen giltig kroppsfettprocent. Kontrollera värdena för midja, hals, längd och höft."
+        },
+        "title": "Mätningar"
+    },
+    "foodScan": {
+        "segment": {
+            "barcode": "Streckkod",
+            "photo": "Foto"
+        },
+        "lookup": {
+            "codeNotLinked": "Den här koden är inte kopplad till något livsmedel än. Lägg till ett livsmedel med koden, eller lägg till den på ett av dina livsmedel, så hittas det vid nästa skanning.",
+            "scanLabel": "Skanna näringsdeklaration"
+        },
+        "manual": {
+            "placeholderCode": "Streckkod eller etikettkod"
+        }
+    },
+    "nutrients": {
+        "calories": "Kalorier",
+        "protein": "Protein",
+        "carbs": "Kolhydrater",
+        "fat": "Fett",
+        "fiber": "Fiber",
+        "saturatedFatLabel": "Mättat fett",
+        "transFat": "Transfett",
+        "cholesterol": "Kolesterol",
+        "sodium": "Natrium",
+        "potassium": "Kalium",
+        "sugars": "Socker",
+        "vitaminA": "Vitamin A",
+        "vitaminC": "Vitamin C",
+        "calcium": "Kalcium",
+        "iron": "Järn",
+        "caffeine": "Koffein",
+        "waterContent": "Vatteninnehåll",
+        "alcohol": "Alkohol",
+        "addedSugars": "Tillsatt socker",
+        "netCarbs": "Nettokolhydrater",
+        "netCarbs_short": "Nettokolhydrater",
+        "glycemicIndexNone": "Inget",
+        "glycemicIndexVeryLow": "Mycket lågt",
+        "glycemicIndexLow": "Lågt",
+        "glycemicIndexMedium": "Medel",
+        "glycemicIndexHigh": "Högt",
+        "glycemicIndexVeryHigh": "Mycket högt"
+    },
+    "diarySummary": {
+        "over": "över",
+        "breastfeeding": {
+            "added": "+{{amount}} {{unit}} amning",
+            "included": "Amning: ingår i uppmätt förbrukning"
+        },
+        "fromExercise": "+{{grams}} g från träning"
+    },
+    "entryImage": {
+        "photo": "Foto",
+        "removeFailed": "Det gick inte att ta bort bilden"
+    },
+    "foodForm": {
+        "portions": {
+            "title": "Namngivna portioner",
+            "name": "Portionens namn",
+            "confirm": "Lägg till portion",
+            "errors": {
+                "long": "Använd högst {{max}} tecken.",
+                "duplicate": "Livsmedlet har redan den enheten.",
+                "chars": "Använd inte parenteser."
+            }
+        },
+        "sourceSyncTitle": "Synka från källan?",
+        "sourceSyncNow": "Synka nu",
+        "sourceSyncUpdated": "Synkat från källan",
+        "sourceSyncUnchanged": "Stämmer redan med källan",
+        "sourceSyncNotSynced": "Inte synkat",
+        "sourceSyncServingsUpdated_one": "{{count}} portion uppdaterad",
+        "sourceSyncServingsUpdated_other": "{{count}} portioner uppdaterade",
+        "sourceSyncServingsAdded_one": "{{count}} tillagd",
+        "sourceSyncServingsAdded_other": "{{count}} tillagda",
+        "sourceSyncDiaryEntries_one": "{{count}} dagbokspost uppdaterad",
+        "sourceSyncDiaryEntries_other": "{{count}} dagboksposter uppdaterade",
+        "unit": "enhet",
+        "brand": "Varumärke",
+        "servingSize": "Portionsstorlek",
+        "calculateFromMacros": "Beräkna från makron",
+        "saltG": "Salt (g)",
+        "sodiumEntryUnit": "Ange natrium som",
+        "sodiumShort": "natrium",
+        "saltShort": "salt",
+        "sodiumOption": "Natrium (mg)",
+        "saltOption": "Salt (g)",
+        "ai": {
+            "convertWithAI": "Omvandla med AI"
+        },
+        "editTitle": "Redigera livsmedel",
+        "addFood": "Lägg till livsmedel",
+        "notes": "Anteckningar",
+        "nutriScoreCategory": "Nutri-Score-kategori",
+        "nutriScoreCategoryGeneral": "Allmänt",
+        "nutriScoreCategoryBeverage": "Dryck",
+        "nutriScoreCategoryFatOilNut": "Fett, olja och nötter",
+        "nutriScoreCategoryCheese": "Ost",
+        "nutriScoreCategoryRedMeat": "Rött kött",
+        "nutriScoreCategoryUnset": "Inte angivet"
+    },
+    "exerciseHistory": {
+        "columns": {
+            "set": "Set",
+            "time": "Tid",
+            "reps": "Reps"
+        }
+    },
+    "foodFormPersistence": {
+        "update": "Uppdatera",
+        "updateNutrition": "Uppdatera endast näringsvärden",
+        "updateNutritionPhotos": "Uppdatera näringsvärden och bilder",
+        "editFoodTitle": "Redigera livsmedel"
+    },
+    "foodPhotoImprove": {
+        "cancel": "Avbryt",
+        "descriptionOptional": "Beskrivning (valfritt)",
+        "aiNotConfiguredTitle": "AI är inte konfigurerat",
+        "photoTooLargeTitle": "Fotot är för stort",
+        "unexpectedImageFormatTitle": "Oväntat bildformat",
+        "couldNotProcessPhotoTitle": "Det gick inte att behandla fotot",
+        "couldNotProcessPhotoMessage": "Leverantören blockerade bilden. Prova ett annat foto.",
+        "providerTimedOutTitle": "AI-leverantören svarade inte i tid",
+        "providerTimedOutMessage": "Uppskattningen tog för lång tid. Försök igen eller logga livsmedlet manuellt.",
+        "providerNotAllowedTitle": "AI-leverantören är inte tillåten",
+        "providerNotAllowedMessage": "AI-leverantören pekar på en privat nätverksadress. Be en administratör att konfigurera den globalt.",
+        "providerUnreachableTitle": "Det gick inte att nå AI-leverantören",
+        "providerUnreachableMessage": "Försök igen eller logga livsmedlet manuellt."
+    },
+    "whatsNewPage": {
+        "mockup": {
+            "checkInStepName": "Mätningar",
+            "compare": "Jämför",
+            "thirtyDays": "30 dagar",
+            "logged": "Loggat"
+        }
+    },
+    "importHistory": {
+        "idle": {
+            "source": "Källa"
+        },
+        "actions": {
+            "resume": "Återuppta"
+        }
+    },
+    "fastingDetail": {
+        "total": "Totalt"
+    },
+    "exerciseDetail": {
+        "makePublic": "Gör offentlig",
+        "editExercise": "Redigera övning",
+        "instructions": "Instruktioner",
+        "description": "Beskrivning",
+        "equipment": "Utrustning",
+        "category": "Kategori",
+        "level": "Nivå",
+        "force": "Kraftriktning",
+        "mechanic": "Mekanik",
+        "source": "Källa",
+        "startWorkout": "Starta träningspass",
+        "makePrivate": "Gör privat",
+        "shareWithPublic": "Dela offentligt",
+        "deleteSheetTitle": "Radera övning",
+        "progress": {
+            "volume": "Volym"
+        }
+    },
+    "mealTypeSettings": {
+        "edit": "Redigera {{name}}",
+        "notSet": "Inte angivet"
+    },
+    "workoutPlans": {
+        "unnamedWorkout": "Träningspass",
+        "removeNamed": "Ta bort {{name}}",
+        "description": "Beskrivning",
+        "repsShort": "Reps",
+        "restShort": "Vila (s)",
+        "weightShort": "Vikt",
+        "active": "Aktiv",
+        "inactive": "Inaktiv"
+    },
+    "addMenuSettings": {
+        "previewTitle": "Förhandsvisning"
+    },
+    "mealPlans": {
+        "active": "Aktiv",
+        "inactive": "Inaktiv",
+        "selectMealType": "Välj måltid",
+        "selectMeal": "Välj måltid",
+        "quantity": "Mängd",
+        "description": "Beskrivning",
+        "mealBadge": "Måltid",
+        "foodBadge": "Mat",
+        "removeAssignmentFor": "Ta bort {{name}}",
+        "caloriesLabel": "Kalorier",
+        "proteinLabel": "Protein",
+        "carbsLabel": "Kolhydrater",
+        "netCarbsLabel": "Nettokolhydrater",
+        "fatLabel": "Fett",
+        "weekdays": {
+            "sunday": "Söndag",
+            "monday": "Måndag",
+            "tuesday": "Tisdag",
+            "wednesday": "Onsdag",
+            "thursday": "Torsdag",
+            "friday": "Fredag",
+            "saturday": "Lördag"
+        },
+        "weekdaysShort": {
+            "sunday": "Sön",
+            "monday": "Mån",
+            "tuesday": "Tis",
+            "wednesday": "Ons",
+            "thursday": "Tor",
+            "friday": "Fre",
+            "saturday": "Lör"
+        }
+    },
+    "mealDetail": {
+        "netCarbs": "nettokolhydrater",
+        "makePublic": "Gör offentlig",
+        "removeFavorite": "Ta bort från favoriter",
+        "addFavorite": "Lägg till i favoriter",
+        "makePrivate": "Gör privat",
+        "shareWithPublic": "Dela offentligt",
+        "perServing": "Per portion",
+        "total": "Totalt",
+        "servingsLabel_one": "portion",
+        "servingsLabel_other": "portioner",
+        "foodsInMeal": "Livsmedel i måltiden",
+        "linkedMeal": "Länkad måltid",
+        "protein": "protein",
+        "carbs": "kolhydrater",
+        "fat": "fett",
+        "deleteMeal": "Ta bort måltid",
+        "notes": "Anteckningar",
+        "reset": "Återställ",
+        "addFood": "Lägg till livsmedel",
+        "quantity": "Mängd"
+    },
+    "foodEntryAdd": {
+        "errors": {
+            "tryAgain": "Försök igen."
+        },
+        "actions": {
+            "saveFood": "Spara livsmedel",
+            "now": "Nu",
+            "clear": "Rensa",
+            "addFood": "Lägg till livsmedel",
+            "removeFavorite": "Ta bort från favoriter",
+            "addFavorite": "Lägg till i favoriter"
+        },
+        "labels": {
+            "perServing": "per portion",
+            "time": "Tid",
+            "none": "Inget",
+            "meal": "Måltid",
+            "serving_one": "portion",
+            "serving_other": "portioner",
+            "aboutThisFood": "Om det här livsmedlet",
+            "entryNotesPlaceholder": "Något särskilt om just det här tillfället du åt det",
+            "photo": "Foto"
+        },
+        "cooked": {
+            "switch": "Vägde den tillagad",
+            "sameBatchPrevious": "Samma sats som {{date}}: {{raw}} {{unit}} rå → {{cooked}} {{unit}} tillagad",
+            "sameBatchEntry": "Samma sats som den här posten: {{raw}} {{unit}} rå → {{cooked}} {{unit}} tillagad",
+            "newBatch": "Ny sats",
+            "rawBatch": "Satsens råvikt ({{unit}})",
+            "cookedBatch": "Satsens tillagade vikt ({{unit}})",
+            "eaten": "Du åt (tillagat, {{unit}})",
+            "incomplete": "Ange vikterna för att beräkna den råa mängden.",
+            "enterEaten": "Ange den tillagade vikt du åt."
+        }
+    },
+    "foodEntryMultiAdd": {
+        "labels": {
+            "meal": "Måltid"
+        },
+        "actions": {
+            "remove": "Ta bort {{name}}"
+        }
+    },
+    "exerciseSearch": {
+        "title": "Övningar",
+        "tabs": {
+            "search": "Sök",
+            "online": "Online",
+            "suggested": "Föreslaget"
+        },
+        "sections": {
+            "recent": "Senaste"
+        },
+        "states": {
+            "failedToLoad": "Det gick inte att ladda övningar"
+        },
+        "filter": {
+            "all": "Alla",
+            "family": "Familj",
+            "public": "Offentlig"
+        },
+        "alternatives": {
+            "replace": "Ersätt"
+        }
+    },
+    "foodDescribe": {
+        "cancel": "Avbryt",
+        "estimate": "Uppskattning"
+    },
+    "editBarcode": {
+        "title": "Streckkod",
+        "confirm": {
+            "inUseTitle": "Streckkoden används redan"
+        },
+        "actions": {
+            "remove": "Ta bort"
+        },
+        "help": {
+            "standardFormat": "Vanliga streckkoder har 8–14 siffror."
+        }
+    },
+    "workoutDetail": {
+        "summary": {
+            "exercise_one": "Övning",
+            "exercise_other": "Övningar",
+            "sets": "Set",
+            "volume": "Volym",
+            "calories": "Kalorier",
+            "energy": "Energi",
+            "avgHeartRate": "Snittpuls"
+        },
+        "labels": {
+            "details": "Detaljer",
+            "name": "Namn",
+            "notes": "Anteckningar",
+            "location": "Gym/plats"
+        },
+        "accessibility": {
+            "save": "Spara"
+        }
+    },
+    "calorieLink": {
+        "workoutFallback": "Träningspass",
+        "unlink": "Ta bort koppling"
+    },
+    "activityDetail": {
+        "stats": {
+            "duration": "Varaktighet",
+            "calories": "Kalorier",
+            "distance": "Distans",
+            "steps": "Steg"
+        },
+        "labels": {
+            "sets": "Set",
+            "set": "Set",
+            "weight": "Vikt",
+            "reps": "Reps",
+            "notes": "Anteckningar"
+        },
+        "accessibility": {
+            "save": "Spara"
+        }
+    },
+    "foodSettings": {
+        "errors": {
+            "error": "Fel"
+        },
+        "barcode": {
+            "default": "Standard"
+        },
+        "allergens": {
+            "title": "Allergener"
+        }
+    },
+    "workoutComplete": {
+        "stats": {
+            "duration": "Varaktighet",
+            "volume": "Volym",
+            "sets": "Set",
+            "calories": "Kalorier",
+            "avgHeartRate": "Snittpuls",
+            "distance": "Distans"
+        },
+        "labels": {
+            "all": "Alla",
+            "of": "av"
+        },
+        "actions": {
+            "done": "Klar",
+            "update": "Uppdatera"
+        },
+        "sections": {
+            "exercises": "Övningar",
+            "volume": "Volym"
+        },
+        "focus": {
+            "time": "Tid"
+        }
+    },
+    "createFood": {
+        "meal": "Måltid",
+        "perServing": "per portion",
+        "shareFoodPublicly": "Dela livsmedlet offentligt",
+        "actions": {
+            "addFood": "Lägg till livsmedel"
+        }
+    },
+    "foodDetail": {
+        "warning": {
+            "calories": "Mycket kalorier",
+            "sugars": "Mycket socker",
+            "addedSugars": "Mycket tillsatt socker",
+            "saturatedFat": "Mycket mättat fett",
+            "transFat": "Mycket transfett",
+            "sodium": "Mycket natrium"
+        },
+        "madePrivate": "Livsmedlet är nu privat",
+        "makePublic": "Gör offentlig",
+        "makePrivate": "Gör privat",
+        "sharePublic": "Dela offentligt",
+        "editFood": "Redigera livsmedel",
+        "barcode": "Streckkod",
+        "notes": "Anteckningar",
+        "deleteSheetTitle": "Ta bort livsmedel",
+        "nutriScoreProvider": "Nutri-Score {{grade}} (från Open Food Facts)",
+        "nutriScoreComputed": "Nutri-Score {{grade}} (beräknat från näringsvärden)",
+        "defaultBadge": "Standard"
+    },
+    "foodEntryView": {
+        "meal": "Måltid",
+        "time": "Tid",
+        "deleteEntry": "Ta bort post",
+        "clearTime": "Rensa tid"
+    },
+    "presetSearch": {
+        "title": "Starta träningspass"
+    },
+    "ownership": {
+        "all": "Alla",
+        "family": "Familj",
+        "public": "Offentlig"
+    },
+    "workoutPresetForm": {
+        "description": "Beskrivning"
+    },
+    "interval": {
+        "resume": "Återuppta",
+        "pause": "Pausa"
+    },
+    "logScreen": {
+        "all": "Alla",
+        "status": {
+            "error": "Fel",
+            "warning": "Varning",
+            "info": "Info"
+        },
+        "clipboard": {
+            "status": "Status",
+            "details": "Detaljer"
+        }
+    },
+    "bumpPhotos": {
+        "remove": "Ta bort"
+    },
+    "chat": {
+        "retry": "Försök igen",
+        "copy": "Kopiera",
+        "tools": {
+            "food": "Mat",
+            "exercise": "Övning",
+            "goals": "Mål"
+        },
+        "attachments": {
+            "addPhoto": "Lägg till bild",
+            "removePhoto": "Ta bort bild"
+        },
+        "approval": {
+            "details": "Detaljer",
+            "done": "Klar"
+        },
+        "outsideSource": {
+            "cancel": "Avbryt",
+            "confirmDelete": "Ta bort"
+        },
+        "clearConfirm": {
+            "cancel": "Avbryt",
+            "clear": "Rensa"
+        },
+        "mealEstimate": {
+            "untitled": "Måltid"
+        }
+    },
+    "foodImagePicker": {
+        "photos": "Bilder",
+        "actions": {
+            "addPhoto": "Lägg till bild",
+            "remove": "Ta bort",
+            "photo": "Foto"
+        },
+        "labels": {
+            "main": "Huvudbild"
+        },
+        "accessibility": {
+            "addPhoto": "Lägg till bild"
+        }
+    },
+    "editLoggedMeal": {
+        "fields": {
+            "mealName": "Måltidens namn",
+            "meal": "Måltid",
+            "time": "Tid",
+            "aboutThisMeal": "Om måltiden"
+        },
+        "actions": {
+            "addFood": "Lägg till livsmedel",
+            "deleteMeal": "Ta bort måltid"
+        },
+        "accessibility": {
+            "saveMeal": "Spara måltid",
+            "mealName": "Måltidens namn"
+        }
+    },
+    "exerciseMutations": {
+        "options": {
+            "delete": "Ta bort",
+            "deleteWithHistory": "Ta bort inklusive historik"
+        }
+    },
+    "foodPhotoEstimate": {
+        "confidence": {
+            "good": "God",
+            "fair": "Godtagbar",
+            "rough": "Grov",
+            "likely": "Troligt",
+            "possible": "Möjligt",
+            "uncertain": "Osäkert"
+        },
+        "labels": {
+            "overallEstimate": "Uppskattning: {{confidence}}"
+        },
+        "errors": {
+            "invalidServingSizeMessage": "Portionsstorleken måste vara ett positivt tal."
+        },
+        "ingredients": {
+            "editRow": "Redigera {{name}}",
+            "remove": "Ta bort {{name}}",
+            "name": "Namn",
+            "grams": "Vikt (g)",
+            "calories": "Kalorier",
+            "protein": "Protein (g)",
+            "carbs": "Kolhydrater (g)",
+            "fat": "Fett (g)",
+            "fiber": "Fiber (g)",
+            "count_one": "{{count}} ingrediens",
+            "count_other": "{{count}} ingredienser",
+            "totals": "Totalt",
+            "addFood": "Lägg till livsmedel",
+            "addedFood": "Mat"
+        },
+        "mode": {
+            "ingredients": "Ingredienser",
+            "combined": "Ett livsmedel",
+            "label": "Spara som",
+            "ingredientsAndMeal": "Ingredienser + återanvändbar måltid",
+            "ingredientsOnly": "Endast ingredienser",
+            "oneFood": "Ett livsmedel",
+            "mealName": "Måltidens namn",
+            "hintIngredientsAndMeal": "Varje ingrediens blir ett eget livsmedel, och måltiden sparas så att du kan logga den igen utan foto.",
+            "hintIngredientsOnly": "Varje ingrediens blir ett eget livsmedel. Ingen återanvändbar måltid sparas.",
+            "hintOneFood": "Sparar hela tallriken som ett enda livsmedel, utan uppdelning."
+        },
+        "servings": {
+            "unit": "Enhet",
+            "perServing": "Per portion"
+        }
+    },
+    "mealTypeForm": {
+        "name": "Namn",
+        "notSet": "Inte angivet",
+        "create": "Skapa"
+    },
+    "activityAdd": {
+        "fields": {
+            "duration": "Tid (min)",
+            "notes": "Anteckningar"
+        },
+        "labels": {
+            "custom": "Anpassad"
+        },
+        "accessibility": {
+            "calories": "Kalorier"
+        }
+    },
+    "mealTypeDetail": {
+        "labels": {
+            "foods": "Livsmedel"
+        },
+        "accessibility": {
+            "addFood": "Lägg till livsmedel"
+        }
+    },
+    "nutrientTrends": {
+        "topSources": {
+            "allMeals": "Alla måltider"
+        }
+    },
+    "workoutPresetDetail": {
+        "accessibility": {
+            "makePrivate": "Gör privat",
+            "sharePublic": "Dela offentligt"
+        }
+    },
+    "foodPhotoLogEntry": {
+        "back": "Tillbaka",
+        "meal": "Måltid",
+        "date": "Datum"
+    },
+    "workoutAdd": {
+        "cancel": "Avbryt",
+        "save": "Spara",
+        "tryAgain": "Försök igen.",
+        "workoutPlaceholder": "Träningspass"
+    },
+    "mealMutations": {
+        "deleteTitle": "Ta bort måltid"
+    },
+    "foodUnit": {
+        "aiEstimateWithConfidence": "AI-uppskattning (tillförlitlighet: {{confidence}})",
+        "groups": {
+            "weight": "Vikt",
+            "volume": "Volym",
+            "quantity": "Mängd"
+        },
+        "units": {
+            "g": "g",
+            "kg": "kg",
+            "lbs": "lbs",
+            "cup": "kopp",
+            "piece": "styck",
+            "serving": "portion"
+        },
+        "confidence": {
+            "high": "Hög",
+            "medium": "Medel",
+            "low": "Låg"
+        },
+        "unitPlurals": {
+            "serving_one": "portion",
+            "serving_other": "portioner"
+        }
+    },
+    "charts": {
+        "weight": {
+            "title": "Vikt",
+            "trend": "Trend"
+        },
+        "steps": {
+            "title": "Steg"
+        },
+        "sleep": {
+            "title": "Sömn"
+        },
+        "hydration": {
+            "title": "Vätska"
+        },
+        "calories": {
+            "title": "Kalorier",
+            "avgCalories": "Medel"
+        },
+        "bloodPressure": {
+            "title": "Blodtryck"
+        },
+        "mood": {
+            "title": "Humör"
+        },
+        "expenditure": {
+            "now": "Nu",
+            "status": "Status"
+        }
+    },
+    "exerciseLibrary": {
+        "title": "Övningar",
+        "loading": "Läser in övningar...",
+        "failed": "Det gick inte att ladda övningar",
+        "retry": "Försök igen"
+    },
+    "foodLibrary": {
+        "title": "Livsmedel",
+        "search": "Sök livsmedel...",
+        "loading": "Läser in livsmedel...",
+        "retry": "Försök igen",
+        "noItems": "Inga livsmedel hittades",
+        "noun": "livsmedel"
+    },
+    "mealLibrary": {
+        "title": "Måltider",
+        "search": "Sök måltider...",
+        "retry": "Försök igen",
+        "noun": "måltider"
+    },
+    "presetLibrary": {
+        "retry": "Försök igen"
+    },
+    "workoutForm": {
+        "notes": "Anteckningar",
+        "addExercise": "Lägg till övning",
+        "exercise": "Övning"
+    },
+    "activitySummary": {
+        "avgHeartRate": "Snittpuls",
+        "heartRateZoneLight": "Lätt"
+    },
+    "diarySelection": {
+        "setTime": "Tid"
+    },
+    "copyMeal": {
+        "copyTo": "Kopiera till",
+        "quick": {
+            "now": "Nu",
+            "today": "I dag",
+            "tomorrow": "I morgon"
+        },
+        "copy": "Kopiera",
+        "copying": "Kopierar..."
+    },
+    "ingredientRow": {
+        "edit": "Redigera {{name}}"
+    },
+    "cardioEffort": {
+        "duration": "Tid (min)",
+        "distanceLabel": "Distans"
+    },
+    "exerciseSetRest": {
+        "all": "Alla",
+        "set": "Set"
+    },
+    "copyFromYesterday": {
+        "changePreference": "Ändra val",
+        "askAgain": "Fråga igen vid kopiering från i går",
+        "future": "Ändringarna gäller bara framtida kopieringar.",
+        "nowHint": "Alla kopierade livsmedel får den aktuella tiden.",
+        "originalHint": "Varje livsmedel behåller sin ursprungliga tid.",
+        "remember": "Fråga inte igen på den här enheten",
+        "useCurrentTime": "Ange aktuell tid som ättiden",
+        "copying": "Kopierar...",
+        "preferenceError": "Det gick inte att läsa in ditt sparade kopieringsval."
+    },
+    "foodDelete": {
+        "options": {
+            "delete": "Ta bort",
+            "deleteWithHistory": "Ta bort inklusive historik"
+        }
+    },
+    "ranges": {
+        "custom": "Anpassad"
+    },
+    "guidedCheckIn": {
+        "skip": "Hoppa över"
+    },
+    "mood": {
+        "logTitle": "Humör",
+        "energy": "Energi",
+        "journalOptional": "Journal (valfritt)",
+        "journalPlaceholder": "Några tankar eller känslor du vill lägga till?",
+        "newCheckinTitle": "Ny incheckning",
+        "editCheckinTitle": "Redigera incheckning",
+        "time": "Tid",
+        "deleteCheckinConfirm": "Ta bort incheckningen?",
+        "deleteCheckinMessage": "Incheckningen och dess journalinlägg tas bort.",
+        "checkinNeedsContent": "Lägg till humör, energi, fokus, en tagg eller ett journalinlägg för att spara.",
+        "dayTitle": "Humör",
+        "dayAverage": "Dagsmedelvärde",
+        "checkinCount_one": "{{count}} incheckning",
+        "checkinCount_other": "{{count}} incheckningar",
+        "noCheckins": "Inga incheckningar för den här dagen än.",
+        "addCheckin": "Lägg till incheckning",
+        "energyOutOfFive": "Energi {{value}}/5",
+        "focusOutOfFive": "Fokus {{value}}/5",
+        "names": {
+            "neutral": "Neutral"
+        }
+    },
+    "waterIntake": {
+        "updateFailed": "Fel",
+        "defaultContainer": "Standard",
+        "logAmount": "Logga"
+    },
+    "actionTags": {
+        "scan": {
+            "running": "Loggar…",
+            "mealContext": "Måltid",
+            "kcalUnit": "kcal",
+            "proteinShort": "P:",
+            "carbsShort": "K:",
+            "fatShort": "F:",
+            "unitLiter": "liter"
+        },
+        "form": {
+            "replace": "Ersätt",
+            "container": "Behållare",
+            "name": "Namn"
+        }
+    },
+    "waterContainerEdit": {
+        "name": "Namn",
+        "volume": "Volym",
+        "unit": "Enhet",
+        "units": {
+            "liter": "liter"
+        },
+        "hydrationFactorHint": "Påverkar bara hur mycket vatten som räknas: 1 för vatten, cirka 0,9 för kaffe eller te och 0 för en dryck som inte ska räknas som vatten. Kalorier, koffein och alkohol räknas alltid fullt ut.",
+        "errors": {
+            "mealVolumeRequired": "Ange glasets volym för en måltidsdryck."
+        },
+        "tabWater": "Vatten",
+        "tabDrink": "Dryck (kopplat livsmedel eller kopplad måltid)",
+        "quantity": "Mängd",
+        "hydrationFactorExample": "Med {{factor}} lägger ett tryck till {{credited}} {{unit}} i din vattenring av dryckens {{total}} {{unit}}. Kalorier, koffein och alkohol räknas alltid fullt ut.",
+        "linkedItem": "Kopplat livsmedel eller måltid",
+        "mealBadge": "Måltid",
+        "mealUnavailable": "Måltiden är inte tillgänglig",
+        "glassVolume": "Glasets volym",
+        "unlinkItem": "Ta bort koppling",
+        "servingUnit": "portion"
+    },
+    "barcode": {
+        "title": "Streckkod",
+        "helpLabels": "Valfritt. Produkters streckkoder har 8 till 14 siffror. Butiksetiketter, till exempel Amazon-koder, kan även ha bokstäver."
+    },
+    "healthDataDisplay": {
+        "error": "Fel"
+    },
+    "sleep": {
+        "bedTime": "Läggdags",
+        "detailTitle": "Sömn",
+        "hypnogram": "Sömnstadier",
+        "stage": {
+            "awake": "Vaken",
+            "rem": "REM",
+            "light": "Lätt",
+            "deep": "Djup"
+        },
+        "percentUnit": "%",
+        "night": {
+            "partDuration": "Varaktighet",
+            "ratingGood": "God",
+            "ratingFair": "Godtagbar",
+            "bodyBattery": "Kroppsbatteri"
+        }
+    },
+    "notes": {
+        "label": "Anteckningar",
+        "preview": "Förhandsvisning"
+    },
+    "watchComplications": {
+        "importAdd": "Lägg till",
+        "importReplace": "Ersätt",
+        "resetConfirm": "Återställ",
+        "builtInDailyEnergy": "Dagligt energimål",
+        "builtIn": {
+            "water": "Vattenintag",
+            "steps": "Steg"
+        },
+        "editNamed": "Redigera {{name}}",
+        "preview": {
+            "left": "kvar"
+        },
+        "name": "Namn",
+        "formats": {
+            "value": "Värde"
+        },
+        "remove": "Ta bort"
+    },
+    "watchSettings": {
+        "pages": {
+            "goals": "Mål",
+            "water": "Vatten",
+            "medications": "Mediciner",
+            "workout": "Träningspass",
+            "steps": "Steg"
+        },
+        "complications": {
+            "sources": {
+                "calories": "Kalorier",
+                "protein": "Protein",
+                "carbs": "Kolhydrater",
+                "fat": "Fett",
+                "water": "Vatten",
+                "steps": "Steg",
+                "weight": "Vikt"
+            }
+        },
+        "topLineTime": "Tid"
+    },
+    "progressPhotos": {
+        "title": "Framstegsbilder",
+        "angle": {
+            "front": "Fram",
+            "back": "Rygg",
+            "side": "Sida"
+        },
+        "noWeight": "Ingen vikt loggad",
+        "logWeight": "Logga vikt",
+        "compare": "Jämför",
+        "compareTitle": "Jämför",
+        "before": "Före",
+        "after": "Efter",
+        "timelapse": "Timelapse",
+        "timelapseTitle": "Timelapse",
+        "previousFrame": "Föregående foto",
+        "nextFrame": "Nästa foto",
+        "play": "Spela",
+        "pause": "Pausa",
+        "speedSlow": "Långsam",
+        "speedNormal": "Normal",
+        "speedFast": "Snabb",
+        "daysApart_one": "{{count}} dags mellanrum",
+        "daysApart_other": "{{count}} dagars mellanrum",
+        "range30d": "Senaste 30 dagarna",
+        "range3m": "Senaste 3 månaderna",
+        "diarySection": "Framstegsbilder",
+        "rangeAll": "Hela perioden",
+        "rangeSheetAction": "Spela upp perioden",
+        "rangeSection": "Spela upp",
+        "frameCountRanged": "{{current}} av {{total}} · {{range}}"
+    },
+    "bloodAlcohol": {
+        "title": "Uppskattad alkoholhalt i blodet",
+        "estimatedNow": "Uppskattat just nu",
+        "unitPercent": "%"
+    },
+    "caffeine": {
+        "title": "Aktivt koffein",
+        "anytimeSafe": "När som helst",
+        "crossingNote": "Under {{threshold}} mg igen från {{time}}",
+        "underThreshold": "Håller sig under {{threshold}} mg i kväll",
+        "legendCurve": "Aktivt koffein",
+        "tomorrow": "I morgon"
+    },
+    "guidedWorkout": {
+        "card": {
+            "pause": "Pausa",
+            "resume": "Återuppta"
+        }
+    },
+    "workoutFeedback": {
+        "saving": "Sparar…"
+    },
+    "exerciseStatistics": {
+        "stats": {
+            "volume": "Volym",
+            "reps": "Reps"
+        },
+        "recovery": {
+            "today": "I dag",
+            "yesterday": "I går"
+        },
+        "views": {
+            "strength": "Styrka",
+            "cardio": "Kondition"
+        },
+        "cardio": {
+            "distance": "Distans",
+            "duration": "Varaktighet",
+            "speed": "Hastighet",
+            "caloriesLabel": "Kalorier",
+            "cadenceChart": "Kadens",
+            "power": "Effekt",
+            "xAxisTime": "Tid",
+            "xAxisDistance": "Distans",
+            "overlayNone": "Inget",
+            "lapsTable": {
+                "lap": "Varv",
+                "time": "Tid"
+            }
+        },
+        "load": {
+            "title": "Träningsbelastning",
+            "last7": "Senaste 7 dagarna"
+        },
+        "fitness": {
+            "factor": {
+                "sleep": "Sömn"
+            },
+            "fatigue": "Trötthet"
+        },
+        "runPower": {
+            "max": "Max"
+        },
+        "runDynamics": {
+            "title": "Löpdynamik"
+        }
+    },
+    "customCategories": {
+        "editNamed": "Redigera {{name}}"
+    },
+    "customCategoryEdit": {
+        "name": "Namn",
+        "routine": {
+            "notes": "Anteckningar (valfritt)"
+        },
+        "frequencyDailyShort": "Dagligen"
+    },
+    "aiSettings": {
+        "chatMcp": {
+            "retry": "Försök igen"
+        }
+    },
+    "customNutrients": {
+        "namePlaceholder": "t.ex. magnesium",
+        "unit": "Enhet",
+        "unitPlaceholder": "t.ex. mg, µg, IE",
+        "aliases": "Leverantörsalias",
+        "required": "Näringsämnets namn och enhet krävs."
+    },
+    "nutrientDisplay": {
+        "groups": {
+            "foodDatabase": "Livsmedelsdatabas"
+        }
+    },
+    "equipmentHub": {
+        "title": "Utrustning"
+    },
+    "machines": {
+        "add": "Lägg till",
+        "name": "Namn",
+        "brand": "Varumärke",
+        "photo": "Foto"
+    },
+    "workoutNotes": {
+        "title": "Anteckningar"
+    },
+    "shoes": {
+        "add": "Lägg till",
+        "name": "Namn",
+        "brand": "Varumärke"
+    },
+    "bikes": {
+        "add": "Lägg till",
+        "edit": "Redigera",
+        "name": "Namn",
+        "brand": "Varumärke",
+        "replace": "Ersätt",
+        "componentTypeLabel": "Typ",
+        "componentType": {
+            "custom": "Anpassad"
+        }
+    },
+    "fastingSettings": {
+        "mealDurationMinutes": "{{minutes}} min"
+    },
+    "fastingReport": {
+        "range": {
+            "7d": "7 dagar",
+            "30d": "30 dagar"
+        }
+    },
+    "fuelingPlan": {
+        "experienceBeginner": "Nybörjare",
+        "experienceIntermediate": "Medel",
+        "experienceAdvanced": "Avancerat",
+        "useDefault": "Standard",
+        "clearFood": "Rensa",
+        "startNow": "Nu"
+    },
+    "mindfulness": {
+        "card": {
+            "title": "Mindfulness",
+            "minuteUnit": "min",
+            "details": "Detaljer"
+        },
+        "actions": {
+            "log": "Logga"
+        },
+        "detail": {
+            "title": "Mindfulness"
+        },
+        "types": {
+            "yoga": "Yoga"
+        },
+        "modal": {
+            "notes": "Anteckningar (valfritt)",
+            "notesAccessibility": "Anteckningar"
+        },
+        "fields": {
+            "durationMinutes": "Tid (min)",
+            "sessionType": "Typ",
+            "notes": "Anteckningar"
+        },
+        "breathwork": {
+            "time": "Tid",
+            "pause": "Pausa",
+            "resume": "Återuppta"
+        },
+        "timer": {
+            "pause": "Pausa",
+            "resume": "Återuppta"
+        }
+    },
+    "recordActivity": {
+        "checkIn": {
+            "minutes": "{{minutes}} min"
+        },
+        "indoorDistance": {
+            "title": "Distans"
+        },
+        "countdown": {
+            "cancel": "Avbryt"
+        },
+        "time": "Tid",
+        "distance": "Distans",
+        "lap": "Varv",
+        "pause": "Pausa",
+        "resume": "Återuppta",
+        "intervals": {
+            "custom": "Anpassad",
+            "fast": "Snabbt"
+        },
+        "program": {
+            "skip": "Hoppa över",
+            "goalClear": "Rensa",
+            "minutes": "{{minutes}} min"
+        }
+    },
+    "goals": {
+        "title": "Mål",
+        "goalsSettings": {
+            "unitGramsShort": "g",
+            "unitPercentShort": "%",
+            "unitGPerKgShort": "g/kg",
+            "referenceWeightRequired": "Ange en referensvikt för att beräkna mål i g/kg.",
+            "calculatedMacroGrams": "= {{grams}} g"
+        },
+        "mealDistribution": {
+            "mustBe100": "Måste vara 100 % för att sparas"
+        },
+        "goalWeight": {
+            "placeholder": "Målvikt ({{unit}})",
+            "clear": "Rensa",
+            "dateLabel": "Måldatum (valfritt)",
+            "pickDate": "Välj ett datum",
+            "dateHint": "Välj en dag för att se vilken veckotakt som krävs. Ditt kalorimål ändras bara om du väljer att använda takten."
+        },
+        "goalWeightPlan": {
+            "reached": "Du har nått {{goal}}.",
+            "datePassed": "Ditt måldatum ({{date}}) har passerat. Välj ett nytt datum för att se vilken takt som krävs.",
+            "setting": "Din inställning {{mode}}: cirka {{pace}} {{unit}} i veckan, då nås {{goal}} omkring {{date}}.",
+            "settingNoReach": "Din inställning {{mode}} för dig inte mot det här målet.",
+            "settingTooSlow": "Din inställning {{mode}} går mot målet, men för långsamt för att nå det inom två år.",
+            "noSetting": "När det finns en uppskattad underhållsnivå och ett kalorimål jämförs de här med ditt datum.",
+            "onCourse": "Ditt kalorimål är på rätt väg mot det här datumet.",
+            "onPath": "Du följer den planerade kurvan.",
+            "ahead_one": "{{count}} dag före den planerade kurvan.",
+            "ahead_other": "{{count}} dagar före den planerade kurvan.",
+            "behind_one": "{{count}} dag efter den planerade kurvan.",
+            "behind_other": "{{count}} dagar efter den planerade kurvan.",
+            "wrongDirectionLoss": "Ditt kalorimål är inte inställt på viktnedgång, men det här målet kräver det.",
+            "wrongDirectionGain": "Ditt kalorimål är inte inställt på viktuppgång, men det här målet kräver det.",
+            "paceYellow": "Datumet kräver {{percent}} % av din kroppsvikt i veckan, vilket är i snabbaste laget.",
+            "paceRed": "Datumet kräver {{percent}} % av din kroppsvikt i veckan, vilket är mycket snabbt. Ett senare datum är lättare att hålla.",
+            "belowFloor": "Den här takten skulle ge färre kalorier än den säkra miniminivån.",
+            "belowFloorEarliest": "Den här takten skulle ge färre kalorier än den säkra miniminivån. Det tidigaste datum som går att nå över den nivån är omkring {{date}}.",
+            "useLossPace": "Använd: gå ner {{pace}} {{unit}} i veckan",
+            "useGainPace": "Använd: gå upp {{pace}} {{unit}} i veckan",
+            "useHighCut": "Använd {{mode}}",
+            "switchToMaintain": "Byt kalorimål till {{mode}}",
+            "belowFloorOff": "Den här takten skulle ge färre kalorier än den vanliga säkra miniminivån. Din säkerhetsgräns är avstängd, så inget håller emot.",
+            "useFastestAllowed": "Använd den snabbaste tillåtna: gå ner {{pace}} {{unit}} i veckan"
+        },
+        "directions": {
+            "maximum": "Max",
+            "range": "Intervall",
+            "legend": {
+                "maximum": {
+                    "label": "Max"
+                }
+            }
+        },
+        "calculator": {
+            "calculate": "Beräkna"
+        },
+        "presets": {
+            "apply": "Tillämpa",
+            "edit": "Redigera"
+        },
+        "weekly": {
+            "activeBadge": "Aktiv",
+            "deleteMessage": "Ta bort \"{{name}}\"?",
+            "days": {
+                "monday": "Måndag",
+                "tuesday": "Tisdag",
+                "wednesday": "Onsdag",
+                "thursday": "Torsdag",
+                "friday": "Fredag",
+                "saturday": "Lördag",
+                "sunday": "Söndag"
+            }
+        },
+        "bodyFat": {
+            "methodNote": "Mätningar av kroppsfett skiljer sig mycket mellan metoder (smarta vågar, kaliper, måttbandsformler, DEXA) och även från dag till dag på samma våg. Jämför mätningar från en och samma metod, gjorda på samma sätt.",
+            "placeholder": "Mål för kroppsfett (%)",
+            "invalid": "Ange ett mål för kroppsfett mellan {{min}} % och {{max}} %."
+        }
+    },
+    "reports": {
+        "title": "Rapporter",
+        "mood": "Humör",
+        "exercise": "Övning",
+        "hydration": "Vätska",
+        "measurements": "Mätningar",
+        "compare": "Jämför",
+        "heartRateWorkoutFallback": "Träningspass",
+        "heartRateLegendWorkout": "Träningspass",
+        "oralCare": "Munvård"
+    },
+    "nutritionReport": {
+        "calories": "Kalorier",
+        "complete": "Fullständig",
+        "grams": "{{value}} g"
+    },
+    "moodReport": {
+        "title": "Humör"
+    },
+    "sleepAnalytics": {
+        "stageDeep": "Djup",
+        "stageLight": "Lätt",
+        "stageRem": "REM",
+        "stageAwake": "Vaken",
+        "needTotal": "Totalt"
+    },
+    "reportsSettings": {
+        "reset": "Återställ",
+        "reportsTitle": "Rapporter"
+    },
+    "hydrationReport": {
+        "title": "Vätska",
+        "total": "Totalt"
+    },
+    "measurementsReport": {
+        "title": "Mätningar",
+        "waist": "Midja",
+        "hips": "Höfter",
+        "neck": "Nacke",
+        "weight": "Vikt"
+    },
+    "substancesReport": {
+        "grams": "{{value}} g",
+        "caffeineChart": "Koffein",
+        "caffeineTitle": "Koffein",
+        "alcoholChart": "Alkohol",
+        "alcoholTitle": "Alkohol"
+    },
+    "runSummary": {
+        "done": "Klar",
+        "saveDistance": "Uppdatera"
+    },
+    "runPrograms": {
+        "startPickDate": "Välj ett datum",
+        "effortPrompt": {
+            "skip": "Hoppa över"
+        },
+        "banner": {
+            "scheduledToday": "Schemalagt i dag",
+            "scheduled": "Schemalagd"
+        },
+        "goals": {
+            "edit": "Redigera",
+            "none": "Inget",
+            "pickDate": "Välj ett datum"
+        },
+        "calendarScreen": {
+            "minutes": "{{minutes}} min"
+        },
+        "detail": {
+            "stateDone": "Klar",
+            "steps": "Steg"
+        },
+        "custom": {
+            "nameLabel": "Namn",
+            "removeStep": "Ta bort steget",
+            "edit": "Redigera"
+        },
+        "race": {
+            "replaceConfirm": "Ersätt",
+            "distanceLabel": "Distans"
+        },
+        "realign": {
+            "back": "Tillbaka"
+        },
+        "hero": {
+            "duration": "Varaktighet",
+            "minutes": "{{minutes}} min"
+        }
+    },
+    "watchRunLive": {
+        "calories": "Kalorier"
+    },
+    "dailyScores": {
+        "sleep": "Sömn",
+        "strainLevel": {
+            "light": "Lätt"
+        }
+    },
+    "trainingLoadCard": {
+        "title": "Träningsbelastning",
+        "details": "Detaljer"
+    },
+    "paceReference": {
+        "minutes": "min",
+        "save": "Spara",
+        "clear": "Rensa"
+    },
+    "allergenSettings": {
+        "title": "Allergener",
+        "remove": "Ta bort {{name}}",
+        "errors": {
+            "error": "Fel"
+        }
+    },
+    "treadmillSettings": {
+        "reset": "Återställ"
+    },
+    "fitnessTest": {
+        "delete": {
+            "confirm": "Ta bort"
+        }
+    },
+    "routes": {
+        "undo": "Ångra",
+        "clear": "Rensa",
+        "distanceLabel": "Distans"
+    },
+    "heartRateZones": {
+        "tier": {
+            "light": "Lätt"
+        }
+    },
+    "customReports": {
+        "edit": {
+            "smoothingNone": "Inget",
+            "name": "Namn",
+            "editAction": "Redigera"
+        },
+        "metrics": {
+            "weight": "Vikt",
+            "sugars": "Socker",
+            "sodium": "Natrium",
+            "saturatedFat": "Mättat fett",
+            "polyunsaturatedFat": "Fleromättat fett",
+            "monounsaturatedFat": "Enkelomättat fett",
+            "transFat": "Transfett",
+            "cholesterol": "Kolesterol",
+            "potassium": "Kalium",
+            "calcium": "Kalcium",
+            "iron": "Järn",
+            "vitaminA": "Vitamin A",
+            "vitaminC": "Vitamin C",
+            "waist": "Midja",
+            "neck": "Nacke",
+            "hips": "Höfter",
+            "muscleMass": "Muskelmassa",
+            "boneMass": "Benmassa",
+            "stressLevel": "Stressnivå"
+        }
+    },
+    "compareReport": {
+        "groups": {
+            "sleep": "Sömn",
+            "food": "Mat"
+        },
+        "metrics": {
+            "mood": "Humör",
+            "energy": "Energi",
+            "bedtime": "Läggdags",
+            "calories": "Kalorier",
+            "protein": "Protein",
+            "carbs": "Kolhydrater",
+            "fat": "Fett",
+            "caffeine": "Koffein",
+            "alcohol": "Alkohol",
+            "steps": "Steg"
+        },
+        "since": {
+            "pickDate": "Välj ett datum",
+            "chartBefore": "Före"
+        },
+        "logged": {
+            "weight": "vikt"
+        },
+        "span": {
+            "30d": "30 dagar",
+            "6m": "6 månader",
+            "1y": "1 år"
+        },
+        "screen": {
+            "retry": "Försök igen"
+        },
+        "title": "Jämför"
+    },
+    "plates": {
+        "plateWeight": "Vikt",
+        "barName": "Namn",
+        "removeBarShort": "Ta bort",
+        "unitKg": "kg"
+    },
+    "trainingCalendar": {
+        "sport": {
+            "cardio": "Kondition",
+            "strength": "Styrka"
+        },
+        "status": {
+            "done": "Klar"
+        },
+        "previous": "Föregående",
+        "next": "Nästa",
+        "weekTotalHeader": "Totalt"
+    },
+    "serverStatus": {
+        "tryAgain": "Försök igen"
+    },
+    "waterLog": {
+        "title": "Drycker",
+        "drink": "Dryck",
+        "linkedDrink": "Kopplad till en livsmedelspost"
+    },
+    "measurementTimeline": {
+        "source": "Källa",
+        "unit": "Enhet",
+        "food": "Mat",
+        "layerMeal": "Mat",
+        "layerExercise": "Träning",
+        "layerSleep": "Sömn",
+        "layerMedication": "Mediciner",
+        "layerCaffeine": "Koffein",
+        "layerAlcohol": "Alkohol",
+        "layerHydration": "Vätska",
+        "carbs": "Kolhydrater"
+    },
+    "oralCare": {
+        "title": "Munvård",
+        "actions": {
+            "log": "Logga",
+            "startTimer": "Starta timer"
+        },
+        "log": {
+            "type": "Typ",
+            "name": "Namn",
+            "time": "Tid",
+            "minutesShort": "min",
+            "notes": "Anteckningar (valfritt)",
+            "notesA11y": "Anteckningar"
+        },
+        "timer": {
+            "pause": "Pausa",
+            "resume": "Återuppta",
+            "save": "Spara"
+        }
+    },
+    "oralCareReport": {
+        "title": "Munvård"
+    },
+    "healthActivityTypes": {
+        "play": "Spela",
+        "yoga": "Yoga",
+        "stretching": "Stretching"
+    },
+    "offline": {
+        "clearConfirm": "Rensa",
+        "kind": {
+            "medicationSetup": "Medicin",
+            "workout": "Träningspass",
+            "water": "Dryck",
+            "measurement": "Mätningar"
+        },
+        "foodsKeptTitle": "Livsmedel",
+        "medicationsKeptTitle": "Mediciner"
+    },
+    "challenges": {
+        "card": {
+            "a11y": "Utmaningar"
+        },
+        "metric": {
+            "distance": "Distans",
+            "steps": "Steg"
+        },
+        "period": {
+            "day": "Dagligen"
+        },
+        "state": {
+            "active": "Aktiv"
+        },
+        "title": "Utmaningar"
+    },
+    "coaches": {
+        "aboutMe": {
+            "notSet": "Inte angivet",
+            "clear": "Rensa alla"
+        },
+        "tones": {
+            "neutral": "Neutral"
+        },
+        "pause": {
+            "pause": "Pausa"
+        },
+        "units": {
+            "percent": "%",
+            "minutes": "min"
+        },
+        "weekdays": {
+            "0": "Söndag",
+            "1": "Måndag",
+            "2": "Tisdag",
+            "3": "Onsdag",
+            "4": "Torsdag",
+            "5": "Fredag",
+            "6": "Lördag"
+        },
+        "editor": {
+            "name": "Namn",
+            "valueLabel": "Värde"
+        },
+        "suggestion": {
+            "apply": "Tillämpa"
+        },
+        "questions": {
+            "yes": "Ja"
+        }
+    },
+    "recipes": {
+        "title": "Recept",
+        "prepTime": "Förberedelsetid (min)",
+        "cookTime": "Tillagningstid (min)",
+        "tags": "Taggar",
+        "sourceUrl": "Källänk",
+        "steps": "Steg",
+        "stepNumber": "Steg {{number}}",
+        "editor": {
+            "title": "Recept (valfritt)",
+            "description": "Lägg till steg, tider och taggar för att spara måltiden som ett recept. Näringsvärdena kommer fortfarande från ingredienserna ovan.",
+            "tagsPlaceholder": "t.ex. middag, vegetariskt, snabbt",
+            "noSteps": "Inga steg än.",
+            "moveUp": "Flytta upp steget",
+            "moveDown": "Flytta ner steget",
+            "removeStep": "Ta bort steget",
+            "stepPlaceholder": "Vad som ska göras i det här steget",
+            "section": "Avsnitt",
+            "timer": "Timer (min)",
+            "addStep": "Lägg till steg"
+        },
+        "view": {
+            "prep": "Förberedelse {{minutes}} min",
+            "cook": "Tillagning {{minutes}} min",
+            "total": "Totalt {{minutes}} min",
+            "timer": "{{minutes}} min {{seconds}} s",
+            "timerMinutes": "{{minutes}} min",
+            "openSource": "Öppna originalreceptet"
+        },
+        "errors": {
+            "prepMinutes": "Förberedelsetiden måste vara ett helt antal minuter, högst en vecka.",
+            "cookMinutes": "Tillagningstiden måste vara ett helt antal minuter, högst en vecka.",
+            "sourceUrl": "Källänken måste börja med http:// eller https://.",
+            "timer": "En timer för ett steg måste vara ett antal minuter, högst ett dygn.",
+            "steps": "Ett av receptets steg är för långt, eller så är stegen för många."
+        },
+        "library": {
+            "minutes": "{{minutes}} min",
+            "filterAll": "Alla",
+            "filterQuick": "Snabbt (högst 20 min)",
+            "filterHighProtein": "Proteinrikt",
+            "importTitle": "Importera ett recept"
+        },
+        "scaler": {
+            "title": "Laga för",
+            "fewer": "Färre portioner",
+            "more": "Fler portioner",
+            "servings_one": "{{servings}} portion",
+            "servings_other": "{{servings}} portioner",
+            "note": "Mängderna gäller bara tillagningen. Det sparade receptet och näringsvärdena per portion ändras inte."
+        },
+        "import": {
+            "title": "Importera ett recept",
+            "description": "Läs in ett recept från en webbsida, text eller ett foto. Sedan matchar du varje ingrediens mot ett livsmedel innan du sparar.",
+            "tabUrl": "Webblänk",
+            "tabText": "Klistra in text",
+            "tabPhoto": "Foto",
+            "urlLabel": "Receptets webbadress",
+            "urlHint": "Din server öppnar sidan, så receptsajten ser din server och inte din webbläsare. Sidor utan receptdata läses av din AI-tjänst, om en sådan är konfigurerad.",
+            "textLabel": "Recepttext",
+            "textPlaceholder": "Klistra in ingredienser och steg",
+            "aiHint": "Läses av din AI-tjänst.",
+            "photoLabel": "Foto av ett recept",
+            "photoTooLarge": "Fotot är större än 10 MB.",
+            "submit": "Läs in recept",
+            "matchTitle_one": "Ingredienser att matcha ({{count}})",
+            "matchTitle_other": "Ingredienser att matcha ({{count}})",
+            "matchDescription": "Hitta livsmedlet för varje rad i receptet. Näringsvärdena kommer från de livsmedel du väljer. Rader du hoppar över räknas inte.",
+            "findFood": "Hitta livsmedel",
+            "skipLine": "Hoppa över {{line}}",
+            "errors": {
+                "INVALID_URL": "Ange en webbadress som börjar med http:// eller https://.",
+                "URL_BLOCKED": "Adressen ligger på ett privat nätverk och kan inte läsas.",
+                "FETCH_FAILED": "Det gick inte att nå sidan. Kontrollera adressen och försök igen.",
+                "NOT_HTML": "Adressen är inte en webbsida.",
+                "TOO_LARGE": "Sidan är för stor för att läsas.",
+                "NO_RECIPE_FOUND": "Inget recept hittades där.",
+                "AI_UNAVAILABLE": "Konfigurera en AI-tjänst i Inställningar för att läsa recept från text eller foton.",
+                "AI_FAILED": "AI-tjänsten kunde inte läsa receptet. Försök igen.",
+                "IMAGE_UNREADABLE": "Det gick inte att läsa fotot. Prova en mindre JPEG, PNG eller WebP.",
+                "generic": "Det gick inte att läsa receptet. Försök igen."
+            }
+        },
+        "cook": {
+            "start": "Börja laga",
+            "stepsTab": "Steg",
+            "ingredientsTab": "Ingredienser",
+            "noSteps": "Receptet har inga steg än.",
+            "stepOf": "Steg {{step}} av {{total}}",
+            "startTimer": "Starta timer",
+            "stopTimer": "Stoppa timer",
+            "timerDone": "Tiden är ute",
+            "timerChipShort": "Steg {{step}} · {{time}}",
+            "previous": "Föregående",
+            "next": "Nästa",
+            "finish": "Klar med matlagningen"
+        }
+    },
+    "shoppingList": {
+        "title": "Inköpslista",
+        "addPlaceholder": "Lägg till en vara, t.ex. 2 l mjölk",
+        "addLabel": "Lägg till en vara",
+        "add": "Lägg till",
+        "inBasket": "I korgen ({{number}})",
+        "clearTicked": "Rensa avbockade",
+        "clearAll": "Rensa listan",
+        "fromRecipe": "Till {{recipe}}",
+        "remove": "Ta bort {{name}}",
+        "addRecipe": "Lägg till ingredienser i inköpslistan",
+        "addedRecipe": "Tillagt i din inköpslista",
+        "errors": {
+            "full": "Inköpslistan är full.",
+            "generic": "Det gick inte att ändra inköpslistan."
+        }
+    },
+    "imageLightbox": {
+        "pause": "Pausa",
+        "play": "Spela"
+    },
+    "workoutSplits": {
+        "filters": {
+            "level": "Nivå",
+            "goal": "Mål"
+        },
+        "level": {
+            "beginner": "Nybörjare",
+            "intermediate": "Medel"
+        },
+        "sessions": {
+            "chest": "Bröst",
+            "back": "Tillbaka",
+            "shoulders": "Axlar",
+            "legs": "Ben"
+        },
+        "finder": {
+            "minutesShort": "{{minutes}} min"
+        },
+        "focus": {
+            "core": "Bål",
+            "chest": "Bröst",
+            "shoulders": "Axlar",
+            "legs": "Ben"
+        }
+    },
+    "foodUnitAmount": {
+        "title": "Hur mycket är 1 {{name}}?",
+        "save": "Spara",
+        "skip": "Hoppa över",
+        "saveFailed": "Det gick inte att spara enheten"
+    },
+    "journal": {
+        "yourDay": {
+            "water": "Vatten"
+        },
+        "cancel": "Avbryt",
+        "editor": {
+            "camera": "Kamera",
+            "preview": "Förhandsvisning",
+            "dateLabel": "Datum",
+            "timeLabel": "Tid",
+            "tagsTitle": "Taggar",
+            "add": "Lägg till",
+            "saving": "Sparar...",
+            "saveEntry": "Spara post"
+        },
+        "close": "Stäng",
+        "nav": {
+            "journal": "Journal"
+        },
+        "delete": "Ta bort",
+        "retry": "Försök igen",
+        "today": "I dag",
+        "prompts": {
+            "saving": "Sparar..."
+        },
+        "duplicate": "Duplicera"
+    },
+    "aiServices": {
+        "fields": {
+            "name": "Namn"
+        },
+        "sameAsActive": "Standard",
+        "types": {
+            "custom": "Anpassad"
+        },
+        "effort": {
+            "low": "Låg",
+            "high": "Hög"
+        }
+    },
+    "weightPlateau": {
+        "dismiss": "Stäng"
+    },
+    "mfaSetup": {
+        "continue": "Fortsätt"
+    },
+    "yearInReview": {
+        "summaryDistance": "Distans",
+        "summarySteps": "Steg",
+        "dismiss": "Stäng"
     }
 }
