@@ -535,6 +535,21 @@
             "stop": "停止追蹤",
             "added": "新增數量（{{unit}}）",
             "saveFailed": "更新唔到存量"
+        },
+        "timeGroups": {
+            "title": "一次過食",
+            "description": "一撳就可以將同一時間所有待服劑量一次過標記.",
+            "pendingCount_one": "{{count}} dose pending",
+            "pendingCount_other": "有 {{count}} 劑待服用",
+            "markAllA11y_one": "Mark all {{count}} dose at {{time}} as taken",
+            "markAllA11y_other": "將 {{time}} 嘅全部 {{count}} 劑標記為已服用",
+            "markAll": "全部標記為已服用",
+            "takenFailed": "有啲劑量標記唔到為已服用",
+            "skippedFailed": "有啲劑量標記唔到為已跳過",
+            "takenToast_one": "Marked {{count}} dose as taken",
+            "takenToast_other": "已將 {{count}} 劑標記為已服用",
+            "skippedToast_one": "Marked {{count}} dose as skipped",
+            "skippedToast_other": "已將 {{count}} 劑標記為已跳過"
         }
     },
     "common": {
@@ -1080,7 +1095,10 @@
             "dutch": "Nederlands",
             "brazilianPortuguese": "Português (Brasil)",
             "russian": "Русский",
-            "turkish": "土耳其文"
+            "turkish": "土耳其文",
+            "korean": "한국어",
+            "czech": "Čeština",
+            "bulgarian": "Български"
         },
         "lastSynced": "上次同步： {{time}}",
         "addServer": "輕按以新增伺服器",
@@ -2056,7 +2074,8 @@
         "customReports": "自訂圖表",
         "runProgramBrowse": "所有計劃",
         "aiServiceForm": "AI 服務",
-        "fuelingPlan": "補給計劃"
+        "fuelingPlan": "補給計劃",
+        "yearInReview": "年度回顧"
     },
     "healthCategories": {
         "Common": "常用",
@@ -2779,7 +2798,10 @@
         "headphoneHeartRateSubtitle": "力量訓練期間顯示 AirPods Pro 3 嘅心率。會喺您部 iPhone 開一個運動 session；如果有配對 Apple Watch，就只有手錶冇送數據時先會開.",
         "headphoneHeartRateAccessibility": "耳機心率",
         "liveEvents": "即時運動 webhook",
-        "liveEventsHint": "將運動、組數同休息計時事件發送去你伺服器嘅已訂閱 webhook。需要連線."
+        "liveEventsHint": "將運動、組數同休息計時事件發送去你伺服器嘅已訂閱 webhook。需要連線.",
+        "exerciseSearchLanguage": "動作搜尋語言",
+        "exerciseSearchLanguageSubtitle": "喺支援語言嘅網上動作資料庫搜尋，同埋用呢個語言命名你加入嘅動作。Free Exercise DB 會保留佢自己目錄嘅名稱.",
+        "exerciseSearchLanguageApp": "同 App 一樣"
     },
     "restPeriod": {
         "title": "休息時間",
@@ -2918,6 +2940,13 @@
             "reachable": "手錶 App 而家連到",
             "notReachable": "手錶 App 唔喺前景",
             "wearOsTitle": "Wear OS"
+        },
+        "season": {
+            "title": "節日效果",
+            "description": "預覽開場畫面同粒子效果。會維持到你撳「停止」或者重新啟動為止.",
+            "christmas": "聖誕節",
+            "newYear": "新年",
+            "stop": "停止"
         }
     },
     "cycleCard": {
@@ -3458,7 +3487,11 @@
             "logManually": "手動記錄",
             "arScaleDetecting": "偵測桌面尺寸…",
             "arScaleReady": "桌面尺寸已就緒",
-            "arScaleOff": "AR 尺寸已關閉"
+            "arScaleOff": "AR 尺寸已關閉",
+            "arHintFindTable": "將手機喺枱面上慢慢左右移動",
+            "arHintTiltDown": "傾斜手機向下望",
+            "arHintMoveHigher": "抬高少少",
+            "arScaleFrame": "{{width}} × {{height}} {{unit}} · 距離 {{distance}} {{unit}}"
         },
         "barcode": {
             "typeInstead": "改為輸入條碼",
@@ -3998,7 +4031,9 @@
         "providerNotAllowedTitle": "AI 提供者唔容許",
         "providerNotAllowedMessage": "呢個 AI 提供者指向一個私人網絡位址，請管理員喺全局設定.",
         "providerUnreachableTitle": "連唔到 AI 提供者",
-        "providerUnreachableMessage": "再試一次，或者手動記錄呢種食材."
+        "providerUnreachableMessage": "再試一次，或者手動記錄呢種食材.",
+        "arScaleSent": "亦會傳送俾 AI：相片覆蓋枱面 {{width}} × {{height}} {{unit}}.",
+        "arScaleSentDistance": "鏡頭距離：{{distance}} {{unit}}."
     },
     "serverSettingsUi": {
         "activeServerChanged": "已切換使用中伺服器",
@@ -5292,7 +5327,20 @@
             "sodium": "鈉含量高"
         },
         "nutriScoreProvider": "Nutri-Score 營養評分 {{grade}} 級（來自 Open Food Facts）",
-        "nutriScoreComputed": "Nutri-Score 營養評分 {{grade}} 級（按營養素計算）"
+        "nutriScoreComputed": "Nutri-Score 營養評分 {{grade}} 級（按營養素計算）",
+        "offPhoto": {
+            "title": "呢樣食物未有相片",
+            "find": "喺 Open Food Facts 搵相片",
+            "finding": "搵緊...",
+            "use": "用呢張相",
+            "skip": "唔需要",
+            "added": "已加入相片",
+            "failed": "搵唔到相片",
+            "saveFailed": "儲存唔到相片",
+            "notFound": "Open Food Facts 冇呢件產品嘅相片.",
+            "hasPhoto": "呢樣食物已經有相片。重新打開就睇到.",
+            "unavailable": "連唔到 Open Food Facts。檢查下係咪已經喺食物提供者入面開啟咗."
+        }
     },
     "foodEntryView": {
         "saveChanges": "儲存食材紀錄改動",
@@ -6395,7 +6443,11 @@
         "failedDaysList": "未複製：{{days}}",
         "confirmedDays_one": "Confirmed {{copied}} of {{count}} day",
         "confirmedDays_other": "已確認 {{count}} 日中的 {{copied}} 日",
-        "checkDays": "重試前請檢查日記：{{days}}"
+        "checkDays": "重試前請檢查日記：{{days}}",
+        "jumpTitle": "去 {{day}}？",
+        "jumpMessage": "打開你複製到嗰日，或者留喺度複製其他嘢.",
+        "jumpStay": "留喺度",
+        "jumpGo": "去嗰日"
     },
     "foodDelete": {
         "failed": "刪除食材失敗",
@@ -7179,7 +7231,12 @@
         "logManually": "改為手動記錄",
         "weightHelp": "成餐總重量有助估算份量、卡路里同巨量營養.",
         "descriptionHelp": "提提醬汁、油、配料、餐廳名，或者任何睇唔出嘅嘢.",
-        "reviewHelp": "相片估算只係起點，記錄之前所有嘢都可以改."
+        "reviewHelp": "相片估算只係起點，記錄之前所有嘢都可以改.",
+        "tableScale": "枱面比例尺",
+        "tableScaleFlat": "平放，離枱面 25–35 厘米",
+        "tableScaleSteep": "太斜",
+        "tableScaleTilted": "傾斜：準確度較低",
+        "tableScaleHelp": "用相機頂部嘅標記開啟。向下對住枱上嘅食物，離枱面大約 25 至 35 厘米，再慢慢左右移動手機，直到比例尺就緒。量到嘅尺寸可以幫你判斷份量，只係約數，唔會秤重."
     },
     "barcode": {
         "title": "條碼",
@@ -10926,6 +10983,10 @@
         "recipesTab": {
             "title": "食譜分頁",
             "description": "用您的食譜取代圖庫分頁；食物、動作等仍可一按即達."
+        },
+        "seasonal": {
+            "title": "季節效果",
+            "description": "聖誕節前後落雪、新年放煙花，仲有喺儀表板期間顯示嘅年度回顧."
         }
     },
     "addMenuSettings": {
@@ -11775,7 +11836,10 @@
         "unreachableTitle": "連唔到您嘅伺服器",
         "unreachableSubtitle": "檢查連線或者再試.",
         "tryAgain": "再試",
-        "offlineWorkouts": "離線開始已儲存嘅運動"
+        "offlineWorkouts": "離線開始已儲存嘅運動",
+        "updateApp": "建議更新 App",
+        "updateServer": "建議更新伺服器",
+        "versionMismatch": "App {{appVersion}} 同伺服器 {{serverVersion}} 唔一致。有啲功能可能唔係咁正常."
     },
     "waterLog": {
         "title": "飲品",
@@ -14415,5 +14479,56 @@
     "fastingLiveTimer": {
         "title": "斷食",
         "goalAt": "目標時間 {{time}}"
+    },
+    "seasonal": {
+        "posterLabel": "SparkyFitness 祝你聖誕快樂、新年快樂"
+    },
+    "yearInReview": {
+        "summarySleep": "平均睡眠",
+        "volume": "舉起 {{amount}}",
+        "distance": "完成 {{amount}}",
+        "bestMonth": "最佳月份：{{month}}",
+        "favouriteWeekday": "最鍾意嘅日子：{{day}}",
+        "topFoods": "記錄最多",
+        "summary": "你嘅年度數字",
+        "summaryVolume": "舉起重量",
+        "summaryDistance": "距離",
+        "summaryStreak": "最長連續",
+        "summaryFoodDays": "有記錄食物嘅日數",
+        "summarySteps": "步數",
+        "previousYear": "上一年",
+        "nextYear": "下一年",
+        "open": "年度回顧",
+        "title": "你嘅 {{year}}",
+        "titleSoFar": "你 {{year}} 年至今",
+        "description": "你今年嘅運動、連續紀錄、食物、步數同睡眠",
+        "loadError": "載入唔到你嘅年度資料.",
+        "empty": "今年仲未記錄夠.",
+        "previous": "上一頁",
+        "next": "下一頁",
+        "cardTitle": "你嘅 {{year}} 回顧",
+        "dismiss": "關閉",
+        "workouts": "運動",
+        "workoutsLabel_one": "workout logged",
+        "workoutsLabel_other": "次運動記錄",
+        "activeHours_one": "{{hours}} active hour",
+        "activeHours_other": "{{hours}} 小時活動",
+        "consistency": "持續度",
+        "streakLabel_one": "day in a row, your longest streak",
+        "streakLabel_other": "日連續，你嘅最長紀錄",
+        "trainedDays_one": "You trained on {{count}} day",
+        "trainedDays_other": "你喺 {{count}} 日有訓練",
+        "favourites": "最愛動作",
+        "onDays_one": "on {{count}} day",
+        "onDays_other": "於 {{count}} 日",
+        "food": "食物日誌",
+        "foodLabel_one": "day with food logged",
+        "foodLabel_other": "日有記錄食物",
+        "stepsAndSleep": "步數同睡眠",
+        "stepsLabel_one": "step",
+        "stepsLabel_other": "步",
+        "hoursMinutes": "{{hours}} 小時 {{minutes}} 分",
+        "sleepLabel": "平均睡眠",
+        "cardHint": "撳一下睇"
     }
 }
