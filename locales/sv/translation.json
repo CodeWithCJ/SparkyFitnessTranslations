@@ -294,7 +294,24 @@
         "errorClearingHistory": "Det gick inte att rensa chatthistoriken.",
         "errorLoadingHistory": "Det gick inte att läsa in chatthistoriken.",
         "successClearingHistory": "Rensning av chatthistoriken lyckades.",
-        "errorLoadingPreferences": "Det gick inte att läsa in chattinställningarna."
+        "errorLoadingPreferences": "Det gick inte att läsa in chattinställningarna.",
+        "tools": {
+            "food": "Mat",
+            "exercise": "Övning",
+            "goals": "Mål"
+        },
+        "approval": {
+            "details": "Detaljer",
+            "done": "Klar"
+        },
+        "outsideSource": {
+            "cancel": "Avbryt",
+            "confirmDelete": "Ta bort"
+        },
+        "clearConfirm": {
+            "cancel": "Avbryt",
+            "clear": "Rensa"
+        }
     },
     "workoutLaps": {
         "lapsCount": "{{count}} Varv",
@@ -311,7 +328,11 @@
     "mealBuilder": {
         "servingUnit": "Enhet",
         "mealImages": "Bilder",
-        "updateLinkedMeal": "Uppdatera"
+        "updateLinkedMeal": "Uppdatera",
+        "mealName": "Måltidens namn",
+        "totalServings": "Totalt antal portioner",
+        "unit": "Enhet",
+        "foodsInMeal": "Livsmedel i måltiden"
     },
     "mealPlanCalendar": {
         "title": "Måltidsplan",
@@ -893,7 +914,9 @@
         "unknown": "Okänd",
         "max": "Max",
         "source": "Källa",
-        "previous": "Föregående"
+        "previous": "Föregående",
+        "apply": "Tillämpa",
+        "retry": "Försök igen"
     },
     "auth": {
         "emailExists": "Det finns redan en användare med den här e-postadressen.",
@@ -1504,7 +1527,12 @@
             "failedOn": "Misslyckades",
             "selectGoalPreset": "Välj en målförinställning att använda",
             "saveForDate": "Spara för det här datumet",
-            "loadingDailyGoals": "Läser in dagliga mål..."
+            "loadingDailyGoals": "Läser in dagliga mål...",
+            "unitGramsShort": "g",
+            "unitPercentShort": "%",
+            "unitGPerKgShort": "g/kg",
+            "referenceWeightRequired": "Ange en referensvikt för att beräkna mål i g/kg.",
+            "calculatedMacroGrams": "= {{grams}} g"
         },
         "errorSavingPreset": "Det gick inte att spara förinställningen.",
         "mealDistribution": {
@@ -1930,5 +1958,331 @@
     "mealTypes": {
         "defaultLabel": "{{name}} (standard)",
         "customLabel": "{{name}} (egen)"
+    },
+    "muscles": {
+        "biceps": "Biceps",
+        "calves": "Vader",
+        "chest": "Bröst",
+        "forearms": "Underarmar",
+        "neck": "Nacke",
+        "shoulders": "Axlar",
+        "triceps": "Triceps"
+    },
+    "healthMetrics": {
+        "steps": "Steg",
+        "weight": "Vikt",
+        "distance": "Distans",
+        "floorsClimbed": "Trappor",
+        "height": "Längd",
+        "hydration": "Vätska",
+        "speed": "Hastighet",
+        "power": "Effekt",
+        "boneMass": "Benmassa"
+    },
+    "workout": {
+        "distance": "Distans",
+        "calories": "Kalorier",
+        "reps": "Reps"
+    },
+    "foodSearch": {
+        "foodResultCard": {
+            "tapForFullNutrition": "Tryck för fullständiga näringsvärden",
+            "tapForNutrition": "Tryck för näringsvärden",
+            "otherUnits": "Andra enheter: {{units}}"
+        }
+    },
+    "interval": {
+        "resume": "Återuppta",
+        "pause": "Pausa"
+    },
+    "guidedWorkout": {
+        "card": {
+            "pause": "Pausa",
+            "resume": "Återuppta"
+        }
+    },
+    "workoutFeedback": {
+        "saving": "Sparar…"
+    },
+    "machines": {
+        "name": "Namn",
+        "brand": "Varumärke",
+        "photo": "Foto"
+    },
+    "shoes": {
+        "name": "Namn",
+        "brand": "Varumärke"
+    },
+    "bikes": {
+        "name": "Namn",
+        "brand": "Varumärke"
+    },
+    "mindfulness": {
+        "actions": {
+            "log": "Logga"
+        },
+        "types": {
+            "yoga": "Yoga"
+        },
+        "timer": {
+            "pause": "Pausa",
+            "resume": "Återuppta"
+        }
+    },
+    "dailyScores": {
+        "sleep": "Sömn"
+    },
+    "compareReport": {
+        "groups": {
+            "sleep": "Sömn",
+            "food": "Mat"
+        },
+        "metrics": {
+            "mood": "Humör",
+            "energy": "Energi",
+            "bedtime": "Läggdags",
+            "calories": "Kalorier",
+            "protein": "Protein",
+            "carbs": "Kolhydrater",
+            "fat": "Fett",
+            "caffeine": "Koffein",
+            "alcohol": "Alkohol",
+            "steps": "Steg"
+        },
+        "since": {
+            "pickDate": "Välj ett datum",
+            "chartBefore": "Före"
+        },
+        "logged": {
+            "weight": "vikt"
+        },
+        "span": {
+            "30d": "30 dagar",
+            "6m": "6 månader",
+            "1y": "1 år"
+        },
+        "screen": {
+            "retry": "Försök igen"
+        }
+    },
+    "plates": {
+        "plateWeight": "Vikt",
+        "barName": "Namn"
+    },
+    "oralCare": {
+        "title": "Munvård",
+        "timer": {
+            "pause": "Pausa",
+            "resume": "Återuppta"
+        }
+    },
+    "healthActivityTypes": {
+        "play": "Spela",
+        "yoga": "Yoga",
+        "stretching": "Stretching"
+    },
+    "challenges": {
+        "state": {
+            "active": "Aktiv"
+        },
+        "title": "Utmaningar"
+    },
+    "coaches": {
+        "aboutMe": {
+            "notSet": "Inte angivet",
+            "clear": "Rensa alla"
+        },
+        "tones": {
+            "neutral": "Neutral"
+        },
+        "pause": {
+            "pause": "Pausa"
+        },
+        "units": {
+            "percent": "%",
+            "minutes": "min"
+        },
+        "weekdays": {
+            "0": "Söndag",
+            "1": "Måndag",
+            "2": "Tisdag",
+            "3": "Onsdag",
+            "4": "Torsdag",
+            "5": "Fredag",
+            "6": "Lördag"
+        },
+        "editor": {
+            "name": "Namn",
+            "valueLabel": "Värde"
+        },
+        "suggestion": {
+            "apply": "Tillämpa"
+        },
+        "questions": {
+            "yes": "Ja"
+        }
+    },
+    "recipes": {
+        "prepTime": "Förberedelsetid (min)",
+        "cookTime": "Tillagningstid (min)",
+        "tags": "Taggar",
+        "sourceUrl": "Källänk",
+        "steps": "Steg",
+        "stepNumber": "Steg {{number}}",
+        "editor": {
+            "title": "Recept (valfritt)",
+            "description": "Lägg till steg, tider och taggar för att spara måltiden som ett recept. Näringsvärdena kommer fortfarande från ingredienserna ovan.",
+            "tagsPlaceholder": "t.ex. middag, vegetariskt, snabbt",
+            "noSteps": "Inga steg än.",
+            "moveUp": "Flytta upp steget",
+            "moveDown": "Flytta ner steget",
+            "removeStep": "Ta bort steget",
+            "stepPlaceholder": "Vad som ska göras i det här steget",
+            "section": "Avsnitt",
+            "timer": "Timer (min)",
+            "addStep": "Lägg till steg"
+        },
+        "view": {
+            "prep": "Förberedelse {{minutes}} min",
+            "cook": "Tillagning {{minutes}} min",
+            "total": "Totalt {{minutes}} min",
+            "timer": "{{minutes}} min {{seconds}} s",
+            "timerMinutes": "{{minutes}} min",
+            "openSource": "Öppna originalreceptet"
+        },
+        "errors": {
+            "prepMinutes": "Förberedelsetiden måste vara ett helt antal minuter, högst en vecka.",
+            "cookMinutes": "Tillagningstiden måste vara ett helt antal minuter, högst en vecka.",
+            "sourceUrl": "Källänken måste börja med http:// eller https://.",
+            "timer": "En timer för ett steg måste vara ett antal minuter, högst ett dygn.",
+            "steps": "Ett av receptets steg är för långt, eller så är stegen för många."
+        },
+        "scaler": {
+            "title": "Laga för",
+            "fewer": "Färre portioner",
+            "more": "Fler portioner",
+            "servings_one": "{{servings}} portion",
+            "servings_other": "{{servings}} portioner",
+            "note": "Mängderna gäller bara tillagningen. Det sparade receptet och näringsvärdena per portion ändras inte."
+        },
+        "import": {
+            "title": "Importera ett recept",
+            "description": "Läs in ett recept från en webbsida, text eller ett foto. Sedan matchar du varje ingrediens mot ett livsmedel innan du sparar.",
+            "tabUrl": "Webblänk",
+            "tabText": "Klistra in text",
+            "tabPhoto": "Foto",
+            "urlLabel": "Receptets webbadress",
+            "urlHint": "Din server öppnar sidan, så receptsajten ser din server och inte din webbläsare. Sidor utan receptdata läses av din AI-tjänst, om en sådan är konfigurerad.",
+            "textLabel": "Recepttext",
+            "textPlaceholder": "Klistra in ingredienser och steg",
+            "aiHint": "Läses av din AI-tjänst.",
+            "photoLabel": "Foto av ett recept",
+            "photoTooLarge": "Fotot är större än 10 MB.",
+            "submit": "Läs in recept",
+            "matchDescription": "Hitta livsmedlet för varje rad i receptet. Näringsvärdena kommer från de livsmedel du väljer. Rader du hoppar över räknas inte.",
+            "findFood": "Hitta livsmedel",
+            "skipLine": "Hoppa över {{line}}",
+            "errors": {
+                "INVALID_URL": "Ange en webbadress som börjar med http:// eller https://.",
+                "URL_BLOCKED": "Adressen ligger på ett privat nätverk och kan inte läsas.",
+                "FETCH_FAILED": "Det gick inte att nå sidan. Kontrollera adressen och försök igen.",
+                "NOT_HTML": "Adressen är inte en webbsida.",
+                "TOO_LARGE": "Sidan är för stor för att läsas.",
+                "NO_RECIPE_FOUND": "Inget recept hittades där.",
+                "AI_UNAVAILABLE": "Konfigurera en AI-tjänst i Inställningar för att läsa recept från text eller foton.",
+                "AI_FAILED": "AI-tjänsten kunde inte läsa receptet. Försök igen.",
+                "IMAGE_UNREADABLE": "Det gick inte att läsa fotot. Prova en mindre JPEG, PNG eller WebP.",
+                "generic": "Det gick inte att läsa receptet. Försök igen."
+            }
+        },
+        "cook": {
+            "start": "Börja laga",
+            "stepsTab": "Steg",
+            "ingredientsTab": "Ingredienser",
+            "noSteps": "Receptet har inga steg än.",
+            "stepOf": "Steg {{step}} av {{total}}",
+            "startTimer": "Starta timer",
+            "stopTimer": "Stoppa timer",
+            "timerDone": "Tiden är ute",
+            "timerChipShort": "Steg {{step}} · {{time}}",
+            "previous": "Föregående",
+            "next": "Nästa",
+            "finish": "Klar med matlagningen"
+        }
+    },
+    "shoppingList": {
+        "title": "Inköpslista",
+        "addPlaceholder": "Lägg till en vara, t.ex. 2 l mjölk",
+        "addLabel": "Lägg till en vara",
+        "add": "Lägg till",
+        "inBasket": "I korgen ({{number}})",
+        "clearTicked": "Rensa avbockade",
+        "clearAll": "Rensa listan",
+        "fromRecipe": "Till {{recipe}}",
+        "remove": "Ta bort {{name}}",
+        "addRecipe": "Lägg till ingredienser i inköpslistan",
+        "addedRecipe": "Tillagt i din inköpslista",
+        "errors": {
+            "full": "Inköpslistan är full.",
+            "generic": "Det gick inte att ändra inköpslistan."
+        }
+    },
+    "workoutSplits": {
+        "filters": {
+            "level": "Nivå",
+            "goal": "Mål"
+        },
+        "level": {
+            "beginner": "Nybörjare",
+            "intermediate": "Medel"
+        },
+        "sessions": {
+            "chest": "Bröst",
+            "back": "Tillbaka",
+            "shoulders": "Axlar",
+            "legs": "Ben"
+        },
+        "focus": {
+            "core": "Bål",
+            "chest": "Bröst",
+            "shoulders": "Axlar",
+            "legs": "Ben"
+        }
+    },
+    "foodUnitAmount": {
+        "title": "Hur mycket är 1 {{name}}?",
+        "save": "Spara",
+        "skip": "Hoppa över",
+        "saveFailed": "Det gick inte att spara enheten"
+    },
+    "journal": {
+        "yourDay": {
+            "water": "Vatten"
+        },
+        "cancel": "Avbryt",
+        "editor": {
+            "preview": "Förhandsvisning",
+            "dateLabel": "Datum",
+            "timeLabel": "Tid",
+            "tagsTitle": "Taggar",
+            "add": "Lägg till",
+            "saveEntry": "Spara post"
+        },
+        "close": "Stäng",
+        "nav": {
+            "journal": "Journal"
+        },
+        "delete": "Ta bort",
+        "retry": "Försök igen",
+        "today": "I dag",
+        "prompts": {
+            "saving": "Sparar..."
+        },
+        "duplicate": "Duplicera"
+    },
+    "yearInReview": {
+        "summaryDistance": "Distans",
+        "summarySteps": "Steg",
+        "dismiss": "Stäng"
     }
 }
