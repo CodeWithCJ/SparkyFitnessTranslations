@@ -47,9 +47,7 @@
         "nodeJs": "Node.js",
         "express": "Express",
         "postgreSQL": "PostgreSQL",
-        "applicationVersion2": "应用版本：<strong>{{version}}</strong>",
-        "joinOurCommunityOnDiscord": "在 Discord 加入我们的社区：<link>discord.gg/vcnMT5cPEA</link>",
-        "forMoreInformationVisitThe": "如需更多信息，请访问<link>GitHub 仓库</link>。"
+        "applicationVersion2": "应用版本：<strong>{{version}}</strong>"
     },
     "medications": {
         "tabs": {
@@ -2107,8 +2105,7 @@
                 "saveError": "请检查服务器设置和账户连接，然后重试.",
                 "adminTitle": "Open Food Facts 贡献",
                 "serverGateLabel": "允许在此服务器上进行 Open Food Facts 贡献",
-                "serverGateHelp": "此服务器开关可启用手动贡献。每位用户在发布前必须预览并确认一个产品和自己的照片。全局凭据是可选的备用方案，供没有个人账户的用户使用.",
-                "onlyDataYouEnteredFrom": "只有你从实体包装输入的数据才符合条件。Open Food Facts 以 ODbL 和数据库内容许可发布结构化数据，你自己的照片以 CC BY-SA 许可。每笔贡献都需要分别确认数据和照片权利。<link>贡献者条款</link>"
+                "serverGateHelp": "此服务器开关可启用手动贡献。每位用户在发布前必须预览并确认一个产品和自己的照片。全局凭据是可选的备用方案，供没有个人账户的用户使用."
             },
             "yazio": {
                 "unofficialApiTitle": "⚠️ 非官方 API — 使用风险自负",
@@ -3028,26 +3025,12 @@
             "daily": "每日",
             "selectRegion": "选择地区",
             "activateThisProvider": "启用此服务商",
-            "openFoodFactsIsA2": "Open Food Facts 是支持本地化的社区驱动数据库。Sparky 会自动以你在 SparkyFitness 中启用的语言查询产品。如需更多信息，请访问<link>Open Food Facts 门户</link>，或在<link2>Open Food Facts 翻译 Wiki</link2>了解语言支持。",
             "noteForFatsecretYouNeed2": "注意：使用 Fatsecret 时，你需要在 Fatsecret 开发者账户中设置<strong>你的公网 IP</strong>白名单。此过程最多可能需要 24 小时。",
             "yazioIntegrationUsesAnUnofficial": "YAZIO 集成使用一个<strong>非官方、未公开的 API</strong>，并非由 YAZIO 提供或认可。使用它可能<strong2>导致你的 YAZIO 账户被停用</strong2>。若 YAZIO 变更其后端，此 API 也可能<strong3>随时停止运行</strong3>而不另行通知。",
             "forMoreInformationClientCredentials2": "如需更多信息和客户端凭据，请参阅 <1>saganos/yazio_public_api</1>。",
-            "getYourAppIDAnd2": "在<link>Nutritionix 开发者门户</link>获取你的 App ID 和 App Key。",
-            "getYourClientIDAnd2": "在<link>Fatsecret 平台控制台</link>的<strong>REST API OAuth 2.0 凭据</strong>下获取你的 Client ID 和 Client Secret（不是 OAuth 1.0 Consumer Key／Secret）。",
-            "getYourAPIKeyFrom3": "在<link>USDA FoodData Central API 指南</link>中获取你的 API 密钥。",
-            "withingsIntegrationUsesOAuth2You2": "Withings 集成使用 OAuth2。添加服务商后，你将被重定向至 Withings 授权访问。<br/>在<link>Withings 开发者控制台</link>中，你必须将回调 URL 设为：",
             "noteGarminConnectIntegrationIs2": "注意：Garmin Connect 集成仅测试了少数指标。请确保你的 Docker Compose 已更新以包含 Garmin 部分。<br/>Sparky Fitness 不会存储你的 Garmin 邮箱或密码。它们仅在登录期间用于获取安全令牌。",
-            "fitbitIntegrationUsesOAuth2You2": "Fitbit 集成使用 OAuth2。添加服务商后，你将被重定向至 Fitbit 授权访问。<br/>在<link>Fitbit 开发者控制台</link>中，你必须将回调 URL 设为：",
-            "ouraIntegrationUsesOAuth2You2": "Oura 集成使用 OAuth2。添加服务商后，你将被重定向至 Oura 授权访问。<br/>在<link>Oura 开发者门户</link>中，你必须将回调 URL 设为：",
-            "stravaIntegrationUsesOAuth2You2": "Strava 集成使用 OAuth2。添加或更新服务商后，你将被重定向至 Strava 授权访问。<br/>在<link>Strava API 控制台</link>中，你必须将「Authorization Callback Domain」设为：",
-            "googleHealthIntegrationUsesOAuth22": "Google Health 集成使用 OAuth2。保存后，请在服务商卡片上点击<strong>连接</strong>以授权访问。<br/>在<link>Google Cloud 控制台</link>中，你的 OAuth 2.0 Web 应用客户端必须设置此回调 URL：",
             "generateAnAPIKeyIn2": "在 Liftosaur 应用中生成 API 密钥：设置 > API 密钥（以 <span>lftsk_</span> 开头）。使用 Liftosaur API 需要 Liftosaur Pro 订阅。",
             "theSwissFoodCompositionDatabase2": "瑞士食品成分数据库 API 免费、公开，且无需任何凭据。搜索和营养数值标签支持的语言为<strong>英语（en）</strong>、<strong2>德语（de）</strong2>、<strong3>法语（fr）</strong3>和<strong4>意大利语（it）</strong4>。",
-            "ifYourActiveLanguageIn2": "若你在 SparkyFitness 中启用的语言不受支持，API 查询将默认使用英语。更多详情请参阅<link>瑞士食品成分数据库</link>的官方门户。",
-            "theCanadianNutrientFileCNF2": "加拿大营养素档案（CNF）包含由加拿大卫生部依<link>开放政府许可 – 加拿大</link>发布的信息。它免费、公开，且无需任何凭据。支持的语言为<strong>英语（en）</strong>和<strong2>法语（fr）</strong2>。",
-            "forMoreDetailsSeeThe2": "更多详情请参阅<link>加拿大营养素档案（加拿大卫生部）</link>的官方门户。",
-            "theFreeExerciseDBProvider2": "Free Exercise DB 服务商公开、免费，且无需任何凭据。它直接从<link>GitHub 上的 yuhonas/free-exercise-db</link>社区仓库获取动作数据。",
-            "theWgerProviderIsPublic2": "wger 服务商公开、免费，且无需任何凭据。它直接从官方<link>wger 项目网站</link>获取训练和动作数据。",
             "europeMcpeuCorosComNot": "欧洲（mcpeu.coros.com）<span>（尚未测试）</span>",
             "mainlandChinaMcpcnCorosCom": "中国大陆（mcpcn.coros.com）<span>（尚未测试）</span>",
             "ensureLocalUrl": "若在本机测试，也请确保你的本地 URL 正确。",
@@ -3133,11 +3116,7 @@
             "updated": "已更新 {{updated}} 项",
             "howToImproveThis": "如何改进此功能？",
             "helpImproveThisIntegrationBy": "通过分享匿名模拟数据来帮助改进此集成！",
-            "supportedLanguagesEnglishEnGerman": "支持语言：<strong>英语（en）</strong>、<strong2>德语（de）</strong2>、<strong3>法语（fr）</strong3>和<strong4>意大利语（it）</strong4>。若你启用的语言不受支持，将默认使用英语。<link>瑞士食品成分数据库</link>",
             "importingCatalogFoods": "导入目录中：{{processed}}／{{total}} 种食物",
-            "fetchesExerciseDataDirectlyFrom2": "直接从<link>GitHub 上的 yuhonas/free-exercise-db</link>社区仓库获取动作数据。",
-            "theWgerProviderIsPublic2": "wger 服务商公开、免费，且无需任何凭据。它直接从官方<link>wger 项目网站</link>获取训练和动作数据。",
-            "forMoreDetailsOrTo2": "更多详情或管理你的集成，请访问<link>{{label}}</link>。",
             "lastSync2": "上次同步：{{value}}",
             "tokenExpires2": "令牌到期：{{value}}",
             "noteFromCodewithCJIDon": "<strong>CodewithCJ 的备注：</strong>我不拥有 {{provider_name}} 设备／订阅。",
@@ -3177,18 +3156,9 @@
             "getYourAPIKeyFrom": "在 Hevy 设置 > API 密钥中获取你的 API 密钥。",
             "syncEntireHistoryOnConnect": "连接时同步完整历史",
             "selectRegion": "选择地区",
-            "openFoodFactsIsA2": "Open Food Facts 是支持本地化的社区驱动数据库。Sparky 会自动以你在 SparkyFitness 中启用的语言查询产品。如需更多信息，请访问<link>Open Food Facts 门户</link>，或在<link2>Open Food Facts 翻译 Wiki</link2>了解语言支持。",
-            "thisIntegrationUsesOAuth2You2": "此集成使用 OAuth2。添加或更新服务商后，你将被重定向至服务商授权访问。<br/>在<link>{{dashboard}}</link>中，你必须将回调 URL 设为：",
-            "stravaIntegrationUsesOAuth2You2": "Strava 集成使用 OAuth2。添加或更新服务商后，你将被重定向至 Strava 授权访问。<br/>在<link>Strava API 控制台</link>中，你必须将「Authorization Callback Domain」设为：",
             "noteGarminConnectIntegrationIs2": "注意：Garmin Connect 集成仅测试了少数指标。请确保你的 Docker Compose 已更新以包含 Garmin 部分。<br/>Sparky Fitness 不会存储你的 Garmin 邮箱或密码。它们仅在登录期间用于获取安全令牌。",
             "generateAnAPIKeyIn2": "在 Liftosaur 应用中生成 API 密钥：设置 > API 密钥（以 <span>lftsk_</span> 开头）。使用 Liftosaur API 需要 Liftosaur Pro 订阅。",
-            "getYourAppIDAnd2": "在<link>Nutritionix 开发者门户</link>获取你的 App ID 和 App Key。",
-            "noteForFatsecretYouNeed2": "注意：使用 Fatsecret 时，你需要在 Fatsecret 开发者账户中设置<strong>你的公网 IP</strong>白名单。此过程最多可能需要 24 小时。<br/>在<link>Fatsecret 平台控制台</link>的<strong2>REST API OAuth 2.0 凭据</strong2>下获取你的 Client ID 和 Client Secret（不是 OAuth 1.0 Consumer Key／Secret）。",
-            "getYourAPIKeyFrom3": "在<link>USDA FoodData Central API 指南</link>中获取你的 API 密钥。",
             "theSwissFoodCompositionDatabase2": "瑞士食品成分数据库 API 免费、公开，且无需任何凭据。搜索和营养数值标签支持的语言为<strong>英语（en）</strong>、<strong2>德语（de）</strong2>、<strong3>法语（fr）</strong3>和<strong4>意大利语（it）</strong4>。",
-            "ifYourActiveLanguageIn2": "若你在 SparkyFitness 中启用的语言不受支持，API 查询将默认使用英语。更多详情请参阅<link>瑞士食品成分数据库</link>的官方门户。",
-            "theFreeExerciseDBProvider2": "Free Exercise DB 服务商公开、免费，且无需任何凭据。它直接从<link>GitHub 上的 yuhonas/free-exercise-db</link>社区仓库获取动作数据。",
-            "theWgerProviderIsPublic2": "wger 服务商公开、免费，且无需任何凭据。它直接从官方<link>wger 项目网站</link>获取训练和动作数据。",
             "europeMcpeuCorosComNot": "欧洲（mcpeu.coros.com）<span>（尚未测试）</span>",
             "mainlandChinaMcpcnCorosCom": "中国大陆（mcpcn.coros.com）<span>（尚未测试）</span>",
             "ensureLocalUrl": "若在本机测试，也请确保你的本地 URL 正确。",
@@ -3541,11 +3511,6 @@
             "sourceLabel": "来源",
             "officialSource": "从官方来源下载（默认）",
             "uploadZip": "上传本地 ZIP 压缩包",
-            "customUrl": "从链接下载",
-            "urlLabel": "BLS ZIP 压缩包链接",
-            "urlHelp": "指向公开 BLS ZIP 压缩包的 https 链接；只会记录并保存主机名。",
-            "urlInvalid": "请输入以 https:// 开头的完整链接。",
-            "urlNotAllowed": "链接不得包含用户名、密码或 #片段。",
             "zipFileLabel": "BLS ZIP 压缩包",
             "uploadHelp": "选择从 blsdb.de 下载的 BLS ZIP 压缩包。",
             "catalogBusy": "目录正在完成处理，稍后即可再次使用“开始导入”和“删除”。",
@@ -6219,7 +6184,6 @@
         "waistToHeightRatio": "腰高比",
         "waistToHipRatio": "腰臀比",
         "relativeFatMass": "相对脂肪量（估算）",
-        "bodyFatEstimatePercentage": "体脂率（估算）",
         "referenceLine": "参考值"
     },
     "sleepHealth": {
@@ -10928,8 +10892,7 @@
         "donTShowAgainFor": "此版本不再显示",
         "published2": "发布时间：{{value}}",
         "iAcknowledgeThatThisRelease2": "我确认此版本包含<span>破坏性变更</span>，且我已阅读相关变更。",
-        "toConfirmYouUnderstandPlease2": "为确认你已了解，请在下方输入<strong>BREAKING</strong>：",
-        "viewOnGitHub2": "在 GitHub 上查看：<link>{{htmlUrl}}</link>"
+        "toConfirmYouUnderstandPlease2": "为确认你已了解，请在下方输入<strong>BREAKING</strong>："
     },
     "oidcCallback": {
         "completingSecureLogin": "正在完成安全登录…",
@@ -14028,7 +13991,6 @@
         "errors": {
             "save": "无法保存习惯。"
         },
-        "empty": "还没有习惯。请在 <link>设置 → 自定义分类</link> 将是／否分类标记为习惯。",
         "noneDue": "今天没有到期的习惯。",
         "ungrouped": "其他习惯",
         "notDueToday": "今日未到期（{{count}}）",
