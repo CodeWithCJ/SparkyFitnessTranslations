@@ -675,6 +675,26 @@
             "qid": "每日四次（QID）",
             "prn": "需要時服用",
             "custom": "自訂"
+        },
+        "stock": {
+            "title": "存量",
+            "low": "存量偏低",
+            "out": "已用完",
+            "servings": "份",
+            "units": "單位",
+            "daysLeft_one": "About {{count}} day left",
+            "daysLeft_other": "約剩 {{count}} 天",
+            "notTracked": "數一下手邊的數量，Sparky 會扣掉您每次記錄為已服用的劑量。",
+            "refill": "補充",
+            "edit": "編輯存量",
+            "track": "追蹤存量",
+            "onHand": "現有（{{unit}}）",
+            "unitsPerDose": "每次用量",
+            "lowThreshold": "低於或等於（{{unit}}）時警示",
+            "lowDays": "剩餘天數達到時警示",
+            "stop": "停止追蹤",
+            "added": "新增數量（{{unit}}）",
+            "unitsPerDoseHint": "您計數的數量每次使用多少。留空表示 1。"
         }
     },
     "nav": {
@@ -3537,6 +3557,29 @@
             "confirmDeleteDesc": "會從此實例移除已匯入的 BLS 版本；日記中已記錄的食物會保留為快照。",
             "importFailedToStart": "無法開始匯入。",
             "deleteFailed": "無法刪除目錄。"
+        },
+        "chatWrite": {
+            "title": "Sparky 想變更您的資料時",
+            "modes": {
+                "always_allow": "一律允許",
+                "ask_for_edit_delete": "取代或刪除前先詢問",
+                "always_ask": "每次變更前都詢問",
+                "read_only": "僅可讀取"
+            },
+            "hints": {
+                "always_allow": "Sparky 會直接新增、變更與刪除，不會詢問。",
+                "ask_for_edit_delete": "新的食物、飲水與運動會立即儲存；變更或刪除既有資料則要等您允許。",
+                "always_ask": "每次變更都要等您允許，包括新的食物與飲水。",
+                "read_only": "Sparky 可以查看您的資料並回答問題。"
+            },
+            "limits": {
+                "always_allow": "您的資料不會有允許或拒絕的步驟，也沒有復原按鈕。但若要變更您未指名的家庭成員資料，或在讀取網頁或外部工具之後，仍會詢問您。",
+                "ask_for_edit_delete": "新增前不會詢問。習慣打勾、收藏與運動評分也會直接儲存。",
+                "always_ask": "僅讀取您的資料或回答問題時不會詢問。",
+                "read_only": "無法新增、變更或刪除任何內容。您自行點按的按鈕仍可正常運作。"
+            },
+            "loadError": "無法載入此對話設定。",
+            "saveError": "無法儲存此對話設定。"
         }
     },
     "admin": {
@@ -4896,7 +4939,29 @@
         "checkinDeleted": "打卡已刪除",
         "deleteCheckinTitle": "刪除這個打卡？",
         "deleteCheckinDescription": "這會刪除該打卡及其日記條目。",
-        "journalOptional": "日記（選填）"
+        "journalOptional": "日記（選填）",
+        "derivedIndices": {
+            "title": "推算指標",
+            "hint": "以上方身體數據計算，空白欄位會使用您上次記錄的數值。體脂數值僅為估算。",
+            "bmi": "BMI",
+            "waistToHeight": "腰高比",
+            "waistToHip": "腰臀比",
+            "relativeFatMass": "相對脂肪量",
+            "navyBodyFat": "體脂率（海軍法估算）",
+            "bodyFatBmiEstimate": "體脂率（BMI 估算）",
+            "estimate": "估算",
+            "waistToHeightReference": "參考值 {{reference}}",
+            "waistToHipReference": "參考值低於 {{threshold}}",
+            "missingInputs": "輸入體重與身高（需要時輸入腰圍／臀圍），即可查看推算指標。",
+            "bmiCategory": {
+                "underweight": "過輕",
+                "normal": "正常",
+                "overweight": "過重",
+                "obesity_1": "肥胖一級",
+                "obesity_2": "肥胖二級",
+                "obesity_3": "肥胖三級"
+            }
+        }
     },
     "sleepTimelineEditor": {
         "sleepTimeline": "睡眠階段時間軸",
@@ -6143,7 +6208,19 @@
             "suggestionMaintenance": "維持期：刻意安排一段時間維持熱量，也是合理選擇。",
             "summary_one": "Your smoothed weight trend has stayed in a narrow range for {{count}} day ({{weighIns}} weigh-ins).",
             "summary_other": "平滑後的體重趨勢在窄幅範圍停留了 {{count}} 天（{{weighIns}} 次磅重）。"
-        }
+        },
+        "trackingFilterOff": "關閉",
+        "trackingFilter": "排除記錄低於熱量目標此比例的日子",
+        "averagedDays": "已平均 {{total}} 天中的 {{included}} 天",
+        "excludedIntake": "已排除的日子 · 在日誌將「食物」設為完整或部分，即可覆寫追蹤估算。",
+        "statusUnavailable": "無法取得每日狀態，僅使用已記錄的熱量。",
+        "goalDataUnavailable": "無法取得目標資料。關閉篩選即可查看使用已記錄熱量的圖表。",
+        "bmi": "BMI",
+        "waistToHeightRatio": "腰高比",
+        "waistToHipRatio": "腰臀比",
+        "relativeFatMass": "相對脂肪量（估算）",
+        "bodyFatEstimatePercentage": "體脂率（估算）",
+        "referenceLine": "參考值"
     },
     "sleepHealth": {
         "hrvStatus": "HRV 狀態",
@@ -7253,7 +7330,23 @@
             "calorieBuyback2": "熱量回補：<span>{{addBurnedCalories}}</span>",
             "perDay": "{{unit}}／天"
         },
-        "sexCycleHint": "選擇「女性」完成設定會同時開啟週期追蹤。您可以在設定 → 功能中關閉。"
+        "sexCycleHint": "選擇「女性」完成設定會同時開啟週期追蹤。您可以在設定 → 功能中關閉。",
+        "tracking": {
+            "title": "您想追蹤哪些項目？",
+            "description": "取消勾選您不需要的項目。取消後會在此網站與手機應用程式中隱藏，手機提醒會在您下次開啟應用程式前停止。不會刪除任何內容，您可隨時在「設定 → 功能」中變更，每個應用程式分別設定。",
+            "medications": "藥物、補充品與 GLP-1 劑量",
+            "labResults": "血液檢驗數值變化",
+            "immunizations": "疫苗與下次接種時間",
+            "bloodPressure": "讀數與趨勢",
+            "oralCare": "刷牙與使用牙線",
+            "routines": "每日打勾的個人護理",
+            "symptoms": "您的感受，以及誘發原因",
+            "fasting": "斷食計時器與紀錄",
+            "mindfulness": "呼吸與冥想",
+            "offInMobileApp": "手機應用程式目前關閉",
+            "offOnWebsite": "網站目前關閉",
+            "skip": "略過此步驟"
+        }
     },
     "cycle": {
         "hub": "生理週期與懷孕管理中心",
@@ -8158,7 +8251,8 @@
             "today": "今天",
             "tomorrow": "明天"
         },
-        "titleFood": "複製{{food}}"
+        "titleFood": "複製{{food}}",
+        "sameMeal": "請選擇其他日期或餐別。"
     },
     "customNutrients": {
         "failedToAddNutrient": "新增營養素失敗.",
@@ -8440,7 +8534,13 @@
         "garminWeightPushNow": "立即傳送",
         "garminWeightPushResult": "已傳送 {{sent}}，{{skipped}} 已在 Garmin",
         "garminWeightPushRunError": "無法將您的體重傳送到 Garmin。",
-        "garminWeightPushToggleError": "無法儲存 Garmin 體重設定。"
+        "garminWeightPushToggleError": "無法儲存 Garmin 體重設定。",
+        "garminWaterPushHint": "每小時會傳送您在此記錄、最近三天的飲水。來自 Garmin 或其他應用程式的飲水永遠不會回傳。",
+        "garminWaterPushLabel": "將我的飲水傳送到 Garmin Connect",
+        "garminWaterPushNow": "立即傳送飲水",
+        "garminWaterPushResult": "已傳送 {{count}} 天",
+        "garminWaterPushRunError": "無法將飲水傳送到 Garmin。",
+        "garminWaterPushToggleError": "無法儲存 Garmin 飲水設定。"
     },
     "mealCreation": {
         "convertToMeal": "從日記建立餐點",
@@ -10445,7 +10545,9 @@
             "couldNotDeleteSchedule": "無法刪除時間表。",
             "scheduleDeleted": "時間表已刪除。",
             "couldNotUpdateSchedule": "無法更新時間表。",
-            "scheduleUpdated": "時間表已更新。"
+            "scheduleUpdated": "時間表已更新。",
+            "couldNotUpdateStock": "無法更新存量。",
+            "stockUpdated": "存量已更新。"
         },
         "usePregnancy": {
             "failedToLoadAppointments": "無法載入預約。",
@@ -13090,6 +13192,10 @@
             "resetConfirmTitle": "清除今日教練訊息？",
             "resetConfirmDescription": "今日教練訊息會從對話移除，包括其中的建議或問題，今日計數從零重新開始。你已套用的變更會保留。",
             "resetConfirm": "清除"
+        },
+        "writeMode": {
+            "title": "變更您的資料",
+            "same": "與 Sparky 相同"
         }
     },
     "bloodPressure": {
@@ -14075,7 +14181,22 @@
         "filterAll": "全部",
         "filterQuick": "快手（20 分鐘以內）",
         "filterHighProtein": "高蛋白",
-        "filterLabel": "篩選食譜"
+        "filterLabel": "篩選食譜",
+        "cook": {
+            "start": "開始烹調",
+            "stepsTab": "步驟",
+            "ingredientsTab": "食材",
+            "noSteps": "此食譜尚無任何步驟。",
+            "stepOf": "第 {{step}} 步，共 {{total}} 步",
+            "startTimer": "開始計時",
+            "stopTimer": "停止計時",
+            "timerDone": "時間到",
+            "timerChipShort": "第 {{step}} 步 · {{time}}",
+            "previous": "上一步",
+            "next": "下一步",
+            "finish": "完成烹調",
+            "description": "一步一步烹調。"
+        }
     },
     "foodSourceSync": {
         "syncFromSource": "從來源同步",
@@ -14135,5 +14256,50 @@
             "update_failed": "無法儲存重新整理後的食物",
             "worker_timeout": "處理逾時"
         }
+    },
+    "mealCopy": {
+        "retryTitle": "要重試原本的複製嗎？",
+        "now": "使用目前時間",
+        "times": "保留原本的時間",
+        "warning": "原本的複製可能已經儲存。可以安全地重試，或以您目前的選擇開始新的複製。新的複製會再加一份份量。",
+        "legacyTitle": "偵測到較舊的伺服器",
+        "legacy": "這個伺服器可能只會複製您選擇的一部分。重試可能造成重複項目。再次複製前，請先查看日誌。",
+        "all": "所有餐別",
+        "retry": "重試原本的複製",
+        "new": "開始新的複製",
+        "continue": "繼續",
+        "replayed": "已經儲存，沒有新增任何項目。",
+        "toDate": "將餐別複製到日期",
+        "refreshDiary": "再次複製前，請重新整理您的日誌。",
+        "result": "已複製餐別：{{copied}} · 已略過空白餐別：{{skipped}}",
+        "uncertain": "無法確認複製結果。請查看日誌，或重試原本的複製。"
+    },
+    "mealTypes": {
+        "defaultLabel": "{{name}}（預設）",
+        "customLabel": "{{name}}（自訂）"
+    },
+    "shoppingList": {
+        "title": "採購清單",
+        "addPlaceholder": "新增項目，例如 2 公升牛奶",
+        "addLabel": "新增項目",
+        "add": "新增",
+        "inBasket": "已放入購物籃（{{number}}）",
+        "clearTicked": "清除已勾選",
+        "clearAll": "清空清單",
+        "fromRecipe": "用於 {{recipe}}",
+        "remove": "移除 {{name}}",
+        "addRecipe": "將食材加入採購清單",
+        "addedRecipe": "已加入您的採購清單",
+        "errors": {
+            "full": "您的採購清單已滿。",
+            "generic": "無法變更採購清單。",
+            "tooLarge": "此數量對清單而言太大。",
+            "unavailable": "此食譜有食材無法讀取。"
+        },
+        "description": "可從食譜頁面加入，或在此輸入項目。",
+        "loadError": "無法載入採購清單。",
+        "empty": "沒有要買的東西。可在此新增項目，或從食譜頁面加入。",
+        "clearAllConfirm": "要清空整個清單嗎？不論是否已勾選？",
+        "retry": "再試一次"
     }
 }
