@@ -869,7 +869,9 @@
         "nodeJs": "Node.js",
         "express": "Express",
         "postgreSQL": "PostgreSQL",
-        "applicationVersion2": "應用程式版本：<strong>{{version}}</strong>"
+        "applicationVersion2": "應用程式版本：<strong>{{version}}</strong>",
+        "joinOurCommunityOnDiscord2": "加入我們的 Discord 社群：<site>discord.gg/vcnMT5cPEA</site>",
+        "forMoreInformationVisitThe2": "如需更多資訊，請前往 <site>GitHub 儲存庫</site>。"
     },
     "exercise": {
         "title": "運動項目",
@@ -2105,7 +2107,8 @@
                 "saveError": "請檢查伺服器設定與帳戶連線，然後重試.",
                 "adminTitle": "Open Food Facts 貢獻",
                 "serverGateLabel": "允許在此伺服器上進行 Open Food Facts 貢獻",
-                "serverGateHelp": "此伺服器開關可啟用手動貢獻。每位使用者在發布前必須預覽並確認一個產品與自己的照片。全域憑證是選用的備用方案，供沒有個人帳戶的使用者使用."
+                "serverGateHelp": "此伺服器開關可啟用手動貢獻。每位使用者在發布前必須預覽並確認一個產品與自己的照片。全域憑證是選用的備用方案，供沒有個人帳戶的使用者使用.",
+                "onlyDataYouEnteredFrom2": "僅可提交您從實體包裝輸入的資料。Open Food Facts 以 ODbL 與 Database Contents License 發布結構化資料，您自己的照片則以 CC BY-SA 發布。每次提交都需分別確認資料與照片權利。<site>貢獻者條款</site>"
             },
             "yazio": {
                 "unofficialApiTitle": "⚠️ 非官方 API — 使用風險自負",
@@ -2128,7 +2131,8 @@
                 "fitbit": "Fitbit 開發者主控台",
                 "oura": "Oura 開發者入口網站",
                 "googlehealth": "Google Cloud 主控台",
-                "polar": "Polar AccessLink 管理後台"
+                "polar": "Polar AccessLink 管理後台",
+                "huawei": "HUAWEI Developers 控制台"
             },
             "coros": {
                 "regionLabel": "COROS 地區",
@@ -3038,7 +3042,25 @@
             "garminServiceUnreachable": "無法連線到 Garmin 服務",
             "garminServiceUnreachableDescription": "SparkyFitness 無法連線到 Garmin 服務，因此無法同步 Garmin 資料。請檢查 Garmin 微服務是否運行中。",
             "hevyDaily": "每日 21:00",
-            "hevyDailyHelp": "每日 Hevy 同步會在您 SparkyFitness 時區 21:00 或之後執行。僅 21:00 或之後成功同步，才計入當晚。自動同步需供應商啟用。"
+            "hevyDailyHelp": "每日 Hevy 同步會在您 SparkyFitness 時區 21:00 或之後執行。僅 21:00 或之後成功同步，才計入當晚。自動同步需供應商啟用。",
+            "enterHuaweiClientID": "輸入 Huawei Client ID",
+            "enterHuaweiClientSecret": "輸入 Huawei Client Secret",
+            "copyCallbackUrl": "複製回呼 URL",
+            "openFoodFactsIsA3": "Open Food Facts 是社群維護的資料庫，支援多語言。Sparky 會依您在 SparkyFitness 設定的語言自動查詢產品。如需更多資訊，請前往 <site>Open Food Facts 入口網站</site>，或參閱 <link2>Open Food Facts 翻譯 Wiki</link2> 了解語言支援。",
+            "getYourAppIDAnd3": "請至 <site>Nutritionix 開發者入口</site> 取得您的 App ID 與 App Key。",
+            "getYourClientIDAnd3": "請至 <site>Fatsecret 平台儀表板</site> 的 <strong>REST API OAuth 2.0 認證資料</strong> 取得您的 Client ID 與 Client Secret（不是 OAuth 1.0 的 Consumer Key／Secret）。",
+            "getYourAPIKeyFrom4": "請至 <site>USDA FoodData Central API 指南</site> 取得您的 API Key。",
+            "withingsIntegrationUsesOAuth2You3": "Withings 整合使用 OAuth2。新增提供者後會重新導向至 Withings 授權。<br/>在您的 <site>Withings 開發者儀表板</site> 中，必須將回呼 URL 設為：",
+            "fitbitIntegrationUsesOAuth2You3": "Fitbit 整合使用 OAuth2。新增提供者後會重新導向至 Fitbit 授權。<br/>在您的 <site>Fitbit 開發者儀表板</site> 中，必須將回呼 URL 設為：",
+            "ouraIntegrationUsesOAuth2You3": "Oura 整合使用 OAuth2。新增提供者後會重新導向至 Oura 授權。<br/>在您的 <site>Oura 開發者入口</site> 中，必須將回呼 URL 設為：",
+            "huaweiIntegrationUsesOAuth2You": "Huawei Health 使用您自己的 Huawei 應用程式。新增提供者後會重新導向至 Huawei 授權。<br/>在 <site>HUAWEI Developers 控制台</site> 中，必須將應用程式的回呼 URL 設為完全相同：",
+            "stravaIntegrationUsesOAuth2You3": "Strava 整合使用 OAuth2。新增或更新提供者後會重新導向至 Strava 授權。<br/>在您的 <site>Strava API 儀表板</site> 中，必須將「Authorization Callback Domain」設為：",
+            "googleHealthIntegrationUsesOAuth23": "Google Health 整合使用 OAuth2。儲存後，請在提供者卡片點按 <strong>連接</strong> 授權。<br/>在您的 <site>Google Cloud Console</site> 中，OAuth 2.0 Web 應用程式用戶端必須有這個回呼 URL：",
+            "ifYourActiveLanguageIn3": "若您在 SparkyFitness 的語言不受支援，API 查詢將預設使用英文。詳情請參閱官方入口 <site>瑞士食物成分資料庫</site>。",
+            "theCanadianNutrientFileCNF3": "加拿大營養檔案（CNF）包含加拿大衛生部依 <site>加拿大政府開放資料授權</site> 發布的資料。免費、公開，且無需憑證。支援語言為 <strong>英文（en）</strong> 與 <strong2>法文（fr）</strong2>。",
+            "forMoreDetailsSeeThe3": "詳情請參閱 <site>加拿大營養檔案（加拿大衛生部）</site> 官方入口。",
+            "theFreeExerciseDBProvider3": "Free Exercise DB 提供者是公開、免費，且無需憑證。它會直接從 <site>GitHub 上 yuhonas/free-exercise-db</site> 的社群儲存庫取得動作資料。",
+            "theWgerProviderIsPublic3": "wger 提供者是公開、免費，且無需憑證。它會直接從官方 <site>wger 專案網站</site> 取得運動與動作資料。"
         },
         "externalProviderList": {
             "dragToReorderProvider": "拖曳以重新排序供應商",
@@ -3131,7 +3153,11 @@
             "mcpServerToolCount_other": "對話可使用 {{count}} 個工具",
             "mcpServerSendsUserId": "會告知伺服器誰在對話",
             "importingCatalogFoodsUnknownTotal": "正在匯入目錄：已處理 {{processed}} 種食物",
-            "mcpServerTrustsResults": "未經提問即按其結果加入食物"
+            "mcpServerTrustsResults": "未經提問即按其結果加入食物",
+            "supportedLanguagesEnglishEnGerman2": "支援語言：<strong>英文（en）</strong>、<strong2>德文（de）</strong2>、<strong3>法文（fr）</strong3> 與 <strong4>義大利文（it）</strong4>。若您的語言不受支援，將預設使用英文。<site>瑞士食物成分資料庫</site>",
+            "fetchesExerciseDataDirectlyFrom3": "直接從 <site>GitHub 上 yuhonas/free-exercise-db</site> 的社群儲存庫取得動作資料。",
+            "theWgerProviderIsPublic3": "wger 提供者是公開、免費，且無需憑證。它會直接從官方 <site>wger 專案網站</site> 取得運動與動作資料。",
+            "forMoreDetailsOrTo3": "如需更多資訊或管理整合，請前往 <site>{{label}}</site>。"
         },
         "providerSpecificFields": {
             "appURL": "App URL",
@@ -3162,7 +3188,16 @@
             "europeMcpeuCorosComNot": "歐洲（mcpeu.coros.com）<span>（尚未測試）</span>",
             "mainlandChinaMcpcnCorosCom": "中國大陸（mcpcn.coros.com）<span>（尚未測試）</span>",
             "ensureLocalUrl": "若在本機測試，也請確保你的本機 URL 正確。",
-            "stravaCallbackNote": "注意：伺服器上的 Strava 回呼 URL 設定為：<strong>{{value}}</strong>"
+            "stravaCallbackNote": "注意：伺服器上的 Strava 回呼 URL 設定為：<strong>{{value}}</strong>",
+            "openFoodFactsIsA3": "Open Food Facts 是社群維護的資料庫，支援多語言。Sparky 會依您在 SparkyFitness 設定的語言自動查詢產品。如需更多資訊，請前往 <site>Open Food Facts 入口網站</site>，或參閱 <link2>Open Food Facts 翻譯 Wiki</link2> 了解語言支援。",
+            "thisIntegrationUsesOAuth2You3": "此整合使用 OAuth2。新增或更新提供者後會重新導向至提供者授權。<br/>在您的 <site>{{dashboard}}</site> 中，必須將回呼 URL 設為：",
+            "stravaIntegrationUsesOAuth2You3": "Strava 整合使用 OAuth2。新增或更新提供者後會重新導向至 Strava 授權。<br/>在您的 <site>Strava API 儀表板</site> 中，必須將「Authorization Callback Domain」設為：",
+            "getYourAppIDAnd3": "請至 <site>Nutritionix 開發者入口</site> 取得您的 App ID 與 App Key。",
+            "noteForFatsecretYouNeed3": "注意：Fatsecret 需要在您的 Fatsecret 開發者帳戶中將 <strong>您的公網 IP</strong> 加入白名單，最多可能需要 24 小時。<br/>請至 <site>Fatsecret 平台儀表板</site> 的 <strong2>REST API OAuth 2.0 認證資料</strong2> 取得您的 Client ID 與 Client Secret（不是 OAuth 1.0 的 Consumer Key／Secret）。",
+            "getYourAPIKeyFrom4": "請至 <site>USDA FoodData Central API 指南</site> 取得您的 API Key。",
+            "ifYourActiveLanguageIn3": "若您在 SparkyFitness 的語言不受支援，API 查詢將預設使用英文。詳情請參閱官方入口 <site>瑞士食物成分資料庫</site>。",
+            "theFreeExerciseDBProvider3": "Free Exercise DB 提供者是公開、免費，且無需憑證。它會直接從 <site>GitHub 上 yuhonas/free-exercise-db</site> 的社群儲存庫取得動作資料。",
+            "theWgerProviderIsPublic3": "wger 提供者是公開、免費，且無需憑證。它會直接從官方 <site>wger 專案網站</site> 取得運動與動作資料。"
         },
         "waterContainerManager": {
             "food": "食物",
@@ -3420,6 +3455,10 @@
             },
             "recipesTab": {
                 "label": "食譜分頁"
+            },
+            "seasonal": {
+                "title": "季節效果",
+                "description": "聖誕節前後下雪、新年放煙火，以及期間在日誌顯示的年度回顧。"
             }
         },
         "foodProviders": {
@@ -3496,8 +3535,8 @@
             "testFailed": "Webhook 測試失敗。"
         },
         "bls": {
-            "dialogTitle": "德國聯邦食品代碼（Bundeslebensmittelschlüssel）批量匯入",
-            "dialogDescription": "於此實例匯入或更新德國聯邦食品代碼（Bundeslebensmittelschlüssel）食物目錄，使其可像其他食物提供者一樣搜尋。",
+            "dialogTitle": "德國營養資料庫（BLS）大量匯入",
+            "dialogDescription": "在此執行個體匯入或更新德國營養資料庫（BLS）食物目錄，之後即可像其他食物提供者一樣搜尋。",
             "importingProgress": "正在匯入目錄…",
             "processed2": "已處理：<processed>{{processed}}</processed> / <total>{{total}}</total>",
             "processedOnly": "已處理：<processed>{{processed}}</processed>",
@@ -3515,13 +3554,17 @@
             "uploadHelp": "選擇從 blsdb.de 下載的 BLS ZIP 壓縮檔。",
             "catalogBusy": "目錄正在完成處理，稍後即可再次使用「開始匯入」與「刪除」。",
             "licenceNotice": "食物資料來自 Max Rubner-Institut（Bundeslebensmittelschlüssel，BLS），採用 <1>創用 CC 姓名標示 4.0（CC BY 4.0）</1> 授權。",
-            "providerCardLicence": "包含 Max Rubner-Institut（Bundeslebensmittelschlüssel，BLS）發布的資訊，採用 <1>創用 CC 姓名標示 4.0（CC BY 4.0）</1> 授權。支援語言：<3>德文（de）</3> 與 <5>英文（en）</5>。<7>Bundeslebensmittelschlüssel（BLS）</7>",
+            "providerCardLicence": "Bundeslebensmittelschlüssel（BLS）由 Max Rubner-Institut 發布，採用 <1>創用 CC 姓名標示 4.0（CC BY 4.0）</1> 授權。支援語言：<3>德文（de）</3> 與 <5>英文（en）</5>。",
             "clearCatalog": "刪除 BLS 目錄",
             "startImport": "開始匯入",
             "confirmDeleteTitle": "刪除 BLS 目錄？",
             "confirmDeleteDesc": "會從此實例移除已匯入的 BLS 版本；日記中已記錄的食物會保留為快照。",
             "importFailedToStart": "無法開始匯入。",
-            "deleteFailed": "無法刪除目錄。"
+            "deleteFailed": "無法刪除目錄。",
+            "needArchive": "沒有檔案？",
+            "downloadArchiveLink": "下載官方 BLS ZIP（14 MB）",
+            "providerSpecificDescription": "德國營養資料庫（Bundeslebensmittelschlüssel，BLS）由 Max Rubner-Institut 發布，採用 <1>創用 CC 姓名標示 4.0（CC BY 4.0）</1> 授權。免費、公開，且無需憑證。支援語言為 <3>德文（de）</3> 與 <5>英文（en）</5>。",
+            "providerSpecificPortal": "詳情請參閱官方 <1>Max Rubner-Institut BLS 網站</1>。"
         },
         "chatWrite": {
             "title": "Sparky 想變更您的資料時",
@@ -4764,7 +4807,7 @@
         "enterHeight": "輸入身高單位",
         "bodyFatPercentage": "體脂率 %",
         "useRecent": "套用最新數值",
-        "useMostRecentForCalculation": "取用最新的體重、身高、腰圍、頸圍、臀圍計算體脂",
+        "useMostRecentForCalculation": "空白的體重、身高、腰圍、頸圍與臀圍，將使用您上次記錄的數值計算體脂",
         "enterBodyFatPercentage": "手動輸入體脂率數值",
         "calculate": "計算",
         "notesOptional": "備註（選填）",
@@ -4925,8 +4968,11 @@
                 "obesity_1": "肥胖一級",
                 "obesity_2": "肥胖二級",
                 "obesity_3": "肥胖三級"
-            }
-        }
+            },
+            "recordedBodyFat": "此日已有體脂數值，因此不顯示估算。計算將使用您記錄的數值。"
+        },
+        "bodyFatProfileRequired": "請在個人檔案設定性別以使用此計算。",
+        "bodyFatUncomputable": "這些數據無法算出有效的體脂率。請檢查腰圍、頸圍、身高與臀圍數值。"
     },
     "sleepTimelineEditor": {
         "sleepTimeline": "睡眠階段時間軸",
@@ -8504,7 +8550,15 @@
         "garminWaterPushNow": "立即傳送飲水",
         "garminWaterPushResult": "已傳送 {{count}} 天",
         "garminWaterPushRunError": "無法將飲水傳送到 Garmin。",
-        "garminWaterPushToggleError": "無法儲存 Garmin 飲水設定。"
+        "garminWaterPushToggleError": "無法儲存 Garmin 飲水設定。",
+        "huaweiLinkError": "無法連結 Huawei Health 帳戶。",
+        "huaweiLinkSuccess": "已成功連結 Huawei Health 帳戶！",
+        "huaweiCallback": {
+            "processing": "正在處理 Huawei Health 授權...",
+            "cancelled": "Huawei 授權已取消。",
+            "missingAuthorizationCodeInCallback": "Huawei 未授權此應用程式。請確認您在 HUAWEI Developers 的應用程式已通過指南列出的所有權限。",
+            "huaweiOAuthError": "Huawei Health OAuth 錯誤"
+        }
     },
     "mealCreation": {
         "convertToMeal": "從日記建立餐點",
@@ -10573,7 +10627,7 @@
         },
         "useBls": {
             "blsImport": "BLS 匯入",
-            "importStartedSuccessfully": "匯入已成功開始。",
+            "importStartedSuccessfully": "匯入正在背景執行，請等待顯示為已完成。",
             "importError": "匯入錯誤",
             "blsCatalogDeleted": "BLS 目錄已刪除",
             "catalogRemovedSuccessfully": "BLS 目錄已從此實例移除。",
@@ -10892,7 +10946,8 @@
         "donTShowAgainFor": "此版本不再顯示",
         "published2": "發布時間：{{value}}",
         "iAcknowledgeThatThisRelease2": "我確認此版本包含<span>破壞性變更</span>，且我已閱讀相關變更。",
-        "toConfirmYouUnderstandPlease2": "為確認你已了解，請在下方輸入<strong>BREAKING</strong>："
+        "toConfirmYouUnderstandPlease2": "為確認你已了解，請在下方輸入<strong>BREAKING</strong>：",
+        "viewOnGitHub3": "在 GitHub 查看：<site>{{htmlUrl}}</site>"
     },
     "oidcCallback": {
         "completingSecureLogin": "正在完成安全登入…",
@@ -13996,7 +14051,8 @@
         "notDueToday": "今日未到期（{{count}}）",
         "streak": "🔥 {{count}}",
         "streakAria": "連續 {{count}} 天",
-        "showNotes": "備註"
+        "showNotes": "備註",
+        "empty2": "尚無例行項目。請在 <site>設定 → 自訂分類</site> 將是／否分類設為例行項目。"
     },
     "fueling": {
         "title": "補給計畫",
@@ -14263,5 +14319,56 @@
         "empty": "沒有要買的東西。可在此新增項目，或從食譜頁面加入。",
         "clearAllConfirm": "要清空整個清單嗎？不論是否已勾選？",
         "retry": "再試一次"
+    },
+    "seasonal": {
+        "posterLabel": "SparkyFitness 祝您聖誕快樂、新年快樂"
+    },
+    "yearInReview": {
+        "summarySleep": "平均睡眠",
+        "volume": "舉起 {{amount}}",
+        "distance": "完成 {{amount}}",
+        "bestMonth": "最佳月份：{{month}}",
+        "favouriteWeekday": "最喜歡的日子：{{day}}",
+        "topFoods": "記錄最多",
+        "summary": "您的年度數字",
+        "summaryVolume": "舉起重量",
+        "summaryDistance": "距離",
+        "summaryStreak": "最長連續",
+        "summaryFoodDays": "有記錄食物的天數",
+        "summarySteps": "步數",
+        "previousYear": "上一年",
+        "nextYear": "下一年",
+        "open": "年度回顧",
+        "title": "您的 {{year}}",
+        "titleSoFar": "您 {{year}} 年至今",
+        "description": "您今年的運動、連續紀錄、食物、步數與睡眠",
+        "loadError": "無法載入您的年度資料。",
+        "empty": "今年記錄的資料還不足。",
+        "previous": "上一張",
+        "next": "下一張",
+        "cardTitle": "您的 {{year}} 回顧",
+        "dismiss": "關閉",
+        "workouts": "運動",
+        "workoutsLabel_one": "workout logged",
+        "workoutsLabel_other": "次運動記錄",
+        "activeHours_one": "{{hours}} active hour",
+        "activeHours_other": "{{hours}} 小時活動",
+        "consistency": "持續度",
+        "streakLabel_one": "day in a row, your longest streak",
+        "streakLabel_other": "天連續，您的最長紀錄",
+        "trainedDays_one": "You trained on {{count}} day",
+        "trainedDays_other": "您在 {{count}} 天有訓練",
+        "favourites": "最愛動作",
+        "onDays_one": "on {{count}} day",
+        "onDays_other": "於 {{count}} 天",
+        "food": "食物日誌",
+        "foodLabel_one": "day with food logged",
+        "foodLabel_other": "天有記錄食物",
+        "stepsAndSleep": "步數與睡眠",
+        "stepsLabel_one": "step",
+        "stepsLabel_other": "步",
+        "hoursMinutes": "{{hours}} 小時 {{minutes}} 分",
+        "sleepLabel": "平均睡眠",
+        "view": "查看"
     }
 }
