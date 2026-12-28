@@ -17,7 +17,8 @@
         "labs": "Wyniki badań",
         "challenges": "Wyzwania",
         "immunizations": "Szczepienia",
-        "journal": "Pamiętnik"
+        "journal": "Pamiętnik",
+        "social": "Społeczność"
     },
     "aboutDialog": {
         "title": "O SparkyFitness",
@@ -1696,7 +1697,8 @@
         "boneMass2": "Masa kostna ({{weightUnit}})",
         "bmr2": "BMR ({{energyUnitString}})",
         "value": "Wartość ({{value}})",
-        "rawSeriesValue": "Wartość"
+        "rawSeriesValue": "Wartość",
+        "actualRestS": "Faktyczny odpoczynek (s)"
     },
     "moodReports": {
         "loading": "Ładowanie...",
@@ -2241,7 +2243,9 @@
             "statusAccepted": "Czeka na Ciebie",
             "acceptHint": "Dostęp zaczyna się dopiero po zaakceptowaniu. Zobaczą prośbę po zalogowaniu.",
             "coachPreset": "Ustawienie trenera: tylko raporty, 3 miesiące",
-            "confirm": "Potwierdź {{email}}"
+            "confirm": "Potwierdź {{email}}",
+            "canViewSocial": "Może widzieć moje wpisy w Społeczności oznaczone jako Rodzina",
+            "seesSocial": "Widzi wpisy rodzinne"
         },
         "customCategories": {
             "title": "Własne kategorie",
@@ -3743,6 +3747,13 @@
                 "discardChanges": "Odrzuć zmiany w przepisie",
                 "paused": "Książka przepisów jest wyłączona. Włącz ją ponownie, aby kontynuować szkic.",
                 "description": "Pokazuj szczegóły przepisów, filtry, instrukcje gotowania oraz import z linku, tekstu lub zdjęcia. Zapisane posiłki pozostają dostępne po wyłączeniu."
+            },
+            "social": {
+                "description": "Tablica, na której udostępniasz wpisy, posiłki i treningi obserwującym, rodzinie lub wszystkim na tym serwerze. Wyłączenie ukrywa ją; Twoje wpisy pozostają."
+            },
+            "repCounting": {
+                "description": "Naucz aplikację własnego ruchu z filmu, aby liczyła powtórzenia. Funkcja w wersji beta.",
+                "title": "Liczenie powtórzeń"
             }
         },
         "foodProviders": {
@@ -4228,7 +4239,8 @@
         "challenges": {
             "title": "Wyzwania",
             "label": "Zezwalaj na wyzwania i rankingi grupowe na tym serwerze",
-            "help": "Użytkownicy mogą rozpoczynać wyzwania, zapraszać innych kodem i widzieć nawzajem swoje wyniki, nigdy swoje dzienniki. Po wyłączeniu wyzwania są ukryte, a punktacja się zatrzymuje; nic nie jest usuwane."
+            "help": "Użytkownicy mogą rozpoczynać wyzwania, zapraszać innych kodem i widzieć nawzajem swoje wyniki, nigdy swoje dzienniki. Po wyłączeniu wyzwania są ukryte, a punktacja się zatrzymuje; nic nie jest usuwane.",
+            "description": "Włączaj lub wyłączaj wyzwania i rankingi grupowe."
         },
         "customFoodSource": {
             "title": "Własne źródło produktów",
@@ -4288,6 +4300,24 @@
             "title": "Konta dzieci",
             "label": "Zezwalaj na nowe konta dzieci",
             "help": "Domyślnie wyłączone. Wyłączenie tej opcji zatrzymuje tworzenie nowych kont dzieci i nowych rodziców. Istniejące konta dzieci i ich rodzice nadal działają. Akceptowanie kont dzieci może nakładać obowiązki prawne, takie jak COPPA lub RODO, na osobę prowadzącą serwer."
+        },
+        "social": {
+            "enable": "Zezwól na Społeczność na tym serwerze",
+            "contact": "Kontakt w sprawie zgłoszeń",
+            "words": "Zablokowane słowa, jedno w wierszu",
+            "reports": "Otwarte zgłoszenia",
+            "reportedPhoto": "Zgłoszone zdjęcie",
+            "noReports": "Brak otwartych zgłoszeń.",
+            "hide": "Ukryj treść",
+            "resolve": "Oznacz jako rozwiązane",
+            "dismiss": "Odrzuć",
+            "title": "Społeczność",
+            "contactHelp": "Adres e-mail lub imię. Ludzie widzą go razem z zasadami społeczności, gdy dołączają do Społeczności, aby wiedzieć, z kim się skontaktować w razie problemu.",
+            "description": "Włączaj lub wyłączaj Społeczność, blokuj słowa i odpowiadaj na zgłoszenia.",
+            "openReports_one": "{{count}} otwarte zgłoszenie",
+            "openReports_other": "{{count}} open reports",
+            "openReports_few": "{{count}} otwarte zgłoszenia",
+            "openReports_many": "{{count}} otwartych zgłoszeń"
         }
     },
     "goals": {
@@ -7884,7 +7914,8 @@
             "offInMobileApp": "Obecnie wyłączone w aplikacji mobilnej",
             "offOnWebsite": "Obecnie wyłączone na stronie",
             "skip": "Pomiń ten krok",
-            "recipeBook": "Przepisy i kroki gotowania"
+            "recipeBook": "Przepisy i kroki gotowania",
+            "social": "Udostępniaj posiłki i treningi osobom na tym serwerze"
         }
     },
     "chat": {
@@ -8584,7 +8615,8 @@
             "title": "Skonfiguruj logowanie dwuetapowe",
             "description": "Twój serwer wymaga logowania dwuetapowego dla każdego konta. Skonfiguruj poniżej aplikację uwierzytelniającą lub kody e-mail, aby kontynuować.",
             "signOut": "Wyloguj się",
-            "continue": "Kontynuuj"
+            "continue": "Kontynuuj",
+            "doneCreateCodes": "Logowanie dwuetapowe jest włączone. Naciśnij „Kontynuuj”, a następnie utwórz kody odzyskiwania w Ustawieniach w sekcji Zabezpieczenia konta."
         }
     },
     "pregnancy": {
@@ -10041,7 +10073,8 @@
             "rest_many": "Odpocznij. {{count}} sek.",
             "intervalRest": "Odpocznij.",
             "nextUp": "Następne: {{name}}.",
-            "workoutComplete": "Trening ukończony."
+            "workoutComplete": "Trening ukończony.",
+            "watchCounts": "Twój zegarek zasugeruje liczbę powtórzeń."
         },
         "card": {
             "badge": "PROWADZONY",
@@ -14827,7 +14860,12 @@
             "other": "Zmieniono Twoje konto",
             "by": "przez {{name}}",
             "description": "Kto i co zrobił z Twoim kontem",
-            "title": "Historia konta"
+            "title": "Historia konta",
+            "sampleDataAdded": "Zastąpiono Twoje dane danymi przykładowymi",
+            "sampleDataRemoved": "Usunięto Twoje dane",
+            "parentConfirmed": "Potwierdzono rodzica",
+            "contactConfirmed": "Potwierdzono zaufany kontakt",
+            "contactWaitChanged": "Zmieniono okres oczekiwania"
         },
         "invite": {
             "title": "Skonfiguruj swoje konto",
@@ -14838,5 +14876,295 @@
     },
     "foodUnit": {
         "loggedAs": "Zostanie to zapisane jako {{amount}} {{unit}}. Tylko właściciel produktu może dodać do niego jednostkę."
+    },
+    "social": {
+        "errors": {
+            "handleTaken": "Ta nazwa użytkownika jest już zajęta.",
+            "blockedWord": "Ten tekst zawiera słowo niedozwolone na tym serwerze.",
+            "rateLimited": "To dużo w krótkim czasie. Spróbuj ponownie później.",
+            "childAudience": "To konto może udostępniać wpisy rodzinie lub zachować je jako prywatne.",
+            "childFollow": "Konta dzieci nie mają obserwujących.",
+            "cannotRepost": "Tego wpisu nie można udostępnić ponownie.",
+            "photoTimeout": "Przetwarzanie zdjęcia trwało zbyt długo. Spróbuj ponownie.",
+            "invalidPhoto": "Użyj maksymalnie 10 zdjęć JPEG, PNG, GIF lub WebP o rozmiarze do 10 MB.",
+            "emptyPost": "Wpis jest pusty.",
+            "notFound": "To nie jest już dostępne.",
+            "generic": "Coś poszło nie tak. Spróbuj ponownie.",
+            "postChanged": "Ten wpis zmienił się od chwili otwarcia. Zamknij to okno i edytuj go ponownie.",
+            "tooMany": "Wpis może zawierać maksymalnie 10 zdjęć i 4 wpisy dziennika.",
+            "threadFull": "Ten wpis osiągnął limit komentarzy."
+        },
+        "card": {
+            "protein": "Białko",
+            "carbs": "Węglowodany",
+            "fat": "Tłuszcz",
+            "distance": "Dystans",
+            "time": "Czas",
+            "pace": "Tempo",
+            "volume": "Objętość",
+            "exercises": "Ćwiczenia",
+            "record": "Rekord osobisty",
+            "heartRate": "Średnie tętno {{bpm}} bpm",
+            "exercise": "Ćwiczenie",
+            "bodyWeight": "Masa ciała",
+            "route": "Trasa",
+            "records_one": "{{count}} rekord osobisty",
+            "records_other": "{{count}} personal records",
+            "records_few": "{{count}} rekordy osobiste",
+            "records_many": "{{count}} rekordów osobistych",
+            "hoursMinutes": "{{hours}} godz. {{minutes}} min",
+            "minutes": "{{minutes}} min"
+        },
+        "edited": "edytowano",
+        "hidden": "Ukryte przez administratora",
+        "like": "Polub",
+        "reply": "Odpowiedz",
+        "report": {
+            "title": "Zgłoś",
+            "spam": "Spam",
+            "harassment": "Nękanie lub prześladowanie",
+            "hate": "Mowa nienawiści",
+            "violence": "Przemoc lub groźby",
+            "sexual": "Treści seksualne",
+            "selfHarm": "Samookaleczanie lub zaburzenia odżywiania",
+            "other": "Coś innego",
+            "sent": "Zgłoszenie wysłane do administratora.",
+            "description": "Administrator serwera sprawdza zgłoszenia. Osoba nie dowie się, kto ją zgłosił.",
+            "details": "Szczegóły (opcjonalnie)",
+            "send": "Wyślij zgłoszenie"
+        },
+        "cancelEdit": "Anuluj edycję",
+        "cancelReply": "Anuluj odpowiedź",
+        "writeComment": "Napisz komentarz",
+        "send": "Wyślij",
+        "share": {
+            "nutrition": "Kalorie i makroskładniki",
+            "photo": "Zdjęcie",
+            "items": "Co było w posiłku",
+            "sets": "Ćwiczenia i najlepsze serie",
+            "route": "Trasa (przycięte końce)",
+            "calories": "Kalorie",
+            "heartRate": "Tętno",
+            "notes": "Notatki do treningu",
+            "macros": "Makroskładniki",
+            "exercise": "Czas ćwiczeń",
+            "bodyWeight": "Masa ciała",
+            "title": "Co widzą inni"
+        },
+        "composer": {
+            "editTitle": "Edytuj wpis",
+            "repostTitle": "Udostępnij ponownie",
+            "title": "Nowy wpis",
+            "description": "Napisz wpis i wybierz, kto go zobaczy.",
+            "audience": "Kto może to zobaczyć",
+            "text": "Treść wpisu",
+            "placeholder": "Jak Ci poszło? Wpisz @, aby kogoś oznaczyć.",
+            "place": "Miejsce",
+            "placeHint": "Gdzie to było?",
+            "removePlace": "Usuń miejsce",
+            "removePhoto": "Usuń zdjęcie",
+            "altText": "Opis zdjęcia",
+            "removeCard": "Usuń",
+            "emoji": "Emoji",
+            "photo": "Zdjęcie",
+            "diary": "Z dziennika",
+            "checkIn": "Wpis dnia",
+            "post": "Opublikuj",
+            "code": "Kod",
+            "link": "Link",
+            "linkAddress": "Adres URL",
+            "addLink": "Dodaj link",
+            "pictureMissing": "Opublikowano bez zdjęcia z dziennika, którego nie udało się skopiować.",
+            "pictureType": "Zdjęcia muszą być w formacie JPEG, PNG, GIF lub WebP.",
+            "pictureSize": "Każde zdjęcie może mieć maksymalnie 10 MB.",
+            "pictureCount": "Wpis może zawierać maksymalnie {{max}} zdjęć.",
+            "pictureHint": "Możesz też wkleić zdjęcia lub przeciągnąć je tutaj."
+        },
+        "picker": {
+            "title": "Dodaj z dziennika",
+            "description": "Wpis zachowuje kopię. Późniejsze zmiany w dzienniku nie modyfikują go.",
+            "date": "Dzień",
+            "failed": "Nie udało się wczytać dziennika.",
+            "empty": "Tego dnia nic nie zapisano.",
+            "day": "Mój dzień",
+            "shareDay": "Udostępnij podsumowanie dnia"
+        },
+        "empty": {
+            "following": "Jeszcze nic tu nie ma. Napisz wpis lub znajdź osoby do obserwowania.",
+            "everyone": "Pojawiają się tu tylko wpisy udostępnione wszystkim. Gdy piszesz wpis, wybierasz, kto go zobaczy pod Twoim nazwiskiem.",
+            "saved": "Pojawiają się tu zapisane wpisy.",
+            "author": "Brak wpisów do wyświetlenia.",
+            "liked": "Pojawiają się tu polubione wpisy.",
+            "commented": "Pojawiają się tu wpisy z Twoimi komentarzami."
+        },
+        "feedFailed": "Nie udało się wczytać wpisów.",
+        "loadMore": "Pokaż więcej",
+        "noNotifications": "Nic nowego.",
+        "accept": "Zaakceptuj",
+        "decline": "Odrzuć",
+        "remove": "Usuń",
+        "follow": "Obserwuj",
+        "requested": "Wysłano prośbę",
+        "unfollow": "Przestań obserwować",
+        "unblock": "Odblokuj",
+        "unmute": "Wyłącz wyciszenie",
+        "search": "Szukaj osób po nazwie lub nazwie użytkownika",
+        "noPeople": "Nikogo nie znaleziono.",
+        "requests": "Prośby o obserwację",
+        "following": "Obserwowani",
+        "followers": "Obserwujący",
+        "muted": "Wyciszeni",
+        "blocked": "Zablokowani",
+        "openPhoto": "Otwórz zdjęcie",
+        "photo": "Zdjęcie",
+        "seeLess": "Pokaż mniej",
+        "seeMore": "Pokaż więcej",
+        "postMenu": "Opcje wpisu",
+        "mute": "Wycisz {{name}}",
+        "block": "Zablokuj {{name}}",
+        "unavailable": "Ten wpis nie jest dostępny.",
+        "comments": "Komentarze",
+        "repost": "Udostępnij ponownie",
+        "save": "Zapisz wpis",
+        "deleteTitle": "Usunąć ten wpis?",
+        "blockDescription": "Żadne z Was nie będzie widziało drugiego w Społeczności.",
+        "deleteDescription": "Jego komentarze, polubienia i zdjęcia zostaną usunięte razem z nim.",
+        "blockConfirm": "Zablokuj",
+        "profile": {
+            "edit": "Edytuj profil",
+            "name": "Nazwa wyświetlana",
+            "handle": "Nazwa użytkownika",
+            "handleHint": "Od 3 do 30 liter, cyfr lub podkreśleń.",
+            "bio": "O mnie",
+            "openFollow": "Pozwalaj obserwować się bez pytania",
+            "hideNutrition": "Ukrywaj kalorie i makroskładniki w wpisach innych osób",
+            "posts": "Wpisy",
+            "liked": "Polubione",
+            "commented": "Skomentowane",
+            "onlyYou": "Tylko Ty widzisz tę listę."
+        },
+        "leave": "Opuść Społeczność",
+        "leaveTitle": "Opuścić Społeczność?",
+        "leaveDescription": "Twój profil, wpisy, zdjęcia, komentarze i polubienia zostaną usunięte. Tej operacji nie można cofnąć.",
+        "rules": {
+            "title": "Zasady społeczności",
+            "respect": "Traktuj innych z życzliwością. Bez nękania i mowy nienawiści.",
+            "content": "Bez treści seksualnych, przemocy i nielegalnych treści oraz bez spamu.",
+            "health": "Nie promuj niebezpiecznych diet ani samookaleczania.",
+            "privacy": "Publikuj zdjęcia tylko osób, które wyraziły na to zgodę.",
+            "contact": "Kontakt w sprawie zgłoszeń: {{contact}}",
+            "accept": "Akceptuję te zasady"
+        },
+        "join": {
+            "button": "Dołącz do Społeczności",
+            "title": "Dołącz do Społeczności",
+            "description": "Udostępniaj treningi i posiłki osobom na tym serwerze. Dopóki nie dołączysz, nikt nie może Cię znaleźć, a Twój dziennik pozostaje prywatny."
+        },
+        "shareToSocial": "Udostępnij w Społeczności",
+        "ownOnly": "Społeczność jest dostępna tylko dla Twojego konta.",
+        "disabled": "Społeczność jest wyłączona na tym serwerze.",
+        "people": "Osoby",
+        "notifications": "Powiadomienia",
+        "yourProfile": "Twój profil",
+        "prompt": "Udostępnij trening, posiłek lub myśl",
+        "audience": {
+            "public": "Wszyscy",
+            "followers": "Obserwujący",
+            "family": "Rodzina",
+            "private": "Tylko ja",
+            "publicHint": "Każdy na tym serwerze",
+            "followersHint": "Zaakceptowane przez Ciebie osoby",
+            "familyHint": "Osoby z dostępem rodzinnym do Twoich wpisów",
+            "privateHint": "Nikt inny"
+        },
+        "saved": "Zapisane",
+        "findPeople": "Znajdź osoby",
+        "notification": {
+            "followRequest": "poprosił(a) o możliwość obserwowania Cię",
+            "follow": "zaczął/zaczęła Cię obserwować",
+            "followAccepted": "zaakceptował(a) Twoją prośbę o obserwację",
+            "postLike": "polubił(a) Twój wpis",
+            "commentLike": "polubił(a) Twój komentarz",
+            "comment": "skomentował(a) Twój wpis",
+            "reply": "odpowiedział(a) na Twój komentarz",
+            "mention": "wspomniał(a) o Tobie",
+            "repost": "udostępnił(a) ponownie Twój wpis"
+        },
+        "postCount_one": "wpis",
+        "postCount_other": "Posts",
+        "postCount_few": "wpisy",
+        "postCount_many": "wpisów",
+        "followerCount_one": "obserwujący",
+        "followerCount_other": "Followers",
+        "followerCount_few": "obserwujących",
+        "followerCount_many": "obserwujących",
+        "loadFailed": "Nie udało się tego wczytać.",
+        "emoji": {
+            "search": "Szukaj emoji",
+            "none": "Nie znaleziono emoji.",
+            "smileys": "Emotikony",
+            "gestures": "Dłonie i serca",
+            "activity": "Sport",
+            "food": "Jedzenie i napoje",
+            "nature": "Przyroda",
+            "objects": "Przedmioty"
+        },
+        "feedEnd": "To wszystko, co tu jest.",
+        "suggestions": "Osoby na tym serwerze",
+        "nobodyElse": "Nikt jeszcze nie dołączył. Osoby pojawią się tutaj, gdy dołączą do Społeczności."
+    },
+    "repCounting": {
+        "video": {
+            "tooBig": "Wybierz film mniejszy niż 500 MB.",
+            "noPerson": "Nie znaleziono osoby na tym filmie.",
+            "tooLong": "Przytnij film do 2 minut.",
+            "cannotOpen": "Ta przeglądarka nie może otworzyć tego filmu. Użyj aplikacji lub pliku MP4.",
+            "failed": "Nie udało się odczytać tego filmu w tej przeglądarce.",
+            "choose": "Film z około 10 powtórzeniami",
+            "reading": "Odczytywanie filmu… {{percent}}%"
+        },
+        "review": {
+            "tooFew": "Potrzebne jest co najmniej 5 wyraźnych powtórzeń",
+            "tooSmall": "Ten staw ledwo się poruszył",
+            "saveFailed": "Nie udało się zapisać wzorca",
+            "position": "Pozycja na filmie",
+            "add": "Dodaj powtórzenie",
+            "remove": "Usuń powtórzenie",
+            "joint": "Staw",
+            "side": "Strona",
+            "angle": "Ujęcie",
+            "trueCount": "Wykonane powtórzenia",
+            "mismatch": "Wykonano {{done}}, ale zaznaczono {{marked}}. Dodaj lub usuń oznaczenia.",
+            "save": "Zapisz jako mój wzorzec",
+            "counted": "Liczba policzonych powtórzeń: {{count}}. Czy to się zgadza?",
+            "adjust": "Dostosuj"
+        },
+        "guide": {
+            "titleFor": "Wzorzec ruchu dla {{name}}",
+            "privacyWeb": "Twój film pozostaje w tej przeglądarce. Nie jest przesyłany ani przechowywany. Używaj tylko filmów, do których masz prawo.",
+            "saved": "Używany jest zapisany wzorzec.",
+            "reset": "Przywróć domyślny",
+            "title": "Wzorzec ruchu",
+            "summary": "Liczba powtórzeń do nauki: {{count}}. Staw: {{joint}}. Ujęcie: {{view}}."
+        },
+        "joint": {
+            "knee": "Kolano",
+            "hip": "Biodro",
+            "elbow": "Łokieć",
+            "shoulder": "Bark"
+        },
+        "side": {
+            "clearer": "Wyraźniejsza strona",
+            "left": "Lewa",
+            "right": "Prawa"
+        },
+        "view": {
+            "front": "Przód",
+            "diagonal": "Ukośnie",
+            "side": "Bok"
+        },
+        "export": {
+            "title": "Eksportuj nagranie"
+        }
     }
 }
