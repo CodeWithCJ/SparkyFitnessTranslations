@@ -5750,26 +5750,6 @@
             "timestamp": "Znacznik czasu"
         }
     },
-    "testQuickLog": {
-        "title": "Zapisz wynik testu",
-        "ovulation": "Owulacja (test LH)",
-        "pregnancy": "Ciąża (test ciążowy)",
-        "recent": "Ostatnio zapisane testy",
-        "testLogged": "Wynik testu zapisany",
-        "logFailed": "Nie udało się zapisać wyniku testu",
-        "removeFailed": "Nie udało się usunąć wyniku testu",
-        "results": {
-            "negative": "Negatywny",
-            "low": "Niski",
-            "high": "Wysoki",
-            "peak": "Szczyt",
-            "faint": "Blada kreska",
-            "positive": "Pozytywny"
-        },
-        "ovulationShort": "Owulacja",
-        "pregnancyShort": "Ciąża",
-        "entryTitle": "{{type}} · {{result}}"
-    },
     "bumpPhotos": {
         "title": "Zdjęcia brzucha",
         "add": "Dodaj zdjęcie",
@@ -8817,11 +8797,9 @@
                 "hrv": "HRV"
             },
             "loadFailed": "Nie udało się wczytać Twojej gotowości.",
-            "outOf": "gotowość ze 100",
             "fitness": "Wydolność",
             "fatigue": "Zmęczenie",
             "formLabel": "Forma",
-            "title": "Gotowość i forma",
             "warning": {
                 "respiration": "Twoje tempo oddechu ostatniej nocy było znacznie powyżej normy. To ogranicza dzisiejszy wynik; nie jest diagnozą.",
                 "skinTemperature": "Temperatura skóry była znacznie powyżej Twojej normy przez dwie noce z rzędu. To ogranicza dzisiejszy wynik; nie jest diagnozą."
@@ -8833,8 +8811,7 @@
                 "weekRange": "{{current}} {{unit}} przez ostatnie {{recent}} nocy; Twoja norma to {{low}}–{{high}} {{unit}} (z {{count}} nocy)",
                 "weekLearning": "{{current}} {{unit}} przez ostatnie {{recent}} nocy; Twoja dotychczasowa norma to {{baseline}} {{unit}} (z {{count}} nocy)",
                 "lastNight": "ostatniej nocy {{value}} {{unit}}"
-            },
-            "subtitleRecovery": "Jak wygląda dziś Twoja regeneracja: nocne HRV i tętno spoczynkowe z ostatnich 7 nocy na tle Twojej normy oraz niedawny sen. Forma treningowa jest pokazana poniżej, ale nie jest oceniana."
+            }
         },
         "volume": {
             "title": "Tygodniowa objętość mięśniowa",
@@ -11031,11 +11008,7 @@
         "spike": "Znacznie powyżej Twojej normy",
         "takeRest": "Zrób dzień odpoczynku lub łatwą sesję.",
         "ready": "Jesteś wypoczęty i gotowy.",
-        "explain": "Sumuje, jak długo i jak ciężkie były Twoje treningi. Norma to Twoja średnia z 4 tygodni. Słupki pokazują ostatnie 4 tygodnie; zielony to ten tydzień.",
-        "readiness": "Gotowość {{score}}",
-        "readinessHigh": "gotowy/gotowa na mocną sesję",
-        "readinessModerate": "da radę przy normalnej sesji",
-        "readinessLow": "dziś lżej"
+        "explain": "Sumuje, jak długo i jak ciężkie były Twoje treningi. Norma to Twoja średnia z 4 tygodni. Słupki pokazują ostatnie 4 tygodnie; zielony to ten tydzień."
     },
     "paceReference": {
         "title": "Twoje tempo wyścigu",
@@ -14087,7 +14060,6 @@
             "include": "Uwzględnij {{name}}",
             "nothingNew": "Nie zapisano nic nowego. Te szczepienia były już zapisane.",
             "pickFailed": "Nie udało się otworzyć tego pliku.",
-            "reviewHint": "Sprawdź szczepienia z dokumentem. Te, które masz już zapisane na ten dzień, są domyślnie odznaczone.",
             "saveCount_one": "Zapisz {{count}} szczepienie",
             "saveCount_few": "Zapisz {{count}} szczepienia",
             "saveCount_many": "Zapisz {{count}} szczepień",

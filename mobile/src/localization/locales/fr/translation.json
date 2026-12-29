@@ -7508,26 +7508,6 @@
             "standardFormatLabels": "Les codes-barres des produits comptent 8 à 14 chiffres ; les étiquettes de magasin, comme les codes Amazon, peuvent aussi contenir des lettres."
         }
     },
-    "testQuickLog": {
-        "title": "Enregistrer un test",
-        "ovulation": "Ovulation (test LH)",
-        "pregnancy": "Grossesse (test urinaire)",
-        "recent": "Tests récents",
-        "testLogged": "Test enregistré",
-        "logFailed": "Impossible d'enregistrer le test",
-        "removeFailed": "Impossible de supprimer le test",
-        "results": {
-            "negative": "Négatif",
-            "low": "Bas",
-            "high": "Élevé",
-            "peak": "Pic",
-            "faint": "Trait pâle",
-            "positive": "Positif"
-        },
-        "ovulationShort": "Ovulation",
-        "pregnancyShort": "Grossesse",
-        "entryTitle": "{{type}} · {{result}}"
-    },
     "addSheetActions": {
         "noServerTitle": "Aucun serveur connecté",
         "configureForExercise": "Configurez la connexion au serveur dans les paramètres pour ajouter un exercice.",
@@ -8505,11 +8485,9 @@
                 "hrv": "VFC"
             },
             "loadFailed": "Impossible de charger votre disposition.",
-            "outOf": "disposition sur 100",
             "fitness": "Condition",
             "fatigue": "Fatigue",
             "formLabel": "Forme",
-            "title": "Disposition et forme",
             "warning": {
                 "respiration": "Votre fréquence respiratoire de la nuit dernière était nettement au-dessus de votre niveau habituel. Cela plafonne le score du jour ; ce n'est pas un diagnostic.",
                 "skinTemperature": "Votre température cutanée est nettement au-dessus de votre niveau habituel depuis deux nuits de suite. Cela plafonne le score du jour ; ce n'est pas un diagnostic."
@@ -8521,8 +8499,7 @@
                 "weekRange": "{{current}} {{unit}} sur les {{recent}} dernières nuits ; votre plage habituelle va de {{low}} à {{high}} {{unit}} (sur {{count}} nuits)",
                 "weekLearning": "{{current}} {{unit}} sur les {{recent}} dernières nuits ; votre niveau habituel jusqu'ici est de {{baseline}} {{unit}} (sur {{count}} nuits)",
                 "lastNight": "nuit dernière {{value}} {{unit}}"
-            },
-            "subtitleRecovery": "Votre niveau de récupération aujourd'hui : VFC nocturne et FC au repos des 7 dernières nuits comparées à votre niveau habituel, et sommeil récent. La forme d'entraînement est affichée ci-dessous mais n'entre pas dans le score."
+            }
         },
         "volume": {
             "title": "Volume musculaire hebdomadaire",
@@ -9108,11 +9085,7 @@
         "spike": "Nettement au-dessus de l'habituel",
         "takeRest": "Prenez un jour de repos ou faites une séance facile.",
         "ready": "Vous êtes reposé et prêt.",
-        "explain": "Cumule la durée et l'intensité de vos séances. « Habituel » correspond à votre moyenne sur 4 semaines. Les barres montrent les 4 dernières semaines ; la verte correspond à cette semaine.",
-        "readiness": "Disposition {{score}}",
-        "readinessHigh": "prêt pour une séance difficile",
-        "readinessModerate": "bien pour une séance normale",
-        "readinessLow": "doucement aujourd'hui"
+        "explain": "Cumule la durée et l'intensité de vos séances. « Habituel » correspond à votre moyenne sur 4 semaines. Les barres montrent les 4 dernières semaines ; la verte correspond à cette semaine."
     },
     "routes": {
         "addTitle": "Ajouter un parcours",
@@ -13910,7 +13883,6 @@
             "include": "Inclure {{name}}",
             "nothingNew": "Rien de nouveau n'a été enregistré. Ces vaccinations étaient déjà enregistrées.",
             "pickFailed": "Impossible d'ouvrir ce fichier.",
-            "reviewHint": "Comparez les vaccins avec votre carnet. Ceux que vous avez déjà à cette date sont désactivés au départ.",
             "saveCount_one": "Enregistrer {{count}} vaccination",
             "saveCount_many": "Enregistrer {{count}} vaccinations",
             "saveCount_other": "Enregistrer {{count}} vaccinations",

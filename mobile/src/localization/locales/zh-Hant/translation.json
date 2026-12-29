@@ -5658,26 +5658,6 @@
             "timestamp": "時間戳"
         }
     },
-    "testQuickLog": {
-        "title": "記錄測試",
-        "ovulation": "排卵（OPK）",
-        "pregnancy": "驗孕（HPT）",
-        "recent": "最近記錄的測試",
-        "testLogged": "測試已記錄",
-        "logFailed": "無法記錄測試",
-        "removeFailed": "無法移除測試",
-        "results": {
-            "negative": "陰性",
-            "low": "低",
-            "high": "高",
-            "peak": "峰值",
-            "faint": "弱陽性",
-            "positive": "陽性"
-        },
-        "ovulationShort": "排卵",
-        "pregnancyShort": "驗孕",
-        "entryTitle": "{{type}} · {{result}}"
-    },
     "bumpPhotos": {
         "title": "孕肚照片",
         "add": "新增照片",
@@ -8372,11 +8352,9 @@
                 "hrv": "HRV"
             },
             "loadFailed": "無法載入您的準備度。",
-            "outOf": "準備度（滿分 100）",
             "fitness": "體能",
             "fatigue": "疲勞",
             "formLabel": "狀態",
-            "title": "準備度與狀態",
             "warning": {
                 "respiration": "您昨晚呼吸率遠高於平常。這會限制今日分數上限；但並非診斷。",
                 "skinTemperature": "您連續兩晚皮膚溫度遠高於平常。這會限制今日分數上限；但並非診斷。"
@@ -8388,8 +8366,7 @@
                 "weekRange": "最近 {{recent}} 晚 {{current}} {{unit}}；您平常為 {{low}} 至 {{high}} {{unit}}（來自 {{count}} 晚）",
                 "weekLearning": "最近 {{recent}} 晚 {{current}} {{unit}}；目前為止您平常為 {{baseline}} {{unit}}（來自 {{count}} 晚）",
                 "lastNight": "昨晚 {{value}} {{unit}}"
-            },
-            "subtitleRecovery": "看您今天恢復得如何：最近 7 晚的夜間 HRV 與靜息心率對比您平常水準，再加上近期睡眠。訓練狀態顯示於下方，但不計分。"
+            }
         },
         "paceByZone": {
             "title": "依心率區間的配速",
@@ -10556,11 +10533,7 @@
         "spike": "遠高於平常",
         "takeRest": "休息一天或做輕鬆訓練。",
         "ready": "你已休息充分並準備就緒。",
-        "explain": "累加你的訓練時長與強度。平時是你的 4 週平均。長條顯示最近 4 週；綠色為本週。",
-        "readiness": "準備度 {{score}}",
-        "readinessHigh": "可進行高強度訓練",
-        "readinessModerate": "適合一般訓練",
-        "readinessLow": "今天輕鬆一點"
+        "explain": "累加你的訓練時長與強度。平時是你的 4 週平均。長條顯示最近 4 週；綠色為本週。"
     },
     "paceReference": {
         "title": "你的比賽配速",
@@ -13527,7 +13500,6 @@
             "nothingNew": "未存入新紀錄，這些疫苗先前已記錄。",
             "pickFailed": "無法開啟該檔案。",
             "reading": "正在讀取您的紀錄…",
-            "reviewHint": "請核對紀錄中的疫苗。當日已有的會預設不勾選。",
             "saveCount_other": "儲存 {{count}} 項疫苗紀錄",
             "saveFailed": "無法確認紀錄是否已儲存。重試前請先查看疫苗清單。",
             "saved_other": "已儲存 {{count}} 項疫苗紀錄",

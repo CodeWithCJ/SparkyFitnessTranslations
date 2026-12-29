@@ -5743,26 +5743,6 @@
             "timestamp": "Zeitstempel"
         }
     },
-    "testQuickLog": {
-        "title": "Test erfassen",
-        "ovulation": "Eisprung (OPK)",
-        "pregnancy": "Schwangerschaft (HPT)",
-        "recent": "Kürzlich erfasste Tests",
-        "testLogged": "Test erfasst",
-        "logFailed": "Test konnte nicht erfasst werden",
-        "removeFailed": "Test konnte nicht entfernt werden",
-        "results": {
-            "negative": "Negativ",
-            "low": "Niedrig",
-            "high": "Hoch",
-            "peak": "Höchstwert",
-            "faint": "Schwach",
-            "positive": "Positiv"
-        },
-        "ovulationShort": "Eisprung",
-        "pregnancyShort": "Schwangerschaft",
-        "entryTitle": "{{type}} · {{result}}"
-    },
     "bumpPhotos": {
         "title": "Babybauch-Fotos",
         "add": "Foto hinzufügen",
@@ -8632,11 +8612,9 @@
                 "hrv": "HRV"
             },
             "loadFailed": "Deine Trainingsbereitschaft konnte nicht geladen werden.",
-            "outOf": "Bereitschaft von 100",
             "fitness": "Fitness",
             "fatigue": "Ermüdung",
             "formLabel": "Form",
-            "title": "Bereitschaft und Form",
             "warning": {
                 "respiration": "Deine Atemfrequenz lag letzte Nacht deutlich über deinem Normalwert. Das begrenzt den heutigen Wert; es ist keine Diagnose.",
                 "skinTemperature": "Deine Hauttemperatur lag zwei Nächte in Folge deutlich über deinem Normalwert. Das begrenzt den heutigen Wert; es ist keine Diagnose."
@@ -8648,8 +8626,7 @@
                 "weekRange": "{{current}} {{unit}} in den letzten {{recent}} Nächten; dein Normalwert liegt bei {{low}} bis {{high}} {{unit}} (aus {{count}} Nächten)",
                 "weekLearning": "{{current}} {{unit}} in den letzten {{recent}} Nächten; dein bisheriger Normalwert liegt bei {{baseline}} {{unit}} (aus {{count}} Nächten)",
                 "lastNight": "letzte Nacht {{value}} {{unit}}"
-            },
-            "subtitleRecovery": "Wie erholt du heute wirkst: nächtliche HRV und Ruheherzfrequenz der letzten 7 Nächte im Vergleich zu deinen üblichen Werten sowie dein Schlaf der letzten Zeit. Die Trainingsform wird unten angezeigt, fließt aber nicht in die Bewertung ein."
+            }
         },
         "volume": {
             "title": "Wöchentliches Muskelvolumen",
@@ -10779,11 +10756,7 @@
         "spike": "Deutlich über deinem Normalwert",
         "takeRest": "Mach einen Ruhetag oder eine lockere Einheit.",
         "ready": "Du bist erholt und bereit.",
-        "explain": "Addiert, wie lange und wie hart deine Trainings waren. „Üblich“ ist dein 4-Wochen-Durchschnitt. Die Balken zeigen die letzten 4 Wochen; grün ist diese Woche.",
-        "readiness": "Bereitschaft {{score}}",
-        "readinessHigh": "bereit für eine harte Einheit",
-        "readinessModerate": "gut für eine normale Einheit",
-        "readinessLow": "heute locker angehen"
+        "explain": "Addiert, wie lange und wie hart deine Trainings waren. „Üblich“ ist dein 4-Wochen-Durchschnitt. Die Balken zeigen die letzten 4 Wochen; grün ist diese Woche."
     },
     "paceReference": {
         "title": "Dein Wettkampftempo",
@@ -13764,7 +13737,6 @@
             "include": "{{name}} übernehmen",
             "nothingNew": "Es wurde nichts Neues gespeichert. Diese Impfungen waren bereits erfasst.",
             "pickFailed": "Datei konnte nicht geöffnet werden.",
-            "reviewHint": "Gleiche die Impfungen mit deinem Nachweis ab. Bereits an diesem Tag vorhandene Einträge sind standardmäßig deaktiviert.",
             "saveFailed": "Speichern der Einträge konnte nicht bestätigt werden. Prüfe deine Impfliste, bevor du es erneut versuchst.",
             "takePhoto": "Foto aufnehmen",
             "tooLarge": "Dieses PDF ist zu groß zum Lesen (Limit: 14 MB).",
