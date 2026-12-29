@@ -1256,7 +1256,7 @@
             "copyTooltip": "复制“{{value}}”",
             "customFieldsInfo": "活动字段和值是你可以为每条运动记录添加的自定义字段.",
             "dataCleared": "所有已解析的数据已清除.",
-            "description": "上传包含你历史运动记录的 CSV 文件。系统会创建不存在的运动或预设，并导入你的记录、组数和活动详情.",
+            "description": "上传包含历史运动记录的 CSV 文件，或由 Hevy、FitNotes、Strong、StrongLifts 5x5、Fitbod、JEFIT 或 Liftosaur 导出的文件。系统会自动识别格式；如果动作或预设不存在，会创建新条目，并导入你的记录、组数和活动详情。",
             "downloadTemplate": "下载模板",
             "emptyEntryAdded": "已添加新的空条目。请填写详情.",
             "emptyFile": "所选文件为空.",
@@ -1284,7 +1284,9 @@
             "copiedToClipboard": "“{{value}}”已复制到剪贴板.",
             "importError": "导入运动历史失败。请重试.",
             "partialImportError": "部分条目无法导入：{{details}}",
-            "partialBatchesImported": "{{total}} 条中有 {{completed}} 条已在之前批次导入。"
+            "partialBatchesImported": "{{total}} 条中有 {{completed}} 条已在之前批次导入。",
+            "rowsSkippedWarning": "有 {{count}} 行无法解析，已跳过。",
+            "detectedAppHint": "检测到 {{app}} 导出文件。导入前可按需在下方调整重量／距离单位或日期格式。"
         },
         "exerciseSearch": {
             "add": "添加",
@@ -1360,7 +1362,8 @@
             "viewImages": "查看 {{name}} 的图片",
             "replaceExercise": "替换动作",
             "replaceExerciseNamed": "替换 {{name}}",
-            "sets": "{{completedSets}}／{{totalSets}} 组"
+            "sets": "{{completedSets}}／{{totalSets}} 组",
+            "columnTimeDistance": "时间与距离"
         },
         "workoutFinishSummary": {
             "title": "训练完成",
@@ -1424,7 +1427,8 @@
             "titleSynced": "关联另一个来源的同一项运动",
             "descriptionSynced": "如果其他 App 或设备也同步了这项运动，请将两者关联，热量就只计一次。两边估算都会保留。",
             "noneSynced": "今天找不到其他来源的运动。",
-            "otherWorkout": "另一项运动（{{value}}）"
+            "otherWorkout": "另一项运动（{{value}}）",
+            "replaceWarning": "这会替换现有关联。当前关联的训练将再次独立显示和计算。"
         },
         "vo2Estimate": {
             "include": "用于 VO2 max 估算",
@@ -1438,6 +1442,54 @@
             "totalHint": "记录的重量即为整体负荷。",
             "perHandHint": "记录的重量是一只哑铃，因此计算训练量时会算两次。",
             "perSideHint": "次数按每侧计算。未标明侧数的一组会视为两侧都做。"
+        },
+        "distanceUnit": {
+            "label": "距离单位",
+            "account": "与我的设置相同",
+            "km": "公里（km）",
+            "miles": "英里（mi）",
+            "m": "米（m）",
+            "hint": "这项运动的距离会使用该单位输入和显示。已记录的距离不会改变。"
+        },
+        "linkedWorkout": {
+            "bpm": "{{value}} bpm",
+            "editLink": "编辑关联",
+            "groupExercises": "运动和组数",
+            "groupRoute": "时间、距离和路线",
+            "groupHeartRate": "心率",
+            "hasRoute": "路线",
+            "thisWorkout": "这次训练",
+            "noOverlap": "这两项在时间上没有重叠。请检查是否为同一次训练。",
+            "takeFrom": "取自",
+            "added": "已自动添加",
+            "partSets": "组数",
+            "partHeartRate": "心率",
+            "partCalories": "卡路里",
+            "givesNothing": "没有使用",
+            "showEntries": "查看已关联项目",
+            "hideEntries": "隐藏已关联项目",
+            "partExercises": "运动",
+            "partTime": "时间",
+            "partDistance": "距离",
+            "avgHeartRate": "平均心率 {{value}}",
+            "more": "更多",
+            "originals": "原始项目",
+            "shownAsOne": "显示为一次训练",
+            "editEntry": "编辑 {{name}}",
+            "deleteEntry": "删除 {{name}}",
+            "chip_one": "{{count}} linked entry",
+            "chip_other": "{{count}} 個已連結項目",
+            "sets_one": "{{count}} set",
+            "sets_other": "{{count}} 組"
+        },
+        "addToSynced": {
+            "title": "添加运动",
+            "description": "会保存为你自己的训练，并关联到同步的训练。卡路里数值会保持手表测量结果。",
+            "template": "由范本开始",
+            "noTemplate": "没有范本",
+            "save": "添加训练",
+            "success": "运动已添加。",
+            "error": "添加运动失败。"
         }
     },
     "workoutPresetsManager": {
@@ -2535,7 +2587,7 @@
                 "title": "运动数据库（CSV）"
             },
             "exerciseHistory": {
-                "description": "导入过去的训练、组数、次数和重量.",
+                "description": "导入过去的训练、组数、次数和重量（支持 SparkyFitness CSV、Hevy、FitNotes、Strong、StrongLifts 5×5、Fitbod、JEFIT 和 Liftosaur）。",
                 "title": "训练历史（CSV）"
             },
             "food": {
@@ -2590,6 +2642,58 @@
             "cycle": {
                 "title": "周期记录（Flo 或 CSV）",
                 "description": "从 Flo 的数据导出或 CSV 文件导入你的经期、症状、心情和检验记录。"
+            },
+            "googleTakeout": {
+                "categories": {
+                    "calories": "每日总卡路里",
+                    "heartRate": "心率、血压和体温",
+                    "hydration": "饮水／水分",
+                    "measurements": "身体量度（体重、体脂、身高、基础代谢率）",
+                    "sleep": "睡眠时段和阶段",
+                    "steps": "每日步数",
+                    "workouts": "训练和 TCX 活动"
+                },
+                "categoryResultCounts": "已导入 {{imported}}，跳过 {{skipped}}",
+                "chunkFailedError": "第 {{current}}／{{total}} 批失败：{{message}}",
+                "conflictLabel": "如果某日已有数据",
+                "dialogDescription": "上传 Google Takeout 的 .zip 压缩包，或解压后的 Fit／Google Health 文件。压缩包会先在浏览器本地解压，再上传。",
+                "dialogTitle": "导入 Google Takeout（Google Fit／Health）",
+                "endDate": "截止日期",
+                "filesSummary": "识别到 {{recognized}} 个文件（{{minDate}} 至 {{maxDate}}）",
+                "importErrorTitle": "导入失败",
+                "importPartialTitle": "Google Takeout 导入完成，但有错误",
+                "importSuccessDescription": "你过去的 Google Fit／Google Health 数据已导入。",
+                "importSuccessTitle": "Google Takeout 导入完成",
+                "launcherDescription": "从 Google Takeout .zip 压缩包导入过去所有步数、体重、身体组成、睡眠、训练、TCX 活动摘要、心率和饮水数据。",
+                "launcherTitle": "Google Takeout（Google Fit／Health）",
+                "moreWarnings": "+{{count}} 个警告",
+                "noFilesDescription": "请选择 Google Takeout .zip 压缩包，或解压后的 .json、.csv 或 .tcx 文件。",
+                "noFilesTitle": "未找到支持的文件",
+                "oversizedRequestEntry": "已跳过 {{file}}，因为超过 7.5 MB 的单批上传限制。",
+                "oversizedZipEntry": "已跳过 {{file}}（{{size}} MB 超过每档 15 MB 限制）。",
+                "overwriteTakeout": "更新先前的 Google Takeout 导入",
+                "parseErrorTitle": "无法读取 Takeout 压缩档",
+                "readingArchive": "读取压缩档中…",
+                "resultsTitle": "导入结果",
+                "skipExisting": "跳过已有数据的日期（保护你手动记录和同步的记录）",
+                "startDate": "开始日期",
+                "startImport": "导入数据"
+            },
+            "workoutApps": {
+                "description": "上传 Hevy、FitNotes（Android 或 iOS）、Strong、StrongLifts 5×5、Fitbod、JEFIT 或 Liftosaur 的 CSV 导出文件。系统会自动识别应用格式。",
+                "done": "成功导入 {{count}} 项记录。",
+                "importButton": "导入 {{count}} 项记录",
+                "importErrorTitle": "导入失败",
+                "importSuccessDescription": "已从 {{app}} 导入 {{count}} 条运动记录。",
+                "importSuccessTitle": "训练历史已导入",
+                "launcherDescription": "自动识别并导入 Hevy、FitNotes、Strong、StrongLifts 5×5、Fitbod、JEFIT 或 Liftosaur 的训练历史 CSV。",
+                "sourceDistanceUnit": "来源档距离单位",
+                "sourceExercise": "来源运动",
+                "sourceWeightUnit": "来源档重量单位",
+                "summary": "{{entries}} 项运动记录、{{sets}} 组、{{exercises}} 种独立运动",
+                "targetExercise": "SparkyFitness 运动名称（可编辑）",
+                "title": "训练应用（Hevy、FitNotes、Strong、Liftosaur…）",
+                "unrecognized": "无法识别受支持的训练应用 CSV 格式。若有自定义字段，请改用通用的“训练历史（CSV）”导入工具。"
             }
         },
         "developerResources": {
@@ -3067,7 +3171,11 @@
             "theWgerProviderIsPublic3": "wger 提供者是公开、免费，且无需凭据。它会直接从官方 <site>wger 项目网站</site> 获取运动与动作数据。",
             "enterDexcomClientID": "输入 Dexcom 客户端 ID",
             "enterDexcomClientSecret": "输入 Dexcom 客户端密钥",
-            "dexcomIntegrationUsesOAuth2You2": "Dexcom 集成使用 OAuth2。添加供应商后，会跳转至 Dexcom 授权访问。<br/>在你的 <link>Dexcom 开发者门户</link>，必须将重定向 URI 设置为："
+            "dexcomIntegrationUsesOAuth2You2": "Dexcom 集成使用 OAuth2。添加供应商后，会跳转至 Dexcom 授权访问。<br/>在你的 <link>Dexcom 开发者门户</link>，必须将重定向 URI 设置为：",
+            "garminPersonalApiKeyRefused": "Garmin 已不再接受此密钥",
+            "garminPersonalApiStatusUnavailable": "目前无法获取 Garmin 连接状态",
+            "connectedToGarminWithApiKey": "已使用个人 API 密钥连接 Garmin",
+            "garminPersonalApiKeyReplace": "密钥会加密保存，之后不会再次显示。若要使用新密钥，请先断开连接，再重新添加 Garmin。"
         },
         "externalProviderList": {
             "dragToReorderProvider": "拖拽以重新排序服务商",
@@ -3163,7 +3271,8 @@
             "supportedLanguagesEnglishEnGerman2": "支持语言：<strong>英语（en）</strong>、<strong2>德语（de）</strong2>、<strong3>法语（fr）</strong3> 和 <strong4>意大利语（it）</strong4>。如果你的语言不受支持，将默认使用英文。<site>瑞士食物成分数据库</site>",
             "fetchesExerciseDataDirectlyFrom3": "直接从 <site>GitHub 上 yuhonas/free-exercise-db</site> 的社区仓库获取动作数据。",
             "theWgerProviderIsPublic3": "wger 提供者是公开、免费，且无需凭据。它会直接从官方 <site>wger 项目网站</site> 获取运动与动作数据。",
-            "forMoreDetailsOrTo3": "如需更多信息或管理集成，请前往 <site>{{label}}</site>。"
+            "forMoreDetailsOrTo3": "如需更多信息或管理集成，请前往 <site>{{label}}</site>。",
+            "garminPersonalApiKeyRefused": "Garmin 已不再接受此个人 API 密钥。请断开连接，并在 Garmin Connect 中创建新密钥，然后重新添加 Garmin。"
         },
         "providerSpecificFields": {
             "appURL": "App URL",
@@ -3203,7 +3312,10 @@
             "getYourAPIKeyFrom4": "请到 <site>USDA FoodData Central API 指南</site> 获取你的 API Key。",
             "ifYourActiveLanguageIn3": "如果你在 SparkyFitness 的语言不受支持，API 查询将默认使用英文。详情请参阅官方入口 <site>瑞士食物成分数据库</site>。",
             "theFreeExerciseDBProvider3": "Free Exercise DB 提供者是公开、免费，且无需凭据。它会直接从 <site>GitHub 上 yuhonas/free-exercise-db</site> 的社区仓库获取动作数据。",
-            "theWgerProviderIsPublic3": "wger 提供者是公开、免费，且无需凭据。它会直接从官方 <site>wger 项目网站</site> 获取运动与动作数据。"
+            "theWgerProviderIsPublic3": "wger 提供者是公开、免费，且无需凭据。它会直接从官方 <site>wger 项目网站</site> 获取运动与动作数据。",
+            "garminPersonalApiKey": "个人 API 密钥",
+            "enterGarminPersonalApiKey": "粘贴你的 Garmin 个人 API 密钥",
+            "garminPersonalApiKeyHelp": "在 Garmin Connect 的 <link>设置、个人 API 令牌</link>中创建密钥。Garmin 官方 API 为只读，指标少于 Garmin Connect（非官方）；不能将训练发送到手表。"
         },
         "waterContainerManager": {
             "food": "食物",
@@ -4856,7 +4968,12 @@
         "copyFuture": "更改只应用到之后的复制。",
         "askAgain": "从昨日复制时再次询问",
         "copiedYesterday": "已从昨日复制 {{meal}}",
-        "copyAtCurrentTime": "将进食时间设为当前时间"
+        "copyAtCurrentTime": "将进食时间设为当前时间",
+        "customReport": {
+            "days": "显示日数",
+            "dayCount_one": "{{count}} day",
+            "dayCount_other": "{{count}} 日"
+        }
     },
     "foodDiary": {
         "title": "饮食日记",
@@ -5765,7 +5882,14 @@
             "avgHRBpm": "平均心率（bpm）",
             "maxHRBpm": "最大心率（bpm）",
             "avgCadenceSpm": "平均步频（spm）",
-            "maxCadenceSpm": "最大步频（spm）"
+            "maxCadenceSpm": "最大步频（spm）",
+            "type": {
+                "warmup": "热身",
+                "active": "活动",
+                "recovery": "恢复",
+                "rest": "休息",
+                "cooldown": "缓和"
+            }
         },
         "noMapDataAvailable": "暂无轨迹地图数据。",
         "activityReport": {
@@ -5873,7 +5997,8 @@
             "avgSpeed": "平均速度",
             "minHrValue": "最低心率 {{bpm}} bpm",
             "avgHrValue": "平均心率 {{bpm}} bpm",
-            "maxHrValue": "最高心率 {{bpm}} bpm"
+            "maxHrValue": "最高心率 {{bpm}} bpm",
+            "runningPace": "跑步配速"
         },
         "bodyBattery": "身体体能储备值",
         "charged": "体能充沛",
@@ -6172,7 +6297,8 @@
                 "peakSymptomSeverity": "症状最高严重程度",
                 "symptomCount": "症状次数",
                 "oralCareSessions": "口腔护理次数",
-                "brushingMinutes": "刷牙时长"
+                "brushingMinutes": "刷牙时长",
+                "cuffPulse": "脉搏（血压计）"
             },
             "showTrend": "为该组数据画一条直线趋势",
             "daysUnit": "天",
@@ -6187,7 +6313,8 @@
                 "perDay": "每日 {{value}}",
                 "perWeek": "每周 {{value}}",
                 "perMonth": "每月 {{value}}",
-                "needsMore": "至少需要 3 个数据点"
+                "needsMore": "至少需要 3 个数据点",
+                "latest": "最新"
             },
             "bucket": {
                 "day": "天",
@@ -6313,7 +6440,16 @@
             "markersAuto": "自动（≤ 40 点）",
             "markersAlways": "始终显示",
             "markersHide": "隐藏",
-            "alsoShowIn": "同时显示在报告标签页"
+            "alsoShowIn": "同时显示在报告标签页",
+            "ownMeasurements": "你的量度",
+            "markMedications": "标示药物变更",
+            "markMedicationsHint": "会在药物开始、改剂量或停用的日子画线。最多 {{max}} 项。",
+            "medicationChanges": "药物变更",
+            "medStarted": "开始",
+            "medStartedAt": "开始服用 {{dose}}",
+            "medChanged": "已更改",
+            "medChangedTo": "改为 {{dose}}",
+            "medStopped": "停用"
         },
         "expenditure": {
             "title": "消耗",
@@ -6675,7 +6811,8 @@
         "showAll": "显示全部（{{count}}）",
         "sleepDebtDisclaimerPersonalized": "*睡眠债根据你的个性化睡眠需求 {{time}} 计算.",
         "total2": "总计：",
-        "asleep": "已睡（未细分）"
+        "asleep": "已睡（未细分）",
+        "restless": "翻来覆去"
     },
     "sleepAnalyticsTable": {
         "exportToCSV": "导出为 CSV 文件",
@@ -7207,7 +7344,14 @@
         "debtSurplusDesc": "你的睡眠有盈余。今晚需求会较低。",
         "trainingLoad": "训练负荷",
         "recovery": "恢复",
-        "recoveryScore": "{{score}}/100"
+        "recoveryScore": "{{score}}/100",
+        "bedtimeTonight": "今晚就寝时间",
+        "bedtimeReasonWeekday": "需在 {{wake}} 醒来，即你当天的常规起床时间；睡眠 {{hours}} 小时 {{minutes}} 分钟，另需 {{settling}} 分钟入睡。",
+        "bedtimeReasonOverall": "需在 {{wake}} 醒来，即你平时的起床时间；睡眠 {{hours}} 小时 {{minutes}} 分钟，另需 {{settling}} 分钟入睡。",
+        "bedtimeNotEnough": "睡眠夜数不足：最近 {{nightsNeeded}} 晚中有 {{nightsUsed}} 晚记录了就寝和起床时间。",
+        "bedtimeSmallStep": "比平常早少少。",
+        "bedtimeInSettings": "你设置的就寝时间：{{time}}",
+        "bedtimeChange": "更改"
     },
     "onboarding": {
         "completeSetup": "完成初始化配置",
@@ -8896,7 +9040,8 @@
             "cancelled": "Dexcom 授权已取消。",
             "dexcomOAuthError": "Dexcom OAuth 错误",
             "missingAuthorizationCodeInCallback": "回调中缺少授权码。"
-        }
+        },
+        "garminPersonalApiConnectError": "Garmin 不接受此个人 API 密钥。"
     },
     "mealCreation": {
         "convertToMeal": "从日记创建餐食",
@@ -9201,7 +9346,10 @@
             "leftShort": "左",
             "rightShort": "右",
             "bothShort": "左右"
-        }
+        },
+        "durationClock": "时长（分:秒）",
+        "durationClockPlaceholder": "分:秒",
+        "distanceSet": "第 {{setNumber}} 组距离（{{distanceUnit}}）"
     },
     "food": {
         "imagesLabel": "图片",
@@ -9679,7 +9827,8 @@
         "activityLogs": {
             "strength": "力量训练活动记录",
             "cardio": "有氧与 GPS 活动地图",
-            "all": "训练活动历史与地图"
+            "all": "训练活动历史与地图",
+            "showMore": "显示更多训练（剩余 {{count}}）"
         },
         "cardio": {
             "sessionsTitle": "时段",
@@ -11667,7 +11816,8 @@
             "meditation": "冥想",
             "food": "饮食",
             "training": "训练",
-            "body": "身体"
+            "body": "身体",
+            "bloodPressure": "血压"
         },
         "metrics": {
             "mood": "心情",
@@ -11853,7 +12003,13 @@
                 "usual": "通常介于",
                 "atOrAbove": "达到或以上 {{line}}",
                 "stretch": "时段"
-            }
+            },
+            "changedDetailLastYearDate": "过去一年，你的 {{outcome}} 平均为 {{since}}，而 {{start}} 前一年为 {{before}}（{{diff}}）。",
+            "noChangeDetailLastYearDate": "过去一年，你的 {{outcome}} 平均值为 {{since}}，而 {{start}} 前一年为 {{before}}；差异尚不足以排除偶然因素。",
+            "alreadyChangingDate": "⚠ {{metric}} 在该日期之前已有相同趋势。",
+            "medicationCaveat": "此处仅显示从该日期开始的变化，不代表 {{medication}} 导致。请勿因此自行调整药物，请咨询医生。",
+            "noMedications": "请先添加药物并记录剂量，才能使用。",
+            "otherChanges": "比较的日期还包括：{{changes}}。平均值混合了超过一种剂量。"
         },
         "stats": {
             "pTiny": "p < 0.001"
@@ -11930,7 +12086,12 @@
             "regularlyHas": "规律地，是否已经",
             "changed": "改变了？",
             "sinceHabit": "自某个习惯开始",
-            "beforeVsSince": "之前与之后"
+            "beforeVsSince": "之前与之后",
+            "sinceMedication": "自药物开始",
+            "medicationChanged": "开始、更改或停用",
+            "medicationTitle": "药物",
+            "aMedication": "一种药物",
+            "medicationChangedHas": "开始或更改，已"
         },
         "span": {
             "30d": "30 天",
@@ -13099,7 +13260,8 @@
             "daily_outlook": "每日展望",
             "weekly_review": "每周回顾",
             "training": "训练",
-            "habits": "习惯"
+            "habits": "习惯",
+            "patterns": "模式"
         },
         "descriptions": {
             "recovery": "同时查看训练和食物，让你在辛苦训练后吃够蛋白质和碳水。",
@@ -13109,7 +13271,8 @@
             "daily_outlook": "每天早上：根据睡眠和近期训练，说明今天可以冲、正常或放松。",
             "weekly_review": "每周一次：这一周表现如何，若体重趋势允许，建议新的热量目标。",
             "training": "查看你的举重，在重量可以上调或放松时提出计划调整。",
-            "habits": "一次帮一个习惯，晚上有温和提醒。"
+            "habits": "一次帮一个习惯，晚上有温和提醒。",
+            "patterns": "每周一次：对照你过去 90 天的步数、睡眠等问题，只有答案明确时才会提示。"
         },
         "when": {
             "morning": "早上",
@@ -13215,6 +13378,15 @@
             "habits": {
                 "not_done_evening": "今天尚未完成习惯",
                 "streak_win": "习惯连续记录"
+            },
+            "patterns": {
+                "sleep_energy": "睡眠和精力",
+                "sleep_mood": "睡眠和心情",
+                "meditation_mood": "冥想和心情",
+                "caffeine_sleep": "咖啡因和当晚睡眠",
+                "steps_sleep": "步数和当晚睡眠",
+                "training_hrv": "训练负荷和隔夜心率变异性",
+                "training_calories": "训练时间和进食卡路里"
             }
         },
         "templates": {
@@ -13258,6 +13430,36 @@
             },
             "habits": {
                 "streak_win": "专注习惯连续 {{focus_habit_streak_days}} 天。继续保持。"
+            },
+            "patterns": {
+                "sleep_energy": {
+                    "positive": "睡眠比平常长的夜晚之后，你的精力通常较高。按 {{days_compared}} 日比较。这个只是关联，不代表因果。",
+                    "negative": "睡眠比平常长的夜晚之后，你的精力通常较低。按 {{days_compared}} 日比较。这个只是关联，不代表因果。"
+                },
+                "sleep_mood": {
+                    "positive": "睡眠比平常长的夜晚之后，你的心情通常较好。按 {{days_compared}} 日比较。这个只是关联，不代表因果。",
+                    "negative": "睡眠比平常长的夜晚之后，你的心情通常较差。按 {{days_compared}} 日比较。这个只是关联，不代表因果。"
+                },
+                "meditation_mood": {
+                    "positive": "冥想的日子，你的心情通常较好。按 {{days_compared}} 日比较。这个只是关联，不代表因果。",
+                    "negative": "冥想的日子，你的心情通常较差。按 {{days_compared}} 日比较。这个只是关联，不代表因果。"
+                },
+                "caffeine_sleep": {
+                    "positive": "咖啡因比平常多的日子，当晚睡眠通常较长。按 {{days_compared}} 日比较。这个只是关联，不代表因果。",
+                    "negative": "咖啡因比平常多的日子，当晚睡眠通常较短。按 {{days_compared}} 日比较。这个只是关联，不代表因果。"
+                },
+                "steps_sleep": {
+                    "positive": "步数比平常多的日子，当晚睡眠通常较长。按 {{days_compared}} 日比较。这个只是关联，不代表因果。",
+                    "negative": "步数比平常多的日子，当晚睡眠通常较短。按 {{days_compared}} 日比较。这个只是关联，不代表因果。"
+                },
+                "training_hrv": {
+                    "positive": "训练负荷比平常高的日子之后，隔夜心率变异性通常较高。按 {{days_compared}} 日比较。这个只是关联，不代表因果。",
+                    "negative": "训练负荷比平常高的日子之后，隔夜心率变异性通常较低。按 {{days_compared}} 日比较。这个只是关联，不代表因果。"
+                },
+                "training_calories": {
+                    "positive": "训练时间比平常长的日子，你通常吃得较多。按 {{days_compared}} 日比较。这个只是关联，不代表因果。",
+                    "negative": "训练时间比平常长的日子，你通常吃得较少。按 {{days_compared}} 日比较。这个只是关联，不代表因果。"
+                }
             }
         },
         "answerFailed": "无法保存你的答案。",
@@ -14451,7 +14653,10 @@
         "result": "已复制餐次：{{copied}} · 已跳过空白餐次：{{skipped}}",
         "uncertain": "无法确认复制结果。请查看日记，或重试原来的复制。",
         "updateTitle": "需要更新服务器",
-        "updateServer": "请将服务器更新至 v1.14.1 或更高版本，才能复制餐食。"
+        "updateServer": "请将服务器更新至 v1.14.1 或更高版本，才能复制餐食。",
+        "selectedEntries": "已选项目",
+        "entriesResult": "已复制项目：{{copied}}",
+        "updateEntries": "请更新服务器，才能复制日志中的已选项目。"
     },
     "mealTypes": {
         "defaultLabel": "{{name}}（默认）",
@@ -14961,5 +15166,134 @@
     },
     "foodUnit": {
         "loggedAs": "将记录为 {{amount}} {{unit}}。只有食物所有者可以添加单位。"
+    },
+    "mealPlanner": {
+        "tabPlanner": "计划",
+        "tabRepeating": "重复",
+        "previousWeek": "上一星期",
+        "nextWeek": "下一星期",
+        "thisWeek": "本星期",
+        "weekOf": "{{start}} 至 {{end}}",
+        "plannedOfGoal": "{{goal}} {{unit}} 中已计划 {{planned}}",
+        "planned": "已计划 {{planned}} {{unit}}",
+        "unavailable": "已不再提供",
+        "isLogged": "已记录",
+        "log": "记录",
+        "logDay": "记录当日",
+        "remove": "移除 {{name}}",
+        "copyLastWeek": "复制上星期",
+        "fillFrom": "由重复计划填写",
+        "shopWeek": "将这一周加入购物清单",
+        "logged": "已记录到日志",
+        "loggedDay": "已将 {{number}} 记录到日志",
+        "loadError": "无法载入膳食计划。",
+        "errors": {
+            "alreadyLogged": "已经记录。",
+            "targetNotFound": "这个餐食或食物已不再提供。",
+            "templateNotFound": "找不到这个重复计划。",
+            "generic": "无法更改膳食计划。"
+        },
+        "title": "膳食计划",
+        "jumpTo": "前往日期",
+        "fill": "填写一星期",
+        "addTo": "添加到 {{day}}",
+        "addMealToPlan": "计划 {{name}}",
+        "addToPlan": "添加到计划",
+        "addDescription": "已计划的餐食需在你记录后才计入。",
+        "day": "日期",
+        "mealType": "餐次",
+        "pickFood": "选择食谱或食物",
+        "chooseAmount": "选择份量",
+        "orNote": "或添加备注",
+        "notePlaceholder": "例如：外出用餐",
+        "addNote": "添加备注"
+    },
+    "runnerRoutines": {
+        "add": "添加",
+        "after_run": {
+            "description": "小腿、腘绳肌、股四头肌和髋屈肌拉伸，每侧 30 秒，适合跑完之后做。",
+            "name": "跑完之后"
+        },
+        "before_run": {
+            "description": "摆腿、步行弓步、转踝和高抬腿，帮助你在跑步前活动身体。",
+            "name": "跑步之前"
+        },
+        "inPresets": "已在预设组合中",
+        "intro": "简短的活动度和力量训练。每项都会保存为可修改的预设组合。",
+        "minutes": "{{minutes}} 分钟",
+        "notes": {
+            "alternate": "左右交替：第一组做左边，下一组做右边。",
+            "ankles": "每个脚踝做一组。",
+            "calfRaise": "哑铃为可选器材。缓慢抬起和放下。",
+            "legSwings": "每只脚做一组。扶住物体，将脚向前、向后摆动。",
+            "lunges": "合共 20 步，每只脚 10 步。",
+            "stepUp": "每只脚 10 次。到最高点时单脚停一停，锻炼平衡。"
+        },
+        "strength_balance": {
+            "description": "臀桥、侧平板、提踵和踏阶。每星期两日，不要在高强度跑步前做。",
+            "name": "跑者力量和平衡"
+        },
+        "title": "适合跑者",
+        "added": "已添加。可在预设组合中找到。"
+    },
+    "diarySelection": {
+        "select": "选择",
+        "selectEntry": "选择 {{name}}",
+        "count": "已选 {{count}} 项",
+        "copyTitle": "复制已选项目",
+        "move": "移动",
+        "moveTitle": "移动已选项目",
+        "moveDescription": "选择日期和餐次。已记录的时间会维持不变。",
+        "moveTo": "移动到",
+        "moved": "项目已移动",
+        "deleteTitle": "删除已选项目？",
+        "deleteDescription": "已选 {{count}} 项。这个操作无法还原。"
+    },
+    "doctorReport": {
+        "open": "医生报告",
+        "title": "就医用健康报告",
+        "description": "就医时可打印，或在打印窗口选择“另存为 PDF”。",
+        "days": "涵盖日数",
+        "print": "打印或另存为 PDF",
+        "sections": {
+            "bloodPressure": "血压",
+            "medications": "药物",
+            "associations": "每次变更前后"
+        },
+        "latestWeek": "最近 7 日",
+        "wholeRange": "全部日期",
+        "averages": "平均值，mmHg",
+        "all": "所有读数",
+        "morning": "早上",
+        "evening": "晚上",
+        "readings": "读数",
+        "highestLowest": "最高 {{highest}}，最低 {{lowest}}。",
+        "averagesNote": "早上指 12:00 前，晚上从 17:00 开始。读数为已记录或同步到应用的数据。",
+        "tooFew": "读数太少",
+        "noClearChange": "没有明显变化",
+        "alreadyMoving": "此前已有相同趋势",
+        "associationNotice": "这个表显示每次变更前后的平均血压，但不代表药物导致差异：睡眠、饮食、运动、其他药物和偶然因素都可能有影响。",
+        "noComparisons": "这段时间没有药物变更可供比较。",
+        "change": "变更",
+        "systolic": "收缩压，变更前 → 变更后",
+        "diastolic": "舒张压，变更前 → 变更后",
+        "readingDays": "有读数的日数，变更前／后",
+        "associationMethod": "每日数值的平均值，单位为 mmHg。变更前的日数和变更后一样，最长一年，可能超出报告开始日期；期间亦可能有另一次变更。每边需要在至少 {{days}} 日中有 {{values}} 日有读数。",
+        "notCompared": "只比较最近 {{shown}} 次变更。",
+        "takingNow": "当前用药",
+        "strength": "剂量",
+        "dose": "剂量",
+        "noChanges": "这段时间没有开始服药、改剂量或停用药物。",
+        "date": "日期",
+        "medication": "药物",
+        "whatChanged": "变更内容",
+        "medicationsNote": "变更来自应用记录的剂量；未记录的剂量会在此处缺失。",
+        "loadFailed": "无法载入这份报告的全部内容。请关闭后再试。",
+        "noReadings": "这段时间没有血压读数。",
+        "footer": "SparkyFitness 用户自行填报的数据，不属于诊断。",
+        "chartCaption": "每日平均值，mmHg。",
+        "chartMarks": "有编号的线代表药物变更，并在下面按编号列出。",
+        "dayCount_one": "{{count}} day",
+        "dayCount_other": "{{count}} 日"
     }
 }
