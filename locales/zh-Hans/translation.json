@@ -1223,8 +1223,6 @@
             "weightDuration": "重量与时长（负重支撑）"
         },
         "importFit": {
-            "title": "导入 FIT 文件",
-            "description": "上传从你的设备或应用导出的 FIT 活动文件（一次最多 10 个）。每个文件都会成为一条包含心率、圈速和其他报告数据的日记条目。重新上传文件会更新其条目.",
             "importButton": "导入 {{count}} 个文件",
             "importing": "正在导入...",
             "successTitle": "导入完成",
@@ -2593,10 +2591,6 @@
             "food": {
                 "description": "向你的食物库添加可复用的食物（含份量和营养）.",
                 "title": "食物数据库（CSV）"
-            },
-            "garminFit": {
-                "description": "从二进制 .fit 文件导入训练和活动数据.",
-                "title": "训练活动（FIT）"
             },
             "importButton": "导入",
             "title": "数据导入",
@@ -7942,27 +7936,20 @@
             "congratsTitle": "恭喜！🎉",
             "dpo": "排卵后天数（DPO）",
             "fertileWindowChart": "受孕窗口受孕几率",
-            "hptTestTitle": "验孕（HPT）",
             "implantationDesc": "受精卵通常在排卵后 6–12 天着床。在此窗口期间，完全没有症状或出现轻微痉挛和点滴出血都是常见的。这些感觉可能与常规经前综合征（PMS）完全相同.",
             "implantationTitle": "着床窗口",
             "irregularCaveatDesc": "由于周期变化，预测可能不太准确。记录每日 BBT 和 OPK 测试将提供最精确的受孕窗口.",
             "irregularCaveatTitle": "检测到不规则周期",
             "logNegativeHpt": "记录阴性验孕结果",
             "logPositiveHpt": "记录阳性验孕结果",
-            "logTestError": "记录你的测试失败。请重试.",
             "noOvulationEstimate": "尚无排卵估算。继续记录以进行预测.",
-            "opkTestTitle": "排卵测试（OPK / LH 峰值）",
             "ovulationEstimateDetail": "排卵估算于 ",
             "pregnancyModeStubDesc": "孕期模式即将在第 4 阶段推出！届时我们会转换你的统计数据.",
             "pregnancyModeStubTitle": "孕期模式",
             "startPregnancyMode": "开始孕期模式",
             "testCountdown": "从 10 DPO 开始检测最准确（还有 {{n}} 天）。请尽量等待，以避免失望或弱阳性线混淆.",
-            "testDeleted": "测试已删除",
-            "testDeletedDesc": "已移除测试记录.",
             "testLogged": "测试已记录",
             "testLoggedDesc": "已成功记录你的测试结果.",
-            "testLoggingTitle": "排卵与验孕测试",
-            "testLogsHistory": "本周期测试记录",
             "testReady": "你已达到 {{dpo}} DPO！现在记录的验孕结果非常准确。请使用晨起第一次尿液以获得最佳浓度.",
             "twoWeekWaitTitle": "两周等待（TWW）",
             "ovulationEstimateBasis": " 基于 ",
@@ -11359,18 +11346,6 @@
     "mainLayout": {
         "sparkyFitnessLogo": "SparkyFitness 徽标"
     },
-    "ttc": {
-        "testQuickLog": {
-            "opkLH": "OPK（LH）",
-            "pregnancyHPT": "怀孕（HPT）",
-            "negative": "阴性",
-            "lowLH": "LH 偏低",
-            "highLH": "LH 偏高",
-            "peakSurge": "达峰激增",
-            "faintLine": "浅色线",
-            "positive": "阳性 ✓"
-        }
-    },
     "errors": {
         "chartErrorFallback": {
             "failedToLoadComponent": "无法加载组件",
@@ -11754,17 +11729,12 @@
         "invalidExpression": "请输入允许范围内的有效算式。"
     },
     "fitnessFatigue": {
-        "title": "准备度与状态",
         "loadFailed": "准备度与状态加载失败。",
-        "outOf": "准备度（满分 100）",
         "fitness": "体能",
         "fatigue": "疲劳",
         "form": "状态",
         "chartLabel": "过去四周状态",
         "level": {
-            "high": "可以进行高强度训练。",
-            "moderate": "适合一般训练，但不建议最高强度。",
-            "low": "尚未恢复。建议轻松一天或休息。",
             "noVitals": "恢复分数需要手表或戒指的夜间 HRV 或静息心率。同步一个即可看到分数。",
             "learningUsual": "正在学习你的平常范围。夜间请继续佩戴手表或戒指：14 晚后即会显示分数，其中最近 7 晚至少需有 3 晚数据。"
         },
@@ -11779,11 +11749,6 @@
             "sleep": "睡眠",
             "restingHeartRate": "静息心率",
             "hrv": "HRV"
-        },
-        "subtitleRecovery": "看你今天恢复得如何：最近 7 晚的夜间 HRV 和静息心率对比你平常水平，再加上近期睡眠。训练状态显示在下方，但不计分。",
-        "warning": {
-            "respiration": "你昨晚呼吸率远高于平常。这会限制今天分数上限；但不是诊断。",
-            "skinTemperature": "你连续两晚皮肤温度远高于平常。这会限制今天分数上限；但不是诊断。"
         },
         "overreaching": "训练量大时，HRV 高于平常而静息心率低于平常，也可能是过度训练的征兆，因此高分不代表完全无虞。",
         "learningShort": "学习中",
@@ -13688,7 +13653,6 @@
             "clinicalCta": "从 C-CDA（XML／zip）",
             "photoTooLarge": "照片过大无法读取（上限 6 MB）。请改用较小的照片或截图。",
             "readFailed": "无法打开该文件。",
-            "reviewHint": "请核对该记录中的疫苗。当天已有的会默认不勾选。",
             "save_other": "保存 {{count}} 项疫苗记录",
             "saveFailed": "无法保存记录，未存入任何数据。",
             "tooLarge": "文件过大无法读取（上限 14 MB）。"

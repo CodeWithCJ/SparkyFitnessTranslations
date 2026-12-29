@@ -874,10 +874,6 @@
                 "description": "Wiederverwendbare Lebensmittel (mit Portionen und Nährwerten) zu deiner Lebensmittelbibliothek hinzufügen.",
                 "title": "Lebensmitteldatenbank (CSV)"
             },
-            "garminFit": {
-                "description": "Trainings- und Aktivitätsdaten aus binären .fit-Dateien importieren.",
-                "title": "Trainingsaktivitäten (FIT)"
-            },
             "importButton": "Importieren",
             "title": "Datenimport",
             "clinical": {
@@ -2436,8 +2432,6 @@
             "statusCreated": "Importiert",
             "statusUpdated": "Aktualisiert",
             "statusFailed": "Fehlgeschlagen",
-            "title": "FIT-Dateien importieren",
-            "description": "Lade von deinem Gerät oder deiner App exportierte FIT-Aktivitätsdateien hoch (bis zu 10 gleichzeitig). Jede Datei wird zu einem Tagebucheintrag mit Herzfrequenz, Runden und anderen Berichtsdaten. Durch das erneute Hochladen einer Datei wird der Eintrag aktualisiert.",
             "importButton": "{{count}} Datei(en) importieren",
             "importing": "Importieren...",
             "successTitle": "Import abgeschlossen",
@@ -7961,28 +7955,21 @@
             "congratsTitle": "Herzlichen Glückwunsch! 🎉",
             "dpo": "Tage nach dem Eisprung (DPO)",
             "fertileWindowChart": "Empfängniswahrscheinlichkeit im fruchtbaren Fenster",
-            "hptTestTitle": "Schwangerschaftstest (HPT)",
             "implantationDesc": "Eine befruchtete Eizelle nistet sich üblicherweise 6–12 Tage nach dem Eisprung ein. In diesem Zeitraum können keine Beschwerden, leichte Krämpfe oder Schmierblutungen auftreten. Solche Anzeichen sind unspezifisch und können auch anderen Ursachen zugeordnet sein.",
             "implantationTitle": "Einnistungsfenster",
             "irregularCaveatDesc": "Vorhersagen können aufgrund von Zyklusschwankungen weniger genau sein. Das Erfassen täglicher BBT- und OPK-Tests liefert das präziseste Fruchtbarkeitsfenster.",
             "irregularCaveatTitle": "Unregelmäßiger Zyklus erkannt",
             "logNegativeHpt": "Negativen HPT erfassen",
             "logPositiveHpt": "Positiven HPT erfassen",
-            "logTestError": "Dein Test konnte nicht erfasst werden. Versuche es erneut.",
             "noOvulationEstimate": "Noch keine Schätzung des Eisprungs verfügbar. Erfasse weiter, um Vorhersagen zu treffen.",
-            "opkTestTitle": "Ovulationstest (OPK / LH-Anstieg)",
             "ovulationEstimateBasis": " basierend auf ",
             "ovulationEstimateDetail": "Der Eisprung wird geschätzt am ",
             "pregnancyModeStubDesc": "Schwangerschaftsmodus kommt bald in Phase 4! Wir werden dann deine Statistiken umstellen.",
             "pregnancyModeStubTitle": "Schwangerschaftsmodus",
             "startPregnancyMode": "Schwangerschaftsmodus starten",
             "testCountdown": "Der Test ist ab 10 DPO (in {{n}} Tagen) am genauesten. Versuche zu warten, um Enttäuschungen oder Unsicherheit durch schwache Testlinien zu vermeiden.",
-            "testDeleted": "Test gelöscht",
-            "testDeletedDesc": "Testeintrag entfernt.",
             "testLogged": "Test erfasst",
             "testLoggedDesc": "Dein Testergebnis wurde erfolgreich erfasst.",
-            "testLoggingTitle": "Ovulations- und Schwangerschaftstests",
-            "testLogsHistory": "Testeinträge in diesem Zyklus",
             "testReady": "Du hast {{dpo}} DPO erreicht! Ein jetzt erfasster Schwangerschaftstest ist sehr zuverlässig. Verwende für die höchste Konzentration den ersten Morgenurin.",
             "twoWeekWaitTitle": "Zweiwöchige Wartezeit (TWW)",
             "ovulationIsEstimatedOnBased": "Der Eisprung wird auf den <strong>{{ovulationDate}}</strong> geschätzt, basierend auf <span>{{basis}}</span>."
@@ -11417,18 +11404,6 @@
     "mainLayout": {
         "sparkyFitnessLogo": "SparkyFitness-Logo"
     },
-    "ttc": {
-        "testQuickLog": {
-            "opkLH": "Ovulationstest (LH)",
-            "pregnancyHPT": "Schwangerschaftstest (HPT)",
-            "negative": "Negativ",
-            "lowLH": "Niedriges LH",
-            "highLH": "Hohes LH",
-            "peakSurge": "LH-Peak",
-            "faintLine": "Schwache Linie",
-            "positive": "Positiv ✓"
-        }
-    },
     "errors": {
         "chartErrorFallback": {
             "failedToLoadComponent": "Komponente konnte nicht geladen werden",
@@ -11800,17 +11775,12 @@
         "invalidExpression": "Gib eine gültige Rechnung im erlaubten Bereich ein."
     },
     "fitnessFatigue": {
-        "title": "Bereitschaft und Form",
         "loadFailed": "Bereitschaft und Form konnten nicht geladen werden.",
-        "outOf": "Bereitschaft von 100",
         "fitness": "Fitness",
         "fatigue": "Ermüdung",
         "form": "Form",
         "chartLabel": "Form der letzten vier Wochen",
         "level": {
-            "high": "Bereit für eine harte Einheit.",
-            "moderate": "Gut für eine normale Einheit, aber nicht für deine härteste.",
-            "low": "Nicht erholt. Ein lockerer Tag oder Ruhe ist die bessere Wahl.",
             "noVitals": "Für die Erholung braucht es die nächtliche HRV oder die Ruheherzfrequenz von einer Uhr oder einem Ring. Synchronisiere eines davon, um deinen Wert zu sehen.",
             "learningUsual": "Deine Normalwerte werden noch ermittelt. Trag deine Uhr oder deinen Ring weiter nachts: Ein Wert erscheint nach 14 Nächten, davon mindestens 3 der letzten 7."
         },
@@ -11825,11 +11795,6 @@
             "sleep": "Schlaf",
             "restingHeartRate": "Ruheherzfrequenz",
             "hrv": "HRV"
-        },
-        "subtitleRecovery": "Wie erholt du heute wirkst: nächtliche HRV und Ruheherzfrequenz der letzten 7 Nächte im Vergleich zu deinen üblichen Werten sowie dein Schlaf der letzten Zeit. Die Trainingsform wird unten angezeigt, fließt aber nicht in die Bewertung ein.",
-        "warning": {
-            "respiration": "Deine Atemfrequenz lag letzte Nacht deutlich über deinem Normalwert. Das begrenzt den heutigen Wert; es ist keine Diagnose.",
-            "skinTemperature": "Deine Hauttemperatur lag zwei Nächte in Folge deutlich über deinem Normalwert. Das begrenzt den heutigen Wert; es ist keine Diagnose."
         },
         "overreaching": "Die HRV liegt über und die Ruheherzfrequenz unter deinem Normalwert, während das Training hart ist. Das kann auch ein Zeichen von Überlastung sein – ein hoher Wert ist also keine Entwarnung.",
         "learningShort": "Lernphase",
@@ -13737,7 +13702,6 @@
             "clinicalCta": "Aus C-CDA (XML / ZIP)",
             "photoTooLarge": "Dieses Foto ist zu groß zum Auslesen (Limit: 6 MB). Versuche ein kleineres Foto oder einen Screenshot.",
             "readFailed": "Datei konnte nicht geöffnet werden.",
-            "reviewHint": "Prüfe die Impfungen anhand deines Nachweises. Bereits für diesen Tag erfasste Einträge sind standardmäßig abgewählt.",
             "saveFailed": "Einträge konnten nicht gespeichert werden. Es wurde nichts gespeichert.",
             "tooLarge": "Diese Datei ist zu groß zum Auslesen (Limit: 14 MB).",
             "save_one": "{{count}} Impfung speichern",

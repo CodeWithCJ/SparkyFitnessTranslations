@@ -1060,10 +1060,6 @@
                 "description": "Ajoutez des aliments réutilisables (avec portions et valeurs nutritionnelles) à votre bibliothèque d'aliments.",
                 "title": "Base d'aliments (CSV)"
             },
-            "garminFit": {
-                "description": "Importez des séances et des données d'activité depuis des fichiers binaires .fit.",
-                "title": "Activités sportives (FIT)"
-            },
             "importButton": "Importer",
             "title": "Import de données",
             "clinical": {
@@ -2376,8 +2372,6 @@
             "stepCount": "Étape {{currentInstructionIndex}} de {{totalInstructions}}"
         },
         "importFit": {
-            "title": "Importer des fichiers FIT",
-            "description": "Téléversez des fichiers d'activité FIT exportés depuis votre appareil ou application (10 maximum à la fois). Chaque fichier devient une entrée de journal avec fréquence cardiaque, tours et autres données. Retéléverser un fichier met à jour son entrée.",
             "importButton": "Importer {{count}} fichier(s)",
             "importing": "Importation...",
             "successTitle": "Import terminé",
@@ -7905,28 +7899,21 @@
             "congratsTitle": "Félicitations ! 🎉",
             "dpo": "Jours post-ovulation (JPO)",
             "fertileWindowChart": "Chance de conception pendant la fenêtre de fertilité",
-            "hptTestTitle": "Test de grossesse",
             "implantationDesc": "Un ovule fécondé s'implante généralement 6 à 12 jours après l'ovulation. Pendant cette période, il est courant de ne ressentir aucun symptôme, ou de légères crampes et de petits saignements. Ils peuvent être identiques à ceux du syndrome prémenstruel.",
             "implantationTitle": "Fenêtre d'implantation",
             "irregularCaveatDesc": "Les prévisions peuvent être moins précises en raison des variations du cycle. Enregistrer chaque jour votre température basale et vos tests d'ovulation permettra d'obtenir la fenêtre de fertilité la plus précise.",
             "irregularCaveatTitle": "Cycle irrégulier détecté",
             "logNegativeHpt": "Enregistrer un test de grossesse négatif",
             "logPositiveHpt": "Enregistrer un test de grossesse positif",
-            "logTestError": "Échec de l'enregistrement du test. Veuillez réessayer.",
             "noOvulationEstimate": "Aucune estimation d'ovulation disponible pour l'instant. Continuez vos enregistrements pour obtenir une prévision.",
-            "opkTestTitle": "Test d'ovulation (pic de LH)",
             "ovulationEstimateBasis": " d'après ",
             "ovulationEstimateDetail": "Ovulation estimée le ",
             "pregnancyModeStubDesc": "Le mode grossesse arrive bientôt, en phase 4 ! Vos statistiques y seront alors transférées.",
             "pregnancyModeStubTitle": "Mode grossesse",
             "startPregnancyMode": "Démarrer le mode grossesse",
             "testCountdown": "Le test est le plus fiable à partir de 10 JPO (dans {{n}} jours). Essayez d'attendre pour éviter une déception ou le doute d'une ligne très pâle.",
-            "testDeleted": "Test supprimé",
-            "testDeletedDesc": "Entrée de test supprimée.",
             "testLogged": "Test enregistré",
             "testLoggedDesc": "Résultat du test enregistré avec succès.",
-            "testLoggingTitle": "Tests d'ovulation et de grossesse",
-            "testLogsHistory": "Tests de ce cycle",
             "testReady": "Vous êtes à {{dpo}} JPO ! Un test de grossesse fait maintenant est très fiable. Utilisez les premières urines du matin, plus concentrées.",
             "twoWeekWaitTitle": "Attente des deux semaines",
             "ovulationIsEstimatedOnBased": "L'ovulation est estimée au <strong>{{ovulationDate}}</strong> d'après <span>{{basis}}</span>."
@@ -10668,18 +10655,6 @@
             "untargetedMuscles": "Muscles non sollicités"
         }
     },
-    "ttc": {
-        "testQuickLog": {
-            "opkLH": "Ovulation (LH)",
-            "pregnancyHPT": "Grossesse (test urinaire)",
-            "negative": "Négatif",
-            "lowLH": "LH bas",
-            "highLH": "LH élevé",
-            "peakSurge": "Pic",
-            "faintLine": "Trait pâle",
-            "positive": "Positif ✓"
-        }
-    },
     "foodAssistant": {
         "state": "Préférences et tâches alimentaires",
         "error": "Impossible de mettre à jour l'état de l'assistant. Actualisez pour voir la dernière version.",
@@ -11767,17 +11742,12 @@
         "reset": "Disques et barres réinitialisés."
     },
     "fitnessFatigue": {
-        "title": "Disposition et forme",
         "loadFailed": "Échec du chargement de la disposition et de la forme.",
-        "outOf": "disposition sur 100",
         "fitness": "Condition",
         "fatigue": "Fatigue",
         "form": "Forme",
         "chartLabel": "Forme sur les quatre dernières semaines",
         "level": {
-            "high": "Prêt pour une séance difficile.",
-            "moderate": "Bien pour une séance normale, mais pas la plus dure.",
-            "low": "Pas récupéré. Une journée facile ou du repos est le meilleur choix.",
             "noVitals": "La récupération nécessite la VFC nocturne ou la FC au repos d'une montre ou d'une bague. Synchronisez-en une pour voir votre score.",
             "learningUsual": "Apprentissage de votre plage habituelle. Continuez à porter votre montre ou votre bague la nuit : un score apparaît après 14 nuits, dont au moins 3 sur les 7 dernières."
         },
@@ -11793,10 +11763,6 @@
             "restingHeartRate": "FC au repos",
             "hrv": "VFC"
         },
-        "warning": {
-            "respiration": "Votre fréquence respiratoire de la nuit dernière était nettement au-dessus de votre niveau habituel. Cela plafonne le score du jour ; ce n'est pas un diagnostic.",
-            "skinTemperature": "Votre température cutanée est nettement au-dessus de votre niveau habituel depuis deux nuits de suite. Cela plafonne le score du jour ; ce n'est pas un diagnostic."
-        },
         "overreaching": "Votre VFC est au-dessus et votre FC au repos en dessous de votre niveau habituel alors que l'entraînement est intense. Cela peut aussi être un signe de surmenage (overreaching) : un score élevé n'est donc pas un feu vert.",
         "learningShort": "Apprentissage",
         "disclaimer": "Un repère tiré de vos propres données, pas une mesure médicale. Si votre ressenti dit autre chose, fiez-vous à votre ressenti.",
@@ -11804,8 +11770,7 @@
             "weekRange": "{{current}} {{unit}} sur les {{recent}} dernières nuits ; votre plage habituelle va de {{low}} à {{high}} {{unit}} (sur {{count}} nuits)",
             "weekLearning": "{{current}} {{unit}} sur les {{recent}} dernières nuits ; votre niveau habituel jusqu'ici est de {{baseline}} {{unit}} (sur {{count}} nuits)",
             "lastNight": "nuit dernière {{value}} {{unit}}"
-        },
-        "subtitleRecovery": "Votre niveau de récupération aujourd'hui : VFC nocturne et FC au repos des 7 dernières nuits comparées à votre niveau habituel, et sommeil récent. La forme d'entraînement est affichée ci-dessous mais n'entre pas dans le score."
+        }
     },
     "runEstimates": {
         "title": "Estimations de course",
@@ -13638,7 +13603,6 @@
             "clinicalCta": "Depuis un fichier C-CDA (XML / zip)",
             "photoTooLarge": "Cette photo est trop volumineuse pour être lue (limite de 6 Mo). Essayez une photo plus petite ou une capture d'écran.",
             "readFailed": "Impossible d'ouvrir ce fichier.",
-            "reviewHint": "Comparez les vaccins avec votre carnet. Ceux que vous avez déjà à cette date sont décochés au départ.",
             "save_one": "Enregistrer {{count}} vaccination",
             "save_many": "Enregistrer {{count}} vaccinations",
             "save_other": "Enregistrer {{count}} vaccinations",

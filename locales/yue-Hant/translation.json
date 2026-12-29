@@ -1214,8 +1214,6 @@
             "stepCount": "第 {{currentInstructionIndex}} 個步驟，總共 {{totalInstructions}} 步"
         },
         "importFit": {
-            "title": "匯入 FIT 檔案",
-            "description": "上載由您嘅裝置或 App 匯出嘅 FIT 活動檔案（一次最多 10 個），每個檔案都會成為一條包含心率、圈速同其他報告數據嘅日記目項，重新上載會更新目項.",
             "importButton": "匯入 {{count}} 個檔案",
             "importing": "匯入緊…",
             "successTitle": "匯入完成",
@@ -2593,10 +2591,6 @@
             "food": {
                 "description": "向您嘅食材庫加可重用嘅食材（含份量同營養）.",
                 "title": "食材資料庫（CSV）"
-            },
-            "garminFit": {
-                "description": "由二進制 ，fit 檔案匯入訓練同活動資料.",
-                "title": "訓練活動（FIT）"
             },
             "importButton": "匯入",
             "title": "資料匯入",
@@ -7942,27 +7936,20 @@
             "congratsTitle": "恭喜！🎉",
             "dpo": "排卵後日數（DPO）",
             "fertileWindowChart": "受孕窗口受孕機率",
-            "hptTestTitle": "驗孕（HPT）",
             "implantationDesc": "受精卵通常喺排卵後 6–12 日著床.喺呢個窗口期間，完全冇症狀或者出現輕微痙攣同點滴出血都係常見.呢啲感覺可能同一般經前綜合症（PMS）完全一樣.",
             "implantationTitle": "著床窗口",
             "irregularCaveatDesc": "由於週期變化，預測可能唔係咁準.記錄每日 BBT 同 OPK 測試會提供最精確嘅受孕窗口.",
             "irregularCaveatTitle": "偵測到唔規則週期",
             "logNegativeHpt": "記錄陰性驗孕結果",
             "logPositiveHpt": "記錄陽性驗孕結果",
-            "logTestError": "記錄您嘅測試失敗.請再試.",
             "noOvulationEstimate": "仲未有排卵估算.繼續記錄進行預測.",
-            "opkTestTitle": "排卵測試（OPK / LH 峰值）",
             "ovulationEstimateDetail": "排卵估算於 ",
             "pregnancyModeStubDesc": "孕期模式即將喺第 4 階段推出！屆時我哋會轉換您嘅統計數據.",
             "pregnancyModeStubTitle": "孕期模式",
             "startPregnancyMode": "開始孕期模式",
             "testCountdown": "由 10 DPO 開始檢測最準（仲有 {{n}} 日）.請盡量等，避免失望或者弱陽性線混淆.",
-            "testDeleted": "測試已刪除",
-            "testDeletedDesc": "已移除測試記錄.",
             "testLogged": "測試已記錄",
             "testLoggedDesc": "已成功記錄您嘅測試結果.",
-            "testLoggingTitle": "排卵同驗孕測試",
-            "testLogsHistory": "本週期測試記錄",
             "testReady": "您已經到 {{dpo}} DPO！而家記錄嘅驗孕結果非常準.請用晨起第一次尿液攞最佳濃度.",
             "twoWeekWaitTitle": "兩星期等待（TWW）",
             "ovulationEstimateBasis": " 基於 ",
@@ -11359,18 +11346,6 @@
     "mainLayout": {
         "sparkyFitnessLogo": "SparkyFitness 標誌"
     },
-    "ttc": {
-        "testQuickLog": {
-            "opkLH": "OPK（LH）",
-            "pregnancyHPT": "懷孕（HPT）",
-            "negative": "陰性",
-            "lowLH": "LH 偏低",
-            "highLH": "LH 偏高",
-            "peakSurge": "達峰激增",
-            "faintLine": "淺色線",
-            "positive": "陽性 ✓"
-        }
-    },
     "errors": {
         "chartErrorFallback": {
             "failedToLoadComponent": "載入唔到元件",
@@ -11754,17 +11729,12 @@
         "invalidExpression": "請輸入範圍內有效嘅算式."
     },
     "fitnessFatigue": {
-        "title": "準備度同狀態",
         "loadFailed": "準備度同狀態載入失敗.",
-        "outOf": "準備度（100 分滿分）",
         "fitness": "體能",
         "fatigue": "疲勞",
         "form": "狀態",
         "chartLabel": "過去四星期狀態",
         "level": {
-            "high": "可以應付高強度訓練.",
-            "moderate": "一般訓練冇問題，但唔好去到最盡.",
-            "low": "未恢復。最好輕鬆一日或者休息.",
             "noVitals": "恢復分數要手錶或者戒指嘅夜間 HRV 或靜息心率。同步一個就睇到分數.",
             "learningUsual": "正在學習您嘅平常範圍。夜晚繼續戴手錶或者戒指：14 晚之後就會出分數，其中最近 7 晚最少要有 3 晚數據."
         },
@@ -11779,11 +11749,6 @@
             "sleep": "瞓覺",
             "restingHeartRate": "靜息心率",
             "hrv": "HRV"
-        },
-        "subtitleRecovery": "睇您今日恢復成點：最近 7 晚嘅夜間 HRV 同靜息心率對比您平時水平，再加近期睡眠。訓練狀態喺下面顯示，但唔計分.",
-        "warning": {
-            "respiration": "您昨晚呼吸率遠高於平常。呢個會封頂今日分數；但唔係診斷.",
-            "skinTemperature": "您連續兩晚皮膚溫度遠高於平常。呢個會封頂今日分數；但唔係診斷."
         },
         "overreaching": "訓練量重嘅時候，HRV 高過平常而靜息心率低過平常，都可能係過度訓練嘅徵兆，所以高分唔等於完全冇事.",
         "learningShort": "學習中",
@@ -13688,7 +13653,6 @@
             "clinicalCta": "由 C-CDA（XML／zip）",
             "photoTooLarge": "張相太大，讀唔到（上限 6 MB）。試細啲嘅相或者截圖.",
             "readFailed": "開唔到嗰個檔案.",
-            "reviewHint": "核對一下紀錄入面嘅疫苗。當日已經有嘅會預設唔剔.",
             "save_other": "儲存 {{count}} 項疫苗紀錄",
             "saveFailed": "儲存唔到紀錄，乜都冇存入.",
             "tooLarge": "個檔案太大，讀唔到（上限 14 MB）."

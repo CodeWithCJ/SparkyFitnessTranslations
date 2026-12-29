@@ -392,8 +392,6 @@
             "stepCount": "Krok {{currentInstructionIndex}} z {{totalInstructions}}"
         },
         "importFit": {
-            "title": "Import plików FIT",
-            "description": "Prześlij pliki aktywności FIT wyeksportowane z urządzenia lub aplikacji (maksymalnie 10 naraz). Każdy plik utworzy wpis w dzienniku z tętnem, okrążeniami i innymi danymi raportowymi. Ponowne przesłanie pliku zaktualizuje jego wpis.",
             "importButton": "Importuj pliki ({{count}})",
             "importing": "Importowanie…",
             "successTitle": "Import zakończony",
@@ -2886,10 +2884,6 @@
             "food": {
                 "description": "Dodawaj wielokrotnego użytku produkty spożywcze wraz z porcjami i wartościami odżywczymi do swojej biblioteki produktów.",
                 "title": "Baza produktów spożywczych (CSV)"
-            },
-            "garminFit": {
-                "description": "Importuj treningi i dane aktywności z binarnych plików .fit.",
-                "title": "Aktywności treningowe (FIT)"
             },
             "importButton": "Importuj",
             "title": "Import danych",
@@ -7685,32 +7679,25 @@
             "conceptionProbability": "Prawdopodobieństwo poczęcia",
             "congratsDesc": "W tym cyklu zapisano pozytywny test ciążowy. Życzymy zdrowej i szczęśliwej ciąży!",
             "noOvulationEstimate": "Nie ma jeszcze dostępnej prognozy owulacji. Kontynuuj rejestrowanie danych, aby ją przewidzieć.",
-            "opkTestTitle": "Test owulacyjny (OPK / wyrzut LH)",
             "ovulationEstimateBasis": " na podstawie ",
             "ovulationEstimateDetail": "Owulacja jest przewidywana na ",
             "pregnancyModeStubDesc": "Tryb ciąży pojawi się wkrótce w fazie 4! Wtedy przeniesiemy Twoje statystyki.",
             "pregnancyModeStubTitle": "Tryb ciąży",
             "startPregnancyMode": "Uruchom tryb ciąży",
             "testCountdown": "Testowanie jest najdokładniejsze od 10. dnia po owulacji (za {{n}} dni). Spróbuj poczekać, aby uniknąć rozczarowania lub pomyłki z bladą kreską.",
-            "testDeleted": "Test usunięto",
-            "testDeletedDesc": "Usunięto wpis testu.",
             "testLogged": "Test zapisano",
             "testLoggedDesc": "Wynik testu został pomyślnie zapisany.",
-            "testLoggingTitle": "Testy owulacyjne i ciążowe",
-            "testLogsHistory": "Wpisy testów w tym cyklu",
             "testReady": "Osiągnięto {{dpo}}. dzień po owulacji! Zapisany teraz test ciążowy jest bardzo dokładny. Użyj pierwszego porannego moczu, aby uzyskać najwyższe stężenie.",
             "twoWeekWaitTitle": "Dwutygodniowe oczekiwanie (TWW)",
             "congratsTitle": "Gratulacje! 🎉",
             "dpo": "Dni po owulacji (DPO)",
             "fertileWindowChart": "Szansa na poczęcie w oknie płodności",
-            "hptTestTitle": "Test ciążowy (HPT)",
             "implantationDesc": "Zapłodniona komórka jajowa zwykle zagnieżdża się 6–12 dni po owulacji. W tym okresie często nie odczuwa się żadnych objawów albo pojawiają się łagodne skurcze i plamienie. Mogą one być nie do odróżnienia od typowych objawów PMS.",
             "implantationTitle": "Okno implantacji",
             "irregularCaveatDesc": "Prognozy mogą być mniej dokładne z powodu zmienności cyklu. Codzienne rejestrowanie podstawowej temperatury ciała (BBT) i testów owulacyjnych (OPK) zapewni najdokładniejsze określenie okna płodności.",
             "irregularCaveatTitle": "Wykryto nieregularny cykl",
             "logNegativeHpt": "Zarejestruj negatywny wynik testu ciążowego",
             "logPositiveHpt": "Zarejestruj pozytywny wynik testu ciążowego",
-            "logTestError": "Nie udało się zarejestrować testu. Spróbuj ponownie.",
             "ovulationIsEstimatedOnBased": "Owulację oszacowano na <strong>{{ovulationDate}}</strong> na podstawie <span>{{basis}}</span>."
         },
         "hormone": {
@@ -11482,18 +11469,6 @@
     "mainLayout": {
         "sparkyFitnessLogo": "Logo SparkyFitness"
     },
-    "ttc": {
-        "testQuickLog": {
-            "opkLH": "Test owulacyjny (LH)",
-            "pregnancyHPT": "Ciąża (test ciążowy)",
-            "negative": "Negatywny",
-            "lowLH": "Niskie LH",
-            "highLH": "Wysokie LH",
-            "peakSurge": "Szczytowy wzrost",
-            "faintLine": "Słaba kreska",
-            "positive": "Pozytywny ✓"
-        }
-    },
     "errors": {
         "chartErrorFallback": {
             "failedToLoadComponent": "Nie udało się wczytać komponentu",
@@ -11878,17 +11853,12 @@
         "invalidExpression": "Wprowadź poprawne obliczenie w dozwolonym zakresie."
     },
     "fitnessFatigue": {
-        "title": "Gotowość i forma",
         "loadFailed": "Nie udało się wczytać gotowości i formy.",
-        "outOf": "gotowość ze 100",
         "fitness": "Wydolność",
         "fatigue": "Zmęczenie",
         "form": "Forma",
         "chartLabel": "Forma w ostatnich czterech tygodniach",
         "level": {
-            "high": "Gotowy/Gotowa na mocną sesję.",
-            "moderate": "W sam raz na normalną sesję, ale nie na najcięższą.",
-            "low": "Brak regeneracji. Łatwy dzień lub odpoczynek to lepszy wybór.",
             "noVitals": "Regeneracja wymaga nocnego HRV lub tętna spoczynkowego z zegarka albo pierścienia. Zsynchronizuj jedno urządzenie, aby zobaczyć wynik.",
             "learningUsual": "Poznajemy Twoją zwykłą normę. Noś zegarek lub pierścień w nocy: wynik pojawi się po 14 nocach, z czego co najmniej 3 z ostatnich 7."
         },
@@ -11903,11 +11873,6 @@
             "sleep": "Sen",
             "restingHeartRate": "Spoczynkowe tętno",
             "hrv": "HRV"
-        },
-        "subtitleRecovery": "Jak wygląda dziś Twoja regeneracja: nocne HRV i tętno spoczynkowe z ostatnich 7 nocy na tle Twojej normy oraz niedawny sen. Forma treningowa jest pokazana poniżej, ale nie jest oceniana.",
-        "warning": {
-            "respiration": "Twoje tempo oddechu ostatniej nocy było znacznie powyżej normy. To ogranicza dzisiejszy wynik; nie jest diagnozą.",
-            "skinTemperature": "Temperatura skóry była znacznie powyżej Twojej normy przez dwie noce z rzędu. To ogranicza dzisiejszy wynik; nie jest diagnozą."
         },
         "overreaching": "HRV jest powyżej, a tętno spoczynkowe poniżej Twojej normy, podczas gdy trening jest ciężki. To może też oznaczać przetrenowanie, więc wysoki wynik nie jest pełnym zielonym światłem.",
         "learningShort": "Uczenie się",
@@ -13880,7 +13845,6 @@
             "photoTooLarge": "To zdjęcie jest za duże do odczytania (limit 6 MB). Spróbuj mniejszego zdjęcia lub zrzutu ekranu.",
             "readFailed": "Nie udało się otworzyć tego pliku.",
             "reading": "Odczytywanie zapisu...",
-            "reviewHint": "Porównaj szczepienia z zapisem. Te, które masz już zapisane na ten dzień, są na początku odznaczone.",
             "save_one": "Zapisz {{count}} szczepienie",
             "save_few": "Zapisz {{count}} szczepienia",
             "save_many": "Zapisz {{count}} szczepień",
