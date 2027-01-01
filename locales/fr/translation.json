@@ -1751,7 +1751,9 @@
                 "description": "Afficher la note Nutri-Score (A à E) sur les aliments. C'est un étiquetage européen : il est donc désactivé par défaut."
             },
             "routines": {
-                "description": "Des routines de soins personnels planifiées à cocher chaque jour, avec séries et rappels dans l'application mobile."
+                "description": "Des routines de soins personnels planifiées à cocher chaque jour, avec séries et rappels dans l'application mobile.",
+                "setupAction": "Ajouter une routine",
+                "setupNote": "Les routines sont des catégories personnalisées Oui / Non. Ajoutez-les et modifiez-les dans Paramètres → Catégories personnalisées."
             },
             "recipesTab": {
                 "label": "Onglet Recettes"
@@ -1772,6 +1774,9 @@
             },
             "social": {
                 "description": "Un fil où vous partagez publications, repas et séances avec vos abonnés, votre famille ou tout le monde sur ce serveur. Le désactiver le masque ; vos publications restent."
+            },
+            "injuries": {
+                "description": "Suivez une blessure avec des notes de douleur de 0 à 10, à côté de votre course et de votre musculation."
             }
         },
         "chatMcp": {
@@ -2086,12 +2091,81 @@
         "matvaretabellen": {
             "dialogTitle": "Import de la base alimentaire norvégienne (Matvaretabellen)",
             "dialogDescription": "Importez ou mettez à jour le catalogue d'aliments Matvaretabellen sur cette instance, pour pouvoir le rechercher comme n'importe quel autre fournisseur d'aliments.",
-            "noCatalog": "Aucune édition de Matvaretabellen n'a encore été importée sur cette instance. Lancer l'import télécharge l'édition actuelle depuis matvaretabellen.no.",
+            "noCatalog": "Aucune édition de Matvaretabellen n'a encore été importée sur cette instance. Lancer l'import télécharge l'édition actuelle depuis matvaretabellen.no ; vous pouvez aussi téléverser une archive ZIP ci-dessous.",
             "clearCatalog": "Supprimer le catalogue",
             "confirmDeleteTitle": "Supprimer le catalogue Matvaretabellen ?",
             "confirmDeleteDesc": "Cela retire de cette instance l'édition de Matvaretabellen importée. Les aliments déjà enregistrés dans les journaux sont conservés tels quels.",
             "release": "Édition {{version}}.",
-            "credit": "Données alimentaires : <site>Matvaretabellen</site>, Autorité norvégienne de sécurité des aliments. Sous licence <licence>Creative Commons Attribution 4.0 (CC BY 4.0)</licence>. Adaptées pour SparkyFitness : les fibres sont ajoutées aux glucides."
+            "credit": "Données alimentaires : <site>Matvaretabellen</site>, Autorité norvégienne de sécurité des aliments. Sous licence <licence>Creative Commons Attribution 4.0 (CC BY 4.0)</licence>. Adaptées pour SparkyFitness : les fibres sont ajoutées aux glucides.",
+            "openApiLink": "Fichiers de l'API Matvaretabellen",
+            "uploadHelp": "Téléversez un ZIP contenant foods-nb.json, foods-en.json, nutrients-nb.json et nutrients-en.json.",
+            "zipFileLabel": "Archive ZIP Matvaretabellen"
+        },
+        "ausnut": {
+            "clearCatalog": "Supprimer le catalogue",
+            "confirmDeleteDesc": "Cela retire de cette instance l'édition d'AUSNUT importée. Les aliments déjà enregistrés dans les journaux sont conservés tels quels.",
+            "confirmDeleteTitle": "Supprimer le catalogue AUSNUT ?",
+            "credit": "Données alimentaires : <site>AUSNUT</site>, Food Standards Australia New Zealand (FSANZ). Sous licence <licence>Creative Commons Attribution 3.0 Australia (CC BY 3.0 AU)</licence>. Adaptées pour SparkyFitness : énergie convertie des kJ en kcal, acides gras trans des mg en g, et fibres ajoutées aux glucides disponibles.",
+            "dialogDescription": "Importez ou mettez à jour le catalogue d'aliments AUSNUT 2023 sur cette instance, pour pouvoir le rechercher comme n'importe quel autre fournisseur d'aliments.",
+            "dialogTitle": "Import de la base alimentaire australienne (AUSNUT)",
+            "downloadFileLink": "Télécharger le XLSX officiel d'AUSNUT (1,5 Mo)",
+            "noCatalog": "Aucune édition d'AUSNUT n'a encore été importée sur cette instance. Lancer l'import télécharge les profils nutritionnels et les mesures des aliments depuis foodstandards.gov.au ; vous pouvez aussi téléverser ci-dessous le fichier .xlsx des profils.",
+            "release": "Édition {{version}}.",
+            "uploadHelp": "Sélectionnez le fichier .xlsx officiel des profils nutritionnels des aliments AUSNUT 2023, issu de foodstandards.gov.au.",
+            "xlsxFileLabel": "Fichier XLSX des profils nutritionnels AUSNUT"
+        },
+        "ciqual": {
+            "clearCatalog": "Supprimer le catalogue",
+            "confirmDeleteDesc": "Cela retire de cette instance l'édition de Ciqual importée. Les aliments déjà enregistrés dans les journaux sont conservés tels quels.",
+            "confirmDeleteTitle": "Supprimer le catalogue Ciqual ?",
+            "credit": "Données alimentaires : <site>Table de composition nutritionnelle des aliments Ciqual</site>, ANSES. Sous licence <licence>Licence Ouverte Etalab 2.0</licence>. Adaptées pour SparkyFitness : les fibres sont ajoutées aux glucides disponibles.",
+            "dialogDescription": "Importez ou mettez à jour le catalogue d'aliments Ciqual de l'ANSES sur cette instance, pour pouvoir le rechercher comme n'importe quel autre fournisseur d'aliments.",
+            "dialogTitle": "Import de la table de composition nutritionnelle française (Ciqual)",
+            "downloadFileLink": "Télécharger le ZIP XML officiel de Ciqual (7,1 Mo)",
+            "noCatalog": "Aucune édition de Ciqual n'a encore été importée sur cette instance. Lancer l'import télécharge l'archive ZIP XML officielle ; vous pouvez aussi téléverser ci-dessous le fichier ZIP XML.",
+            "release": "Édition {{version}}.",
+            "uploadHelp": "Sélectionnez une archive ZIP XML de Ciqual contenant alim_*.xml, const_*.xml et compo_*.xml.",
+            "zipFileLabel": "Archive ZIP XML Ciqual"
+        },
+        "cofid": {
+            "clearCatalog": "Supprimer le catalogue",
+            "confirmDeleteDesc": "Cela retire de cette instance l'édition de CoFID importée. Les aliments déjà enregistrés dans les journaux sont conservés tels quels.",
+            "confirmDeleteTitle": "Supprimer le catalogue CoFID ?",
+            "credit": "Données alimentaires : <site>McCance and Widdowson's Composition of Foods Integrated Dataset (CoFID)</site>, Public Health England / Quadram Institute. Contient des informations du secteur public sous licence <licence>Open Government Licence v3.0</licence>. Adaptées pour SparkyFitness : les fibres sont ajoutées aux glucides disponibles.",
+            "dialogDescription": "Importez ou mettez à jour le catalogue d'aliments britannique CoFID sur cette instance, pour pouvoir le rechercher comme n'importe quel autre fournisseur d'aliments.",
+            "dialogTitle": "Import de la base alimentaire britannique (CoFID)",
+            "downloadFileLink": "Télécharger le XLSX officiel de CoFID (4,6 Mo)",
+            "noCatalog": "Aucune édition de CoFID n'a encore été importée sur cette instance. Lancer l'import télécharge le classeur actuel depuis GOV.UK ; vous pouvez aussi téléverser ci-dessous le fichier .xlsx.",
+            "release": "Édition {{version}}.",
+            "uploadHelp": "Sélectionnez le classeur .xlsx officiel de CoFID téléchargé depuis GOV.UK.",
+            "uploadSource": "Téléverser un fichier XLSX local",
+            "xlsxFileLabel": "Classeur XLSX CoFID"
+        },
+        "frida": {
+            "clearCatalog": "Supprimer le catalogue",
+            "confirmDeleteDesc": "Cela retire de cette instance la version de Frida importée. Les aliments déjà enregistrés dans les journaux sont conservés tels quels.",
+            "confirmDeleteTitle": "Supprimer le catalogue Frida ?",
+            "credit": "Données alimentaires : <site>Frida Food Data</site>, Institut national de l'alimentation, Université technique du Danemark (DTU). Sous licence <licence>Creative Commons Attribution 4.0 (CC BY 4.0)</licence>. Adaptées pour SparkyFitness : les fibres sont ajoutées aux glucides disponibles.",
+            "dialogDescription": "Importez ou mettez à jour le catalogue d'aliments Frida du DTU sur cette instance, pour pouvoir le rechercher comme n'importe quel autre fournisseur d'aliments.",
+            "dialogTitle": "Import de la base alimentaire danoise (Frida)",
+            "downloadFileLink": "Télécharger le XLSX officiel de Frida (12,6 Mo)",
+            "noCatalog": "Aucune version de Frida n'a encore été importée sur cette instance. Lancer l'import télécharge le jeu de données depuis DTU Data ; vous pouvez aussi téléverser ci-dessous le fichier .xlsx.",
+            "release": "Version {{version}}.",
+            "uploadHelp": "Sélectionnez le jeu de données .xlsx officiel de Frida téléchargé depuis DTU Data.",
+            "xlsxFileLabel": "Jeu de données XLSX Frida"
+        },
+        "opennutrition": {
+            "clearCatalog": "Supprimer le catalogue",
+            "confirmDeleteDesc": "Cela retire de cette instance le jeu de données OpenNutrition importé. Les aliments déjà enregistrés dans les journaux sont conservés tels quels.",
+            "confirmDeleteTitle": "Supprimer le catalogue OpenNutrition ?",
+            "credit": "Données alimentaires : <site>OpenNutrition</site>. Sous licence <odbl>Open Database License (ODbL v1.0)</odbl> et <dbcl>Database Contents License (DbCL v1.0)</dbcl>.",
+            "dialogDescription": "Importez ou mettez à jour le catalogue d'aliments OpenNutrition sur cette instance, pour pouvoir le rechercher comme n'importe quel autre fournisseur d'aliments.",
+            "dialogTitle": "Import en masse OpenNutrition",
+            "downloadFileLink": "Télécharger le ZIP officiel d'OpenNutrition (60 Mo)",
+            "noCatalog": "Aucun jeu de données OpenNutrition n'a encore été importé sur cette instance. Lancer l'import télécharge l'archive officielle du jeu de données ; vous pouvez aussi téléverser ci-dessous le fichier ZIP.",
+            "release": "Jeu de données {{version}}.",
+            "uploadHelp": "Sélectionnez l'archive ZIP officielle du jeu de données OpenNutrition.",
+            "archiveFileLabel": "Archive ZIP OpenNutrition"
         }
     },
     "aboutDialog": {
@@ -3696,7 +3770,8 @@
         "servingUnit_one": "portion",
         "servingUnit_other": "portions",
         "servingUnit_many": "portions",
-        "done": "Terminé"
+        "done": "Terminé",
+        "clear": "Effacer"
     },
     "diary": {
         "nutritionSummary": "Résumé nutritionnel",
@@ -4193,6 +4268,10 @@
             "dayCount_one": "{{count}} jour",
             "dayCount_other": "{{count}} jours",
             "dayCount_many": "{{count}} jours"
+        },
+        "workoutRefuel": {
+            "stepLabel": "Recharge après séance ({{percentage}} % de {{workout}} {{unit}}) :",
+            "added": "+{{amount}} {{unit}} grâce à vos séances"
         }
     },
     "foodDiary": {
@@ -4529,7 +4608,8 @@
             "sheetAlt": "Votre fiche de résultats",
             "dateInvalid": "Saisissez la date du test.",
             "dateFuture": "La date du test ne peut pas être dans le futur."
-        }
+        },
+        "chooseYesNoForNote": "Choisissez Oui ou Non pour enregistrer la note."
     },
     "sleepTimelineEditor": {
         "sleepTimeline": "Chronologie du sommeil",
@@ -6749,7 +6829,15 @@
         "calorieBurnDedupModeHint": "Quand la même séance est enregistrée ici et synchronisée depuis une montre ou une application santé, seule la source choisie est comptée. Désactivé, les deux s'additionnent.",
         "calorieBurnDedupModeOff": "Désactivé",
         "calorieBurnDedupModePreferSparky": "Privilégier les séances enregistrées dans SparkyFitness",
-        "calorieBurnDedupModePreferWearable": "Privilégier les séances synchronisées (montre, appareil)"
+        "calorieBurnDedupModePreferWearable": "Privilégier les séances synchronisées (montre, appareil)",
+        "workoutRefuel": {
+            "title": "Recharge après séance",
+            "amount": "Part à rajouter",
+            "hint": "Ajoute à votre objectif calorique une partie des séances notées dans la journée, sous forme de glucides. Les calories actives mesurées toute la journée par votre montre ne sont pas comptées. Les changements s'appliquent à partir d'aujourd'hui ; les jours précédents gardent leur réglage.",
+            "effect": "Exemple : avec {{workouts}} séances de {{workout}} par semaine, {{percentage}} % ajoute {{added}} chaque jour de séance. Les manger revient à perdre environ {{rate}} {{rateUnit}} de moins par semaine.",
+            "pausedCycling": "En pause tant que le cycle calorique est activé, car le cycle accorde déjà plus à certains jours.",
+            "unavailable": "Sans effet avec vos réglages actuels. Fonctionne avec l'objectif Adaptatif ; les objectifs Dynamique, Récupération en pourcentage et Projection de l'appareil intègrent déjà l'activité, et l'objectif Fixe ne change pas."
+        }
     },
     "sleepScience": {
         "chronotypeEarlyDesc": "Vous vous réveillez naturellement tôt et êtes plus performant le matin.",
@@ -7970,7 +8058,8 @@
             "offOnWebsite": "Actuellement désactivé sur le site web",
             "skip": "Passer cette étape",
             "recipeBook": "Recettes et étapes de cuisson",
-            "social": "Partager repas et séances avec les personnes de ce serveur"
+            "social": "Partager repas et séances avec les personnes de ce serveur",
+            "injuries": "Les blessures et la douleur ressentie"
         }
     },
     "cycle": {
@@ -8690,7 +8779,10 @@
         },
         "durationClock": "Durée (m:ss)",
         "durationClockPlaceholder": "m:ss",
-        "distanceSet": "Série de distance {{setNumber}} ({{distanceUnit}})"
+        "distanceSet": "Série de distance {{setNumber}} ({{distanceUnit}})",
+        "rpeSet": "RPE de la série {{setNumber}}",
+        "targetPace": "Allure cible (m:ss /{{unit}})",
+        "targetRpe": "RPE cible"
     },
     "warning": "Attention",
     "syncRangeDialog": {
@@ -9258,6 +9350,15 @@
                 "steady_one": "Stable sur {{count}} mois",
                 "steady_other": "Stable sur les {{count}} derniers mois",
                 "steady_many": "Stable sur les {{count}} derniers mois"
+            },
+            "zone2Trend": {
+                "note": "Tours de course uniquement, comparés à votre zone 2 actuelle ({{lower}} à {{upper}} bpm). Les sorties sans tours étiquetés sont exclues.",
+                "runs_one": "{{count}} sortie",
+                "runs_other": "{{count}} sorties",
+                "runs_many": "{{count}} sorties",
+                "latest": "Semaine du {{week}} : {{split}}",
+                "title": "Course en zone 2, 12 dernières semaines",
+                "split": "{{inZone}} % en zone 2, {{above}} % au-dessus, {{below}} % en dessous"
             }
         },
         "moreAnalysis": "Plus d'analyses",
@@ -11989,6 +12090,31 @@
             "import": "Import Matvaretabellen",
             "catalogDeleted": "Catalogue Matvaretabellen supprimé",
             "catalogRemoved": "Le catalogue Matvaretabellen a été retiré de cette instance."
+        },
+        "useAusnut": {
+            "catalogDeleted": "Catalogue AUSNUT supprimé",
+            "catalogRemoved": "Le catalogue AUSNUT a été retiré de cette instance.",
+            "import": "Import AUSNUT"
+        },
+        "useCiqual": {
+            "catalogDeleted": "Catalogue Ciqual supprimé",
+            "catalogRemoved": "Le catalogue Ciqual a été retiré de cette instance.",
+            "import": "Import Ciqual"
+        },
+        "useCofid": {
+            "catalogDeleted": "Catalogue CoFID supprimé",
+            "catalogRemoved": "Le catalogue CoFID a été retiré de cette instance.",
+            "import": "Import CoFID"
+        },
+        "useFrida": {
+            "catalogDeleted": "Catalogue Frida supprimé",
+            "catalogRemoved": "Le catalogue Frida a été retiré de cette instance.",
+            "import": "Import Frida"
+        },
+        "useOpenNutrition": {
+            "catalogDeleted": "Catalogue OpenNutrition supprimé",
+            "catalogRemoved": "Le catalogue OpenNutrition a été retiré de cette instance.",
+            "import": "Import OpenNutrition"
         }
     },
     "draggableChatbotButton": {
@@ -12964,7 +13090,8 @@
             "lh": "LH",
             "progesterone": "Progestérone",
             "prolactin": "Prolactine",
-            "tpo_antibodies": "Anticorps anti-TPO"
+            "tpo_antibodies": "Anticorps anti-TPO",
+            "glucose": "Glycémie"
         },
         "add": "Ajouter un résultat",
         "changeMarker": "Changer",
@@ -13030,7 +13157,7 @@
             },
             "chooseFile": "Choisir un PDF ou une photo",
             "introWeb": "Choisissez le PDF d'un compte rendu d'analyses, ou une photo ou une capture d'écran de celui-ci. Votre fournisseur d'IA le lit, et vous vérifiez les résultats avant tout enregistrement. Le compte rendu lui-même n'est pas conservé.",
-            "editHintWeb": "Comparez les valeurs avec votre compte rendu. Cliquez sur un nom pour changer son marqueur, son unité ou ses valeurs de référence. Chaque résultat est enregistré avec l'unité et les valeurs de référence affichées ici : celles imprimées sur le compte rendu, ou celles par défaut du marqueur si le compte rendu n'en indique pas.",
+            "editHintWeb": "Comparez les valeurs avec votre compte rendu. Chaque résultat est enregistré avec l'unité et les valeurs de référence affichées ici : celles imprimées sur le compte rendu, ou celles par défaut du marqueur si le compte rendu n'en indique pas.",
             "tooLarge": "Ce fichier est trop volumineux pour être lu (limite : 14 Mo).",
             "nothingFound": "Aucun résultat trouvé dans ce compte rendu.",
             "readFailed": "Impossible d'ouvrir ce fichier.",
@@ -13046,7 +13173,8 @@
             "editRow": "Modifier {{name}}",
             "marker": "Marqueur",
             "readAs": "Sur le compte rendu : {{text}}",
-            "valueInvalid": "Saisissez le résultat sous forme de nombre."
+            "valueInvalid": "Saisissez le résultat sous forme de nombre.",
+            "dateNotRead": "La date de l'analyse n'a pas pu être lue : la date du jour a été mise. Vérifiez-la sur votre compte rendu."
         },
         "moreActions": "Plus d'actions",
         "deleteMarker": "Supprimer le marqueur et ses résultats",
@@ -13059,7 +13187,73 @@
         "historyCutOff": "L'historique affiche au plus les {{count}} résultats les plus récents.",
         "dateInvalid": "Saisissez la date de l'analyse.",
         "refRange": "Valeurs de référence",
-        "testName": "Analyse"
+        "testName": "Analyse",
+        "byDate": {
+            "unknownMarker": "Marqueur inconnu",
+            "none": "Aucun résultat ce jour-là.",
+            "limit": "Affichage de vos 5 000 résultats les plus récents. Les jours plus anciens ne sont pas listés.",
+            "resultsOn": "Résultats du {{date}}",
+            "pick": "Date de l'analyse",
+            "days": "Jours avec résultats"
+        },
+        "rename": {
+            "name": "Nom",
+            "title": "Renommer le marqueur",
+            "builtinHint": "Ce nom n'est visible que par vous. Les comptes rendus qui l'indiquent sont rattachés à ce marqueur.",
+            "reset": "Utiliser « {{name}} »",
+            "failed": "Impossible de renommer le marqueur.",
+            "mergeInstead": "Les fusionner plutôt",
+            "taken": "Vous avez déjà un marqueur portant ce nom."
+        },
+        "move": {
+            "title": "Déplacer le résultat",
+            "confirm": "Déplacer",
+            "to": "Déplacer vers",
+            "pick": "Choisir un marqueur",
+            "done": "Déplacé vers {{name}}",
+            "failed": "Impossible de déplacer le résultat.",
+            "description": "Déplacer {{value}} du {{date}} vers un autre marqueur. Son unité et ses valeurs de référence restent inchangées."
+        },
+        "merge": {
+            "unitConflict_one": "{{count}} résultat est en {{unit}}, une autre unité. Il n'est pas converti, et le graphique affiche une seule unité à la fois.",
+            "unitConflict_other": "{{count}} résultats sont en {{unit}}, une autre unité. Ils ne sont pas convertis, et le graphique affiche une seule unité à la fois.",
+            "unitConflict_many": "{{count}} résultats sont en {{unit}}, une autre unité. Ils ne sont pas convertis, et le graphique affiche une seule unité à la fois.",
+            "sameDay": "Ces jours auront plus d'un résultat : {{days}}. Vous pourrez supprimer les doublons ensuite.",
+            "pickTarget": "Choisir un marqueur",
+            "sources": "À fusionner dedans",
+            "keep": "Conserver ce marqueur",
+            "preview": "Aperçu",
+            "confirm": "Fusionner",
+            "done_one": "{{count}} résultat déplacé vers {{name}}",
+            "done_other": "{{count}} résultats déplacés vers {{name}}",
+            "done_many": "{{count}} résultats déplacés vers {{name}}",
+            "previewMoved_one": "{{count}} résultat sera déplacé vers {{name}}.",
+            "previewMoved_other": "{{count}} résultats seront déplacés vers {{name}}.",
+            "previewMoved_many": "{{count}} résultats seront déplacés vers {{name}}.",
+            "previewDeleted_one": "{{count}} de vos marqueurs sera supprimé.",
+            "previewDeleted_other": "{{count}} de vos marqueurs seront supprimés.",
+            "previewDeleted_many": "{{count}} de vos marqueurs seront supprimés.",
+            "withThis": "Fusionner ce marqueur avec un autre",
+            "menu": "Fusionner des marqueurs…",
+            "cannotUndo": "Cette action est irréversible.",
+            "description": "Déplace tous les résultats des marqueurs cochés vers le marqueur conservé. Vos propres marqueurs fusionnés sont supprimés, et leurs noms sont mémorisés pour que les imports suivants utilisent le marqueur conservé.",
+            "title": "Fusionner des marqueurs",
+            "failed": "La fusion n'est peut-être pas terminée. Vos marqueurs ont été actualisés ; vérifiez-les avant de réessayer."
+        },
+        "fasting": {
+            "label": "À jeun ?",
+            "unknown": "Non renseigné",
+            "yes": "À jeun",
+            "reportLabel": "Ces prélèvements ont-ils été faits à jeun ?",
+            "filter": "Afficher les résultats",
+            "rowHint": "Le compte rendu indique pour certains résultats s'ils ont été faits à jeun ou non ; ils sont enregistrés ainsi. Un choix ci-dessus s'applique à tous les résultats.",
+            "no": "Pas à jeun",
+            "all": "Tous"
+        },
+        "view": {
+            "byDate": "Par date",
+            "byMarker": "Par marqueur"
+        }
     },
     "recipeImport": {
         "inactive": "Inactif",
@@ -14465,7 +14659,10 @@
             "thirtyDays": "30 jours",
             "title": "Historique",
             "loadFailed": "Impossible de charger l'historique de vos scores.",
-            "empty": "Aucun score pour cette période pour l'instant."
+            "empty": "Aucun score pour cette période pour l'instant.",
+            "showDailyValues": "Afficher les valeurs quotidiennes",
+            "viewHistory": "Voir l'historique",
+            "refreshFailed": "Impossible d'actualiser l'historique. Affichage des dernières données chargées."
         },
         "scoreStages": {
             "recovery": {
@@ -14525,7 +14722,8 @@
             "dailyAverageShort": "Moy. quot.",
             "lateAverage": "Affichée à part des données enregistrées le matin.",
             "currentReference": "Plage de référence actuelle",
-            "laterSync": "Les mises à jour du sommeil arrivées ensuite donneraient {{score}}. Votre score du matin est enregistré."
+            "laterSync": "Les mises à jour du sommeil arrivées ensuite donneraient {{score}}. Votre score du matin est enregistré.",
+            "scaleShort": "Autour de 50, c'est normal pour vous."
         },
         "recoveryV4": {
             "days": "{{count}} j",
@@ -14565,7 +14763,31 @@
         "componentScore": "{{score}} / 100",
         "accessibleScore": "{{score}} sur 100. {{status}}",
         "sparkySleepContributors": "Détail du sommeil selon Sparky",
-        "sleepDeviceShort": "Score de l'appareil"
+        "sleepDeviceShort": "Score de l'appareil",
+        "strainComparison": {
+            "select": "Comparer avec l'effort",
+            "refreshFailed": "Impossible d'actualiser l'effort quotidien.",
+            "noRecovery": "Aucun score de récupération du matin sur cette période.",
+            "dailyStrain": "Effort quotidien",
+            "loading": "Chargement de l'effort quotidien…",
+            "loadFailed": "Impossible de charger l'effort quotidien.",
+            "title": "Récupération du matin et effort quotidien",
+            "rangeLimit": "Choisissez 7 ou 30 jours pour comparer avec l'effort.",
+            "noStrain": "Aucun score d'effort quotidien sur cette période.",
+            "day": "Jour",
+            "scale": "Les deux scores utilisent une échelle de 0 à 100 et sont calculés séparément."
+        },
+        "vitalTrend": {
+            "value": "{{value}} {{unit}}",
+            "empty": "Aucune mesure comparable sur cette période.",
+            "latestInPeriod": "Dernières mesures de la période",
+            "personalRange": "Plage personnelle",
+            "measuredOn": "Mesure du {{date}}",
+            "chooseMetric": "Choisir la mesure de l'historique",
+            "dayAverages": "Moyennes de la veille · affichées à la date de récupération",
+            "nightMeasurements": "Mesures nocturnes",
+            "latestReading": "Dernière mesure · {{date}}"
+        }
     },
     "workoutSplits": {
         "card": {
@@ -14584,7 +14806,8 @@
         },
         "goal": {
             "muscle": "Prendre du muscle",
-            "strength": "Gagner en force"
+            "strength": "Gagner en force",
+            "running": "Renforcement pour la course"
         },
         "import": {
             "activate": "En faire mon plan actif",
@@ -14627,7 +14850,9 @@
             "upper_a": "Haut du corps A",
             "upper_b": "Haut du corps B",
             "workout_a": "Séance A",
-            "workout_b": "Séance B"
+            "workout_b": "Séance B",
+            "runner_a": "Renforcement A",
+            "runner_b": "Renforcement B"
         },
         "splits": {
             "body_part_5": {
@@ -14677,11 +14902,25 @@
             "upper_lower_4_home": {
                 "name": "Haut / bas du corps, 4 jours",
                 "description": "Haut et bas du corps, quatre jours par semaine. Nécessite des haltères, un banc et une barre de traction."
+            },
+            "runner_strength_2": {
+                "description": "Deux courtes séances par semaine en complément de la course : des charges lourdes sur peu de répétitions et quelques sauts rapides, pour courir plus vite au même effort. Commence par trois semaines faciles et allège avant une course. Utilise une barre, des haltères, des machines et des poulies.",
+                "name": "Renforcement pour coureurs, 2 jours"
+            },
+            "runner_strength_2_garage": {
+                "description": "Deux courtes séances par semaine en complément de la course : des charges lourdes sur peu de répétitions et quelques sauts rapides, pour courir plus vite au même effort. Commence par trois semaines faciles et allège avant une course. Nécessite une barre, un rack à squat, des haltères et un step.",
+                "name": "Renforcement pour coureurs, 2 jours"
+            },
+            "runner_strength_2_home": {
+                "description": "Deux courtes séances par semaine en complément de la course, surtout sur une jambe à la fois : des haltères suffisent. Prenez trois secondes pour descendre chaque mouvement afin qu'il reste difficile. Commence par trois semaines faciles et allège avant une course. Nécessite des haltères et un banc ou un step.",
+                "name": "Renforcement pour coureurs, 2 jours"
             }
         },
         "target": {
             "hold": "{{sets}} × {{seconds}} s",
-            "reps": "{{sets}} × {{reps}}"
+            "reps": "{{sets}} × {{reps}}",
+            "holdEachSide": "{{sets}} × {{seconds}} s de chaque côté",
+            "repsEachSide": "{{sets}} × {{reps}} de chaque côté"
         },
         "venue": {
             "garage": "Salle à domicile",
@@ -14718,6 +14957,42 @@
             "core": "Sangle abdominale",
             "legs": "Jambes",
             "shoulders": "Épaules"
+        },
+        "runner": {
+            "afterRace": "Votre course du {{date}} a lieu dans moins de trois semaines : le programme commence donc après.",
+            "daysFit": "Choisis en fonction de vos sorties : jamais le jour de votre sortie longue ni la veille.",
+            "daysNoRuns": "Aucun jour de course n'est défini : ces jours sont simplement bien espacés. Choisissez des jours qui ne précèdent pas une sortie difficile ou longue.",
+            "daysNone": "Aucune séance ne trouve sa place à côté de vos sorties. Choisissez les jours qui vous conviennent le mieux.",
+            "daysOne": "Une seule séance trouve sa place à côté de vos sorties : une seule est donc proposée.",
+            "daysUnknown": "Impossible de vérifier vos sorties. Laissez les jours vides pour qu'ils soient choisis à l'ajout du programme.",
+            "from": "{{phase}} : à partir du {{start}}",
+            "hint": {
+                "dismiss": "Masquer cette suggestion",
+                "text": "Deux courtes séances par semaine, placées autour de vos sorties.",
+                "title": "Ajouter du renforcement pour coureurs",
+                "open": "Voir le programme"
+            },
+            "message": "Cela ajoute ses exercices à votre bibliothèque ainsi qu'un plan daté pour chaque partie ci-dessous, avec ses propres modèles. Vous définissez vos charges de départ en enregistrant votre première séance.",
+            "newToLifting": "Je débute en musculation",
+            "newToLiftingHint": "Pas de sauts pendant les trois premières semaines.",
+            "phase": {
+                "build": {
+                    "name": "Programme complet",
+                    "note": "Lourd, peu de répétitions. Arrêtez chaque série en gardant environ 2 répétitions en réserve."
+                },
+                "learn": {
+                    "name": "Premières semaines",
+                    "note": "Séries légères de 8 pour apprendre les mouvements. Chaque série doit sembler facile."
+                },
+                "taper": {
+                    "name": "Avant la course",
+                    "note": "Une séance par semaine, avec moitié moins de séries."
+                }
+            },
+            "raceLater": "Si vous fixez ou déplacez une course plus tard, ajoutez de nouveau le programme pour lever le pied avant celle-ci.",
+            "raceWeek": "Pas de renforcement la semaine de la course. Votre course a lieu le {{date}}.",
+            "range": "{{phase}} : du {{start}} au {{end}}",
+            "schedule": "Déroulement"
         }
     },
     "bikes": {
@@ -15078,7 +15353,10 @@
         "hideNotes": "Masquer les notes",
         "errors": {
             "save": "Impossible d'enregistrer la routine."
-        }
+        },
+        "add": "Ajouter une routine",
+        "editLink": "Modifier dans Catégories personnalisées",
+        "none": "Aucune routine pour l'instant. Les routines sont des catégories personnalisées Oui / Non."
     },
     "fueling": {
         "title": "Plan de ravitaillement",
@@ -16273,5 +16551,105 @@
             "strength": "Musculation",
             "other": "Autre"
         }
+    },
+    "injuries": {
+        "add": "Ajouter une blessure",
+        "adviceTitle": "Conseils reçus",
+        "area": {
+            "abdomen": "Abdomen",
+            "achilles": "Tendon d'Achille",
+            "ankle": "Cheville",
+            "calf": "Mollet",
+            "chest": "Poitrine",
+            "elbow": "Coude",
+            "foot": "Pied",
+            "glute": "Fessier",
+            "groin": "Aine",
+            "hamstring": "Ischio-jambiers",
+            "hand": "Main",
+            "hip": "Hanche",
+            "knee": "Genou",
+            "lowerBack": "Bas du dos",
+            "neck": "Cou",
+            "other": "Autre",
+            "quadriceps": "Quadriceps",
+            "shin": "Tibia",
+            "shoulder": "Épaule",
+            "upperBack": "Haut du dos",
+            "wrist": "Poignet"
+        },
+        "delete": "Supprimer la blessure",
+        "deleteConfirm": "La blessure et toutes ses notes seront supprimées.",
+        "deleteRating": "Supprimer la note",
+        "edit": "Modifier la blessure",
+        "empty": "Aucune blessure enregistrée. Ajoutez-en une pour suivre son évolution dans le temps.",
+        "fields": {
+            "advice": "Conseils d'un professionnel (facultatif)",
+            "area": "Zone",
+            "feeling": "Ce que vous ressentez (facultatif)",
+            "note": "Note (facultatif)",
+            "side": "Côté",
+            "started": "Depuis le"
+        },
+        "howWas": "{{injury}} : comment ça allait ?",
+        "lastRating": "Dernière note : {{pain}} sur 10 le {{date}}",
+        "liftChart": "Séries de musculation par semaine",
+        "loadFailed": "Impossible de charger vos blessures.",
+        "markRecovered": "Marquer comme guérie",
+        "moment": {
+            "after": "Après l'entraînement",
+            "during": "Pendant l'entraînement",
+            "nextMorning": "Le lendemain matin",
+            "other": "Autre moment"
+        },
+        "noRatings": "Aucune note pour l'instant.",
+        "outOfTen": "{{pain}} sur 10",
+        "pain": "Douleur",
+        "range": "Du {{from}} au {{to}}",
+        "rate": "Douleur {{pain}} sur 10",
+        "ratings": "Notes",
+        "reopen": "Rouvrir",
+        "runChart": "Course par semaine ({{unit}})",
+        "safety": {
+            "disclaimer": "Cet outil enregistre ce que vous saisissez. Il ne pose pas de diagnostic et n'indique jamais que vous êtes apte à vous entraîner.",
+            "title": "Consultez d'abord un médecin si vous présentez l'un de ces signes :"
+        },
+        "saveFailed": "Impossible d'enregistrer",
+        "saved": "Enregistré : {{pain}} sur 10",
+        "scaleHint": "0 = aucune douleur, 10 = la pire.",
+        "side": {
+            "both": "Les deux",
+            "left": "Gauche",
+            "right": "Droite"
+        },
+        "since": "Depuis le {{date}}",
+        "status": {
+            "open": "En cours",
+            "recovered": "Guérie"
+        },
+        "title": "Blessures",
+        "togetherNote": "Affichées côte à côte. Une variation de la douleur et de l'entraînement la même semaine s'est produite en même temps ; cela ne montre pas que l'une a causé l'autre.",
+        "warning": {
+            "bonePain": "Douleur dans l'os",
+            "cannotBearWeight": "Impossibilité de prendre appui",
+            "fever": "Fièvre",
+            "numbness": "Engourdissement",
+            "suddenSwelling": "Gonflement soudain"
+        },
+        "overTime": "Douleur et entraînement",
+        "ownerOnly": "Les blessures ne sont visibles que par la personne qui les a enregistrées.",
+        "painChart": "Douleur, de 0 à 10",
+        "private": "Vous seul pouvez voir ceci.",
+        "sets": "Séries",
+        "view": "Voir"
+    },
+    "cardioTargets": {
+        "distance": "Distance",
+        "duration": "Durée",
+        "notLogged": "non noté",
+        "pace": "Allure",
+        "plannedActual": "Prévu → réalisé",
+        "rpe": "RPE",
+        "target": "Cible : {{targets}}"
     }
 }
