@@ -22,7 +22,7 @@
         "openSelectionMenu": "Menü öffnen",
         "selectOptionHint": "Doppeltippen, um diese Option auszuwählen",
         "success": "Erfolg",
-        "clear": "Leeren",
+        "clear": "Zurücksetzen",
         "discardChanges": "Änderungen verwerfen",
         "loadMore": "Mehr laden",
         "edit": "Bearbeiten",
@@ -103,7 +103,29 @@
             "turkish": "Türkçe",
             "korean": "한국어",
             "czech": "Čeština",
-            "bulgarian": "Български"
+            "bulgarian": "Български",
+            "arabic": "العربية",
+            "catalan": "Català",
+            "danish": "Dansk",
+            "greek": "Ελληνικά",
+            "persian": "فارسی",
+            "finnish": "Suomi",
+            "gusii": "Ekegusii",
+            "hebrew": "עברית",
+            "croatian": "Hrvatski",
+            "indonesian": "Bahasa Indonesia",
+            "japanese": "日本語",
+            "kazakh": "Қазақ тілі",
+            "portuguese": "Português",
+            "romanian": "Română",
+            "slovak": "Slovenčina",
+            "slovenian": "Slovenščina",
+            "serbian": "Српски",
+            "swedish": "Svenska",
+            "tamil": "தமிழ்",
+            "telugu": "తెలుగు",
+            "ukrainian": "Українська",
+            "vietnamese": "Tiếng Việt"
         },
         "lastSynced": "Zuletzt synchronisiert {{time}}",
         "addServer": "Tippe, um einen Server hinzuzufügen",
@@ -351,7 +373,9 @@
                 "guidedCountdown": "geführt einzählen",
                 "bedtimeReminder": "schlaf, zur ruhe kommen, schlafenszeit",
                 "chatTimestamps": "Datum Uhrzeit Verlauf Sparky Coach",
-                "dashboardNutrients": "Nährstoffkarte, Makros, Salz, Natrium, Zucker, gesättigte Fettsäuren, eigene Nährstoffe"
+                "dashboardNutrients": "Nährstoffkarte, Makros, Salz, Natrium, Zucker, gesättigte Fettsäuren, eigene Nährstoffe",
+                "injuries": "schmerz erholung verletzt zerrung",
+                "workoutRefuel": "training zurückessen laufen kohlenhydrate adaptiv"
             }
         },
         "groups": {
@@ -941,8 +965,8 @@
             "track": "Vorrat verfolgen",
             "onHand": "Vorhanden ({{unit}})",
             "unitsPerDose": "Verbrauch pro Dosis",
-            "lowThreshold": "Wenig Vorrat ab ({{unit}})",
-            "lowDays": "Wenig Vorrat ab verbleibenden Tagen",
+            "lowThreshold": "Wenig Vorrat bei höchstens ({{unit}})",
+            "lowDays": "Wenig Vorrat bei höchstens (Tage)",
             "stop": "Nicht mehr verfolgen",
             "added": "Hinzugefügte Menge ({{unit}})",
             "saveFailed": "Vorrat konnte nicht aktualisiert werden"
@@ -1101,7 +1125,8 @@
         "toothbrushing": "Zähneputzen",
         "exercise": "Übung",
         "waistCircumference": "Taillenumfang",
-        "medications": "Medikamente"
+        "medications": "Medikamente",
+        "skinTemperature": "Hauttemperatur"
     },
     "familyDiary": {
         "title": "Familientagebücher",
@@ -1915,7 +1940,8 @@
             },
             "shoppingList": "Einkaufsliste",
             "shoppingListSubtitle": "Was du für deine Rezepte einkaufen musst",
-            "socialSubtitle": "Trainings und Mahlzeiten teilen und anderen folgen"
+            "socialSubtitle": "Trainings und Mahlzeiten teilen und anderen folgen",
+            "injuriesSubtitle": "Schmerzbewertungen neben deinem Lauf- und Krafttraining"
         },
         "sleep": "Schlaf",
         "healthTrendsSettings": "Gesundheitstrends",
@@ -2421,7 +2447,7 @@
             "standardDescription": "Verwendet den höheren Wert aus deinem geschätzten RMR und dem klinischen Minimum.",
             "customDescription": "Ersetzt die Standarduntergrenze durch dein gewähltes Minimum. Gesundheitsempfehlungen bleiben sichtbar.",
             "disabledDescription": "Stoppt die automatische Zielbegrenzung. Gesundheitswarnungen bleiben sichtbar.",
-            "child": "Kinderkonten behalten immer den Standard-Sicherheitsboden."
+            "child": "Kinderkonten behalten immer die Standard-Sicherheitsuntergrenze."
         },
         "useExternalBmr": "Gemessenen BMR aus Check-ins und synchronisierten Geräten verwenden",
         "useExternalBmrHint": "Standardmäßig aus — deine gewählte Formel wird immer verwendet, bis du dies aktivierst. Wenn aktiviert, ersetzt ein bei einem Check-in erfasster oder von einer smarten Waage bzw. einem Gesundheitsanbieter synchronisierter BMR an diesem Tag die Formel, sofern er für dich physiologisch plausibel ist.",
@@ -2540,6 +2566,14 @@
             "howText": "Die Milchbildung verbraucht in den ersten 6 Monaten etwa 500 kcal pro Tag und zwischen 6 und 12 Monaten etwa 400 kcal; bei Beikost oder Pre-Nahrung die Hälfte. Gewichtsabnahme wird nicht abgezogen, da dein Gewichtsziel das bereits berücksichtigt. Stammt dein Ziel aus dem gemessenen Verbrauch, ist die Milchbildung schon eingerechnet. Dies ist eine Schätzung, keine medizinische Beratung. Frag deine Hebamme oder Ärztin / deinen Arzt.",
             "override": "Eigenen Wert verwenden ({{unit}} pro Tag)",
             "overrideHint": "Leer lassen für den berechneten Wert. Bis zu 1500 kcal."
+        },
+        "workoutRefuel": {
+            "title": "Trainingsausgleich",
+            "hint": "Rechnet einen Teil der an diesem Tag erfassten Trainings als Kohlenhydrate auf dein Kalorienziel an. Die ganztägigen Aktivkalorien deiner Uhr zählen nicht mit. Änderungen gelten ab heute; frühere Tage behalten ihre Einstellung.",
+            "amount": "Wie viel angerechnet wird",
+            "effect": "Beispiel: Bei {{workouts}} Trainings mit {{workout}} {{unit}} pro Woche kommen mit {{percentage}} % an jedem Trainingstag {{added}} {{unit}} dazu. Wenn du sie isst, nimmst du pro Woche etwa {{rate}} {{rateUnit}} weniger ab.",
+            "unavailable": "Mit deinen aktuellen Einstellungen hat das keine Wirkung. Es funktioniert mit dem adaptiven Ziel. Dynamisches Ziel, prozentuale Anrechnung und Geräteprognose rechnen Aktivität bereits an, und ein festes Ziel bleibt immer gleich.",
+            "pausedCycling": "Pausiert, solange das Kalorien-Cycling aktiv ist, denn das Cycling gibt manchen Tagen bereits mehr."
         }
     },
     "dashboardSettings": {
@@ -4141,7 +4175,8 @@
         "surplusEstimate": "Geschätzter Überschuss: {{surplus}} {{unit}}",
         "deficitEstimateNote": "Einschließlich Ruheverbrauch. Grobe Schätzung mit {{kcalPerKg}} kcal pro kg. Kein medizinischer Rat.",
         "deficitEstimateTodayNote": "Einschließlich Ruheverbrauch. Schätzung für den ganzen Tag, falls du heute nichts mehr isst. Grobe Schätzung mit {{kcalPerKg}} kcal pro kg. Kein medizinischer Rat.",
-        "deficitEstimateInfoLabel": "Über diese Schätzung"
+        "deficitEstimateInfoLabel": "Über diese Schätzung",
+        "workoutRefuel": "+{{amount}} {{unit}} aus deinen Trainings"
     },
     "dateRange": {
         "removeTitle": "Wähle einen zu entfernenden Zeitraum aus",
@@ -5999,7 +6034,8 @@
             "chooseFromLibrary": "Aus Mediathek auswählen",
             "setAsMain": "Als Hauptbild festlegen",
             "remove": "Entfernen",
-            "photo": "Foto"
+            "photo": "Foto",
+            "viewPhoto": "Foto anzeigen"
         },
         "labels": {
             "main": "Hauptbild"
@@ -8637,7 +8673,13 @@
             "minimum": "Min. {{value}}",
             "runningPace": "Lauftempo {{value}}, ohne Aufwärm-, Erholungs- und Abwärmrunden",
             "zone2Share": "Beim Laufen: {{inZone}} % in Zone 2 ({{lower}} bis {{upper}} bpm), {{above}} % darüber und {{below}} % darunter.",
-            "rpm": "{{value}} U/min"
+            "rpm": "{{value}} U/min",
+            "zone2Trend": {
+                "title": "Laufen in Zone 2, letzte 12 Wochen",
+                "latest": "Woche vom {{week}}: {{inZone}} % in Zone 2, {{above}} % darüber, {{below}} % darunter",
+                "chartA11y": "Anteil des Laufens in Zone 2 für jede der letzten 12 Wochen",
+                "note": "Nur als Laufen gekennzeichnete Runden, gemessen an deiner aktuellen Zone 2 ({{lower}} bis {{upper}} bpm). Läufe ohne gekennzeichnete Runden zählen nicht mit."
+            }
         },
         "consistency": {
             "title": "Trainingskonstanz",
@@ -12167,7 +12209,8 @@
             "lh": "LH",
             "mpv": "MPV",
             "rdw": "RDW",
-            "c_peptide": "C-Peptid"
+            "c_peptide": "C-Peptid",
+            "glucose": "Glukose"
         },
         "rangeFromReport": "Nutze den Referenzbereich aus deinem Befund. Er wird mit diesem Ergebnis gespeichert.",
         "import": {
@@ -12212,7 +12255,8 @@
             "marker": "Marker",
             "readAs": "Im Befund: {{text}}",
             "valueInvalid": "Gib das Ergebnis als Zahl ein.",
-            "changeMarkerFor": "Marker ändern, derzeit {{name}}"
+            "changeMarkerFor": "Marker ändern, derzeit {{name}}",
+            "dateNotRead": "Das Abnahmedatum konnte nicht gelesen werden, daher steht hier das heutige Datum. Gleiche es mit deinem Befund ab."
         },
         "moreActions": "Weitere Aktionen",
         "deleteMarker": "Marker und alle Ergebnisse löschen",
@@ -12232,6 +12276,58 @@
         "sex": {
             "female": "weibliche",
             "male": "männliche"
+        },
+        "fasting": {
+            "unknown": "Nicht angegeben",
+            "yes": "Nüchtern",
+            "no": "Nicht nüchtern",
+            "label": "Nüchtern abgenommen?",
+            "reportLabel": "Wurden diese Proben nüchtern abgenommen?",
+            "all": "Alle",
+            "rowHint": "Der Befund kennzeichnet einige Ergebnisse als nüchtern oder nicht nüchtern; sie werden so gespeichert. Eine Auswahl oben gilt für alle Ergebnisse."
+        },
+        "merge": {
+            "done_one": "{{count}} Ergebnis nach {{name}} verschoben",
+            "done_other": "{{count}} Ergebnisse nach {{name}} verschoben",
+            "previewMoved_one": "{{count}} Ergebnis wird nach {{name}} verschoben.",
+            "previewMoved_other": "{{count}} Ergebnisse werden nach {{name}} verschoben.",
+            "unitConflict_one": "{{count}} Ergebnis hat eine andere Einheit ({{unit}}). Es wird nicht umgerechnet, und das Diagramm zeigt immer nur eine Einheit.",
+            "unitConflict_other": "{{count}} Ergebnisse haben eine andere Einheit ({{unit}}). Sie werden nicht umgerechnet, und das Diagramm zeigt immer nur eine Einheit.",
+            "sameDay": "An diesen Tagen gibt es danach mehr als ein Ergebnis: {{days}}. Überzählige kannst du anschließend löschen.",
+            "cannotUndo": "Das kann nicht rückgängig gemacht werden.",
+            "confirm": "Zusammenführen",
+            "preview": "Vorschau",
+            "withThis": "Diesen Marker mit einem anderen zusammenführen",
+            "failed": "Das Zusammenführen wurde möglicherweise nicht abgeschlossen. Deine Marker wurden neu geladen; prüfe sie, bevor du es erneut versuchst.",
+            "into": "{{name}} zusammenführen mit …"
+        },
+        "rename": {
+            "title": "Marker umbenennen",
+            "name": "Name",
+            "taken": "Du hast bereits einen Marker mit diesem Namen.",
+            "mergeInstead": "Stattdessen zusammenführen",
+            "failed": "Der Marker konnte nicht umbenannt werden.",
+            "builtinHint": "Nur du siehst diesen Namen. Befunde, auf denen er steht, werden diesem Marker zugeordnet.",
+            "reset": "„{{name}}“ verwenden"
+        },
+        "byDate": {
+            "days": "Tage mit Ergebnissen",
+            "limit": "Es werden deine neuesten 5.000 Ergebnisse angezeigt. Ältere Tage sind nicht aufgeführt.",
+            "unknownMarker": "Unbekannter Marker"
+        },
+        "view": {
+            "byMarker": "Nach Marker",
+            "byDate": "Nach Datum"
+        },
+        "move": {
+            "done": "Nach {{name}} verschoben",
+            "title": "Ergebnis verschieben",
+            "description": "{{value}} vom {{date}} zu einem anderen Marker verschieben. Einheit und Bereich bleiben unverändert.",
+            "to": "Verschieben nach",
+            "pick": "Marker wählen",
+            "confirm": "Verschieben",
+            "failed": "Das Ergebnis konnte nicht verschoben werden.",
+            "oldServer": "Dein Server ist zu alt, um Ergebnisse zu verschieben. Aktualisiere ihn und versuche es erneut."
         }
     },
     "actionTags": {
@@ -12903,7 +12999,9 @@
         },
         "routines": {
             "title": "Routinen",
-            "description": "Geplante Gewohnheiten zum Abhaken, z. B. Zähneputzen oder Hautpflege, mit Erinnerungen und Serien. Ist die Funktion aus, pausieren die Erinnerungen und sind beim Aktivieren wieder da."
+            "description": "Geplante Gewohnheiten zum Abhaken, z. B. Zähneputzen oder Hautpflege, mit Erinnerungen und Serien. Ist die Funktion aus, pausieren die Erinnerungen und sind beim Aktivieren wieder da.",
+            "setupAction": "Routine hinzufügen",
+            "setupNote": "Routinen sind eigene Messwerte mit Ja/Nein. Du kannst sie unter Einstellungen → Eigene Messwerte hinzufügen und bearbeiten."
         },
         "recipesTab": {
             "title": "Rezepte-Tab",
@@ -12927,6 +13025,9 @@
         "repCounting": {
             "title": "Wiederholungen zählen (Beta)",
             "description": "Zähle Wiederholungen mit der Kamera und bringe der App deine eigene Bewegung bei. Die Anzahl bestätigst du immer selbst."
+        },
+        "injuries": {
+            "description": "Verfolge eine Verletzung mit Schmerzbewertungen von 0 bis 10 neben deinem Lauf- und Krafttraining."
         }
     },
     "bloodAlcohol": {
@@ -14328,7 +14429,9 @@
             "empty": "Für diesen Zeitraum liegen noch keine Scores vor.",
             "tapHint": "Tag gedrückt halten, um den Wert zu sehen",
             "showDailyValues": "Tageswerte anzeigen",
-            "hideDailyValues": "Tageswerte ausblenden"
+            "hideDailyValues": "Tageswerte ausblenden",
+            "jump": "Zum Verlauf springen",
+            "refreshFailed": "Der Erholungsverlauf konnte nicht aktualisiert werden. Es werden die zuletzt geladenen Werte angezeigt."
         },
         "scoreStages": {
             "recovery": {
@@ -14393,7 +14496,30 @@
         "morningProvisionalExplain": "Dieser Wert kann sich noch ändern, während Schlafdaten synchronisiert werden.",
         "morningHistoryExplain": "Tage ohne gespeicherten Wert werden aus den zuletzt synchronisierten Daten neu berechnet.",
         "weeklyBreathingContext": "Deine Atemfrequenz lag letzte Nacht deutlich über deinem Normalwert. Das begrenzt den 7-Nächte-Wert; es ist keine Diagnose.",
-        "weeklyTemperatureContext": "Deine Hauttemperatur lag zwei Nächte in Folge deutlich über deinem Normalwert. Das begrenzt den 7-Nächte-Wert; es ist keine Diagnose."
+        "weeklyTemperatureContext": "Deine Hauttemperatur lag zwei Nächte in Folge deutlich über deinem Normalwert. Das begrenzt den 7-Nächte-Wert; es ist keine Diagnose.",
+        "strainComparison": {
+            "scale": "Beide Werte liegen auf einer Skala von 0 bis 100 und werden getrennt berechnet.",
+            "noRecovery": "Keine Werte zur morgendlichen Erholung in diesem Zeitraum.",
+            "show": "Mit Belastung vergleichen",
+            "tapHint": "Tag gedrückt halten, um beide Werte zu sehen",
+            "loading": "Tägliche Belastung wird geladen …",
+            "refreshFailed": "Die tägliche Belastung konnte nicht aktualisiert werden.",
+            "loadFailed": "Die Belastung für diesen Zeitraum konnte nicht geladen werden.",
+            "noStrain": "Keine täglichen Belastungswerte in diesem Zeitraum.",
+            "dayValues": "{{date}} · Morgendliche Erholung: {{recovery}} · Belastung: {{strain}}"
+        },
+        "vitalTrend": {
+            "latestInPeriod": "Neueste Messwerte in diesem Zeitraum",
+            "value": "{{value}} {{unit}}",
+            "latestReading": "Neuester Messwert · {{date}}",
+            "measuredOn": "Gemessen am {{date}}",
+            "dayAverages": "Durchschnitt des Vortags · dem Tag der Erholung zugeordnet",
+            "nightMeasurements": "Nächtliche Messwerte",
+            "personalRange": "Persönlicher Bereich",
+            "empty": "Keine vergleichbaren Messwerte in diesem Zeitraum.",
+            "tapHint": "Tag gedrückt halten, um den Messwert zu sehen"
+        },
+        "morningScaleShort": "Etwa 50 ist für dich normal. Höher bedeutet bessere Erholung."
     },
     "fastingOutcome": {
         "title": "Wie ist es gelaufen?",
@@ -14546,7 +14672,8 @@
         },
         "goal": {
             "muscle": "Muskelaufbau",
-            "strength": "Kraftaufbau"
+            "strength": "Kraftaufbau",
+            "running": "Kraft fürs Laufen"
         },
         "import": {
             "activate": "Als aktiven Plan festlegen",
@@ -14590,7 +14717,9 @@
             "upper_a": "Oberkörper A",
             "upper_b": "Oberkörper B",
             "workout_a": "Training A",
-            "workout_b": "Training B"
+            "workout_b": "Training B",
+            "runner_a": "Kraft A",
+            "runner_b": "Kraft B"
         },
         "splits": {
             "body_part_5": {
@@ -14640,11 +14769,25 @@
             "upper_lower_4_home": {
                 "name": "Ober-/Unterkörper, 4 Tage",
                 "description": "Oberkörper und Unterkörper, vier Tage pro Woche. Benötigt Kurzhanteln, Bank und Klimmzugstange."
+            },
+            "runner_strength_2": {
+                "name": "Krafttraining für Läufer, 2 Tage",
+                "description": "Zwei kurze Einheiten pro Woche neben deinem Lauftraining: schwere Übungen mit wenigen Wiederholungen und ein paar schnelle Sprünge, damit du bei gleicher Anstrengung schneller läufst. Beginnt mit drei leichten Wochen und wird vor einem Wettkampf reduziert. Benötigt Langhantel, Kurzhanteln, Geräte und Kabelzug."
+            },
+            "runner_strength_2_garage": {
+                "name": "Krafttraining für Läufer, 2 Tage",
+                "description": "Zwei kurze Einheiten pro Woche neben deinem Lauftraining: schwere Übungen mit wenigen Wiederholungen und ein paar schnelle Sprünge, damit du bei gleicher Anstrengung schneller läufst. Beginnt mit drei leichten Wochen und wird vor einem Wettkampf reduziert. Benötigt Langhantel, Kniebeugenständer, Kurzhanteln und eine Stufe."
+            },
+            "runner_strength_2_home": {
+                "name": "Krafttraining für Läufer, 2 Tage",
+                "description": "Zwei kurze Einheiten pro Woche neben deinem Lauftraining, meist einbeinig, sodass Kurzhanteln ausreichen. Senke das Gewicht jeweils drei Sekunden lang ab, damit es anstrengend bleibt. Beginnt mit drei leichten Wochen und wird vor einem Wettkampf reduziert. Benötigt Kurzhanteln und eine Bank oder Stufe."
             }
         },
         "target": {
             "hold": "{{sets}} x {{seconds}} s",
-            "reps": "{{sets}} x {{reps}}"
+            "reps": "{{sets}} x {{reps}}",
+            "repsEachSide": "{{sets}} x {{reps}} je Seite",
+            "holdEachSide": "{{sets}} x {{seconds}} s je Seite"
         },
         "venue": {
             "garage": "Heimstudio",
@@ -14672,6 +14815,41 @@
             "core": "Rumpf",
             "legs": "Beine",
             "shoulders": "Schultern"
+        },
+        "runner": {
+            "daysFit": "Passend zu deinen Läufen gewählt: nie am Tag deines langen Laufs oder am Tag davor.",
+            "daysOne": "Neben deinen Läufen passt nur eine Einheit, daher wird nur eine vorgeschlagen.",
+            "daysNone": "Neben deinen Läufen passt keine Einheit. Wähle die Tage, die dir am besten passen.",
+            "daysNoRuns": "Du hast keine Lauftage festgelegt, daher liegen diese Tage einfach weit genug auseinander. Wähle Tage, auf die kein harter oder langer Lauf folgt.",
+            "daysUnknown": "Deine Läufe konnten nicht geprüft werden. Lass die Tage leer, dann werden sie beim Hinzufügen des Programms ausgewählt.",
+            "newToLifting": "Krafttraining ist neu für mich",
+            "newToLiftingHint": "Lässt in den ersten drei Wochen die Sprünge weg.",
+            "message": "Dabei werden die Übungen zu deiner Bibliothek hinzugefügt und für jeden Abschnitt unten ein Plan mit festem Zeitraum und eigenen Vorlagen angelegt. Deine Startgewichte legst du fest, wenn du dein erstes Training erfasst.",
+            "schedule": "So läuft es ab",
+            "from": "{{phase}}: ab {{start}}",
+            "range": "{{phase}}: {{start}} bis {{end}}",
+            "raceWeek": "Kein Krafttraining in der Wettkampfwoche. Dein Wettkampf ist am {{date}}.",
+            "afterRace": "Dein Wettkampf am {{date}} liegt innerhalb der nächsten drei Wochen, daher beginnt das Programm erst danach.",
+            "raceLater": "Wenn du später einen Wettkampf festlegst oder verschiebst, füge das Programm erneut hinzu, damit es davor reduziert wird.",
+            "phase": {
+                "learn": {
+                    "name": "Erste Wochen",
+                    "note": "Leichte Sätze mit 8 Wiederholungen, um die Übungen zu lernen. Jeder Satz sollte sich leicht anfühlen."
+                },
+                "build": {
+                    "name": "Volles Programm",
+                    "note": "Schwer mit wenigen Wiederholungen. Beende jeden Satz, wenn noch etwa 2 Wiederholungen möglich wären."
+                },
+                "taper": {
+                    "name": "Vor dem Wettkampf",
+                    "note": "Eine Einheit pro Woche mit halb so vielen Sätzen."
+                }
+            },
+            "hint": {
+                "title": "Krafttraining für Läufer hinzufügen",
+                "text": "Zwei kurze Einheiten pro Woche, abgestimmt auf deine Läufe.",
+                "dismiss": "Diesen Vorschlag ausblenden"
+            }
         }
     },
     "changePassword": {
@@ -15233,7 +15411,10 @@
         "stateNotDone": "nicht erledigt",
         "toggleA11y": "{{name}}, {{state}}",
         "streak_one": "🔥 {{count}} Tag",
-        "streak_other": "🔥 {{count}} Tage"
+        "streak_other": "🔥 {{count}} Tage",
+        "setupAction": "Routine hinzufügen",
+        "none": "Noch keine Routinen. Routinen sind eigene Messwerte mit Ja/Nein.",
+        "editLink": "In „Eigene Messwerte“ bearbeiten"
     },
     "fuelingPlan": {
         "title": "Verpflegungsplan",
@@ -15548,7 +15729,7 @@
         "addError": "Die Routine konnte nicht hinzugefügt werden",
         "addErrorHint": "Die Übungsdatenbank ist möglicherweise nicht erreichbar. Bitte versuch es erneut.",
         "added": "Zu deinen Vorlagen hinzugefügt",
-        "guidedHint": "Schalte in den Trainingseinstellungen den geführten Modus ein, damit jede Halteübung gestoppt und angesagt wird.",
+        "guidedHint": "Schalte in den Trainingseinstellungen den geführten Modus ein, damit die Zeit jeder Halteübung gemessen und angesagt wird.",
         "mobilityLink": "Beweglichkeit",
         "open": "Für Läufer",
         "start": "Starten",
@@ -15859,7 +16040,7 @@
             "reset": "Auf Standard zurücksetzen",
             "title": "Bewegungsvorlage",
             "resetConfirm": "Dies entfernt deine gespeicherten Vorlagen für diese Übung.",
-            "camera": "Kamera-Anleitung",
+            "camera": "Kamera-Vorlage",
             "learned_one": "Aus {{count}} Wiederholung gelernt",
             "learned_other": "Aus {{count}} Wiederholungen gelernt",
             "notTaught": "Noch nicht angelernt. Nimm ein Video mit etwa 10 Wiederholungen auf oder wähle eines aus.",
@@ -16232,5 +16413,107 @@
         "loadError": "Tests konnten nicht geladen werden.",
         "logNotSaved": "Dein Eintrag konnte nicht gespeichert werden",
         "logNotSavedHint": "Speichere ihn und starte dann das Schwangerschaftstracking."
+    },
+    "injuries": {
+        "safety": {
+            "title": "Geh zuerst in eine Arztpraxis, wenn eines davon auf dich zutrifft:",
+            "disclaimer": "Hier wird festgehalten, was du einträgst. Das ist keine Diagnose und bescheinigt dir nie, dass du trainingsfähig bist."
+        },
+        "edit": "Verletzung bearbeiten",
+        "add": "Verletzung hinzufügen",
+        "fields": {
+            "area": "Körperbereich",
+            "side": "Seite",
+            "started": "Begonnen am",
+            "feeling": "Wie es sich anfühlt (optional)",
+            "advice": "Rat einer Fachperson (optional)",
+            "note": "Notiz (optional)"
+        },
+        "howWas": "Wie ging es dir damit: {{injury}}?",
+        "rate": "Schmerz {{pain}} von 10",
+        "scaleHint": "0 heißt kein Schmerz, 10 ist der stärkste.",
+        "saved": "Gespeichert: {{pain}} von 10",
+        "range": "{{from}} bis {{to}}",
+        "since": "Seit {{date}}",
+        "markRecovered": "Als verheilt markieren",
+        "reopen": "Wieder öffnen",
+        "delete": "Verletzung löschen",
+        "adviceTitle": "Rat, den du bekommen hast",
+        "noRatings": "Noch keine Bewertungen.",
+        "pain": "Schmerz",
+        "runChart": "Laufen pro Woche ({{unit}})",
+        "liftChart": "Kraftsätze pro Woche",
+        "togetherNote": "Nebeneinander dargestellt. Ändern sich Schmerz und Training in derselben Woche, ist beides gleichzeitig passiert; das zeigt nicht, dass eines das andere verursacht hat.",
+        "ratings": "Bewertungen",
+        "outOfTen": "{{pain}} von 10",
+        "deleteRating": "Bewertung löschen",
+        "deleteConfirm": "Dies entfernt die Verletzung und alle zugehörigen Bewertungen.",
+        "loadFailed": "Deine Verletzungen konnten nicht geladen werden.",
+        "title": "Verletzungen",
+        "empty": "Keine Verletzungen erfasst. Füge eine hinzu, um zu verfolgen, wie sie sich mit der Zeit anfühlt.",
+        "lastRating": "Zuletzt {{pain}} von 10 am {{date}}",
+        "status": {
+            "open": "Offen",
+            "recovered": "Verheilt"
+        },
+        "area": {
+            "neck": "Nacken",
+            "shoulder": "Schulter",
+            "elbow": "Ellbogen",
+            "wrist": "Handgelenk",
+            "hand": "Hand",
+            "upperBack": "Oberer Rücken",
+            "lowerBack": "Unterer Rücken",
+            "chest": "Brust",
+            "abdomen": "Bauch",
+            "hip": "Hüfte",
+            "groin": "Leiste",
+            "glute": "Gesäß",
+            "quadriceps": "Quadrizeps",
+            "hamstring": "Beinbeuger",
+            "knee": "Knie",
+            "shin": "Schienbein",
+            "calf": "Wade",
+            "achilles": "Achillessehne",
+            "ankle": "Sprunggelenk",
+            "foot": "Fuß",
+            "other": "Sonstiges"
+        },
+        "side": {
+            "left": "Links",
+            "right": "Rechts",
+            "both": "Beide"
+        },
+        "moment": {
+            "during": "Während des Trainings",
+            "after": "Nach dem Training",
+            "nextMorning": "Am nächsten Morgen",
+            "other": "Anderer Zeitpunkt"
+        },
+        "warning": {
+            "fever": "Fieber",
+            "suddenSwelling": "Plötzliche Schwellung",
+            "numbness": "Taubheitsgefühl",
+            "bonePain": "Schmerzen im Knochen",
+            "cannotBearWeight": "Belastung nicht möglich"
+        },
+        "saveFailed": "Konnte nicht gespeichert werden",
+        "deleteRatingConfirm": "Dies entfernt die Bewertung vom {{date}}.",
+        "moreActions": "Weitere Aktionen"
+    },
+    "cardioTargets": {
+        "target": "Ziel: {{targets}}",
+        "plannedActual": "Geplant → tatsächlich",
+        "notLogged": "nicht erfasst",
+        "distance": "Distanz",
+        "duration": "Zeit",
+        "pace": "Tempo",
+        "rpe": "RPE",
+        "targetPace": "Zieltempo (m:ss /{{unit}})",
+        "targetPaceHint": "Zieltempo in Minuten und Sekunden pro {{unit}} für {{name}}",
+        "targetRpe": "Ziel-RPE (1–10)",
+        "targetRpeHint": "Ziel-RPE von 1 bis 10 für {{name}}",
+        "actualRpe": "Dein RPE (1–10)",
+        "actualRpeHint": "Dein RPE von 1 bis 10 für {{name}}"
     }
 }
