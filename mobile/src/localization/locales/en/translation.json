@@ -992,7 +992,9 @@
         "done": "Superset done"
       },
       "wheels": {
-        "type": "Type instead"
+        "type": "Type instead",
+        "unit": "Unit",
+        "weight": "Weight"
       },
       "hero": {
         "label": "Set {{setNumber}} of {{total}}",
@@ -1212,6 +1214,10 @@
     "checkInHint": "Habits",
     "oralCare": "Oral care",
     "oralCareHint": "Brush, floss",
+    "bloodPressure": "Blood Pressure",
+    "bloodPressureHint": "Reading",
+    "labResults": "Lab Results",
+    "addManually": "Add manually",
     "copyFromYesterday": "Copy from yesterday",
     "copyFromYesterdayHint": "Repeat meals",
     "socialHint": "Share",
@@ -1219,7 +1225,85 @@
     "bowel": "Bowel movement",
     "bowelHint": "Type and details"
   },
+  "timeOff": {
+    "line": {
+      "stillOff": "Still taking time off?",
+      "until": "Time off until {{date}}",
+      "since": "Time off since {{date}}",
+      "easy": "Easy training only, when you feel like it.",
+      "better": "No fever for a day, and feeling better?",
+      "welcome": "Welcome back. Take it gently at first?",
+      "newPlan": "Or start a new plan",
+      "returning": "Easing back into training",
+      "liftsUntil": "Lighter strength sessions until {{date}}.",
+      "planned": "Time off planned: {{from}} to {{until}}",
+      "plannedFrom": "Time off planned from {{from}}",
+      "ask": "Taking a break?"
+    },
+    "actions": {
+      "back": "I'm back",
+      "stillOff": "Still off",
+      "extend": "Extend",
+      "change": "Change",
+      "better": "Yes, feeling better",
+      "notYet": "Not yet",
+      "ease": "Come back gently",
+      "skip": "Carry on as planned",
+      "cancel": "Cancel time off",
+      "take": "Take time off",
+      "no": "No"
+    },
+    "past": {
+      "row": "{{from}} to {{until}} · {{reason}}",
+      "remove": "Remove this time off"
+    },
+    "dialog": {
+      "intro": "Training waits for you and your streak is kept. Food, water and medication carry on as usual.",
+      "why": "Why",
+      "private": "Only you see the reason. People you share with see the days off.",
+      "from": "First day off",
+      "until": "Last day off",
+      "notSureTitle": "Not sure yet",
+      "notSureHint_one": "Asks you again every {{count}} day.",
+      "notSureHint_other": "Asks you again every {{count}} days.",
+      "tooEarly_one": "Time off can start at most {{count}} day ago.",
+      "tooEarly_other": "Time off can start at most {{count}} days ago.",
+      "wrongOrder": "The last day off is before the first one.",
+      "sickRest": "Rest while you are sick. No training is offered until you say you feel better.",
+      "during": "During it",
+      "nothing": "Nothing",
+      "easy": "Easy only",
+      "finishMoves": "Your program stays where it is. It would finish on {{after}} instead of {{before}}.",
+      "placeKept": "Your program stays where it is until you are back.",
+      "raceInside": "Your goal date falls inside this time off, and it does not move.",
+      "pastRace": "Your goal date does not move, so the last workouts no longer fit before it. The program page shows your options.",
+      "garmin": "Workouts already sent to Garmin stay on its calendar.",
+      "save": "Save",
+      "start": "Take time off"
+    },
+    "reason": {
+      "sick": "Sick",
+      "away": "Away",
+      "break": "Just need a break"
+    },
+    "plan": {
+      "runsShorterEasy_one": "Your next {{count}} workout is {{percent}}% shorter, with no hard parts.",
+      "runsShorterEasy_other": "Your next {{count}} workouts are {{percent}}% shorter, with no hard parts.",
+      "runsShorter_one": "Your next {{count}} workout is {{percent}}% shorter.",
+      "runsShorter_other": "Your next {{count}} workouts are {{percent}}% shorter.",
+      "oneSetFewer": "Your first strength session has one set fewer.",
+      "halfSetsLighter": "Strength sessions have about half the sets at {{percent}}% of the weight for {{days}} days.",
+      "halfSets": "Strength sessions have about half the sets for {{days}} days.",
+      "runsEasy": "Your next workout is an easy one."
+    },
+    "errors": {
+      "overlap": "You already have time off on some of these days.",
+      "save": "Could not save your time off. Please try again."
+    },
+    "day": "Time off"
+  },
   "screens": {
+    "timeOff": "Time off",
     "foods": "Foods",
     "meals": "Meals",
     "exercises": "Exercises",
@@ -1397,6 +1481,7 @@
     "routeDraw": "Draw a route",
     "routeEdit": "Edit route",
     "routeGenerate": "Generate a route",
+    "activityMap": "My map",
     "compareReport": "Compare",
     "labResults": "Lab results",
     "labResultDetail": "Lab result",
@@ -1418,6 +1503,7 @@
     "labImportRowEdit": "Edit result",
     "shareCard": "Share",
     "bodyCompositionScan": "Scan result sheet",
+    "trimActivity": "Trim activity",
     "races": "Races",
     "raceDetail": "Race"
   },
@@ -1703,6 +1789,8 @@
     "consumed": "Consumed",
     "remaining": "remaining",
     "ofCaloriesWithUnit": "of {{value}} {{unit}}",
+    "energyStatLabel": "{{label}}, {{value}} {{unit}}",
+    "energyBalanceLabel": "{{balance}} {{unit}} remaining, goal {{goal}} {{unit}}",
     "burned": "Burned",
     "hydration": "Hydration",
     "ofVolume": "of {{value}} {{unit}}",
@@ -3057,7 +3145,14 @@
       }
     }
   },
+  "numericKeypad": {
+    "hide": "Hide keyboard",
+    "backspace": "Backspace",
+    "increase": "Increase value",
+    "decrease": "Decrease value"
+  },
   "workout": {
+    "keypadSign": "Change sign",
     "addDropSets": "Add {{sets}} drop sets (-{{percent}}%)",
     "addOtherSide": "Add other side",
     "sideBoth": "Both sides",
@@ -4005,6 +4100,7 @@
   "measurements": {
     "fields": {
       "weight": "Weight",
+      "bloodPressure": "Blood pressure",
       "bodyFatPercentage": "Body fat %",
       "height": "Height",
       "neck": "Neck",
@@ -4088,6 +4184,8 @@
     },
     "title": "Measurements",
     "edit": "Edit measurements",
+    "editReading": "Edit measurements, {{label}}, {{value}}",
+    "openBloodPressureReading": "Open blood pressure, {{value}}",
     "bodyScan": {
       "dayFailed": "Could not check what that day already has.",
       "waitingUpload": "Changes for this day are still waiting to upload. Save again once they have.",
@@ -6590,6 +6688,10 @@
     "title": "Sparky",
     "error": "Chat error",
     "errorRetry": "Something went wrong. Tap retry to try again.",
+    "messageLost": "Sparky did not get your last message. Please send it again.",
+    "messageUnsure": "Could not check whether Sparky got your last message. Look in its chat before you send it again.",
+    "stillAnswering": "Sparky is still working on this answer…",
+    "stopAnswer": "Stop",
     "retry": "Retry",
     "placeholder": "Message Sparky…",
     "emptyPrompt": "Ask Sparky anything about your nutrition, exercise, or goals.",
@@ -6597,6 +6699,32 @@
     "clearMessage": "This permanently deletes your Sparky chat history. This cannot be undone.",
     "clearFailed": "Could not clear chat",
     "clearAccessibility": "Clear chat",
+    "list": {
+      "label": "Your chats",
+      "open": "{{name}}. Show your chats",
+      "new": "New",
+      "newChat": "New chat",
+      "untitled": "Untitled chat",
+      "empty": "No chats yet. Send a message to start one.",
+      "options": "Options for {{name}}",
+      "rename": "Rename",
+      "delete": "Delete",
+      "renameTitle": "Rename chat",
+      "name": "Chat name",
+      "loadFailed": "Could not load your chats.",
+      "renameFailed": "Could not rename this chat.",
+      "deleteFailed": "Could not delete this chat."
+    },
+    "deleteChat": {
+      "button": "Delete chat",
+      "title": "Delete this chat?",
+      "body": "This permanently deletes “{{name}}” and its messages. This cannot be undone."
+    },
+    "clearCoach": {
+      "title": "Clear this chat?",
+      "body": "This permanently deletes your messages with {{name}}. The coach and its settings stay. This cannot be undone.",
+      "unnamed": "this coach"
+    },
     "noServer": "No active server config. Set one up in Settings first.",
     "noProvider": "No active AI provider. Configure one in the web app first.",
     "copied": "Copied",
@@ -6699,7 +6827,7 @@
     "outsideSource": {
       "line": "Used {{servers}}. Something look wrong?",
       "delete": "Delete this message",
-      "clear": "Clear chat",
+      "clear": "Delete this conversation",
       "failed": "Could not delete this message. Please try again.",
       "deleteTitle": "Delete this reply?",
       "deleteBody": "This removes the reply from your chat. It does not undo anything Sparky already changed.",
@@ -7256,6 +7384,7 @@
     "pickOrType": "Pick or type a unit"
   },
   "charts": {
+    "seeMore": "See More",
     "weight": {
       "title": "Weight",
       "loadFailed": "Failed to load weight data",
@@ -8323,10 +8452,13 @@
     "moveDown": "Move {{name}} down",
     "reorderFailed": "Failed to reorder containers",
     "presets": "Quick-add presets",
+    "quickAddBadge": "Quick-add",
+    "addCustomPreset": "Custom",
     "addPresetFailed": "Failed to add drink preset"
   },
   "waterContainerEdit": {
     "createTitle": "Add container",
+    "createQuickAddTitle": "Add quick-add drink",
     "editTitle": "Edit container",
     "loading": "Loading container...",
     "name": "Name",
@@ -8340,6 +8472,8 @@
     },
     "servingsPerContainer": "Servings per container",
     "primary": "Primary container",
+    "quickAdd": "Quick-add drink preset",
+    "quickAddHint": "Shows as a one-tap drink button on the Dashboard. Quick-add presets cannot be the primary water container.",
     "hydrationFactor": "Hydration factor",
     "hydrationFactorHint": "Scales the water credit only: 1 for water, about 0.9 for coffee or tea, 0 for a drink that should count as no water at all. Calories, caffeine and alcohol always count in full.",
     "linkedMealType": "Meal type",
@@ -8360,6 +8494,7 @@
     "tabWater": "Water",
     "tabDrink": "Drink (linked food or meal)",
     "quantity": "Quantity",
+    "quantityScalingHint": "Scales the linked food's calories, caffeine, and water proportionally.",
     "hydrationFactorExample": "At {{factor}}, one press adds {{credited}} {{unit}} to your water ring out of the drink’s {{total}} {{unit}}. Calories, caffeine and alcohol always count in full.",
     "hydrationFactorApplies": "Applies to drinks logged from now on -- past entries keep the factor they were logged with.",
     "linkedItem": "Linked food or meal",
@@ -9445,7 +9580,8 @@
       "tooHardRepeated": "Lighter today: too hard two sessions running.",
       "highEffort": "Holding weight: your last sets were near max effort.",
       "lowEffort": "A step heavier: your last sets were logged as easy.",
-      "tooEasyRepeated": "A step heavier: too easy two sessions running."
+      "tooEasyRepeated": "A step heavier: too easy two sessions running.",
+      "timeOff": "Lighter for now: you are coming back after time off."
     },
     "declined": "Using your usual suggestion.",
     "variation": "You've done this in most recent workouts. Try a variation?",
@@ -9709,7 +9845,8 @@
       "calendarA11y_other": "Training calendar: {{count}} workout days in the last {{weeks}} weeks",
       "setsTitle": "Sets per muscle",
       "noSets": "No sets logged this week or last.",
-      "loadFailed": "Could not load your training consistency."
+      "loadFailed": "Could not load your training consistency.",
+      "weeksOff": "{{off}} off"
     },
     "watch": {
       "title": "From your watch",
@@ -10916,6 +11053,7 @@
       "switchTitle": "Switch to {{name}}?",
       "switchMessage": "You will start the new program at week 1. Your place in the current one is not kept.",
       "switchConfirm": "Switch",
+      "startDayOff": "Your next workout waits until your time off ends.",
       "startDayPast": "Started {{date}}. Your next workout is scheduled from today.",
       "customWorkoutLabel": "{{name}} · {{workout}}",
       "goalUseRaceDay": "Use race day ({{date}})",
@@ -12804,6 +12942,43 @@
       "saveFailed": "Could not save the fitness test. Try again."
     }
   },
+  "activityMap": {
+    "entryHint": "Everywhere you have been, on one private map",
+    "unavailable": "Maps cannot be shown in this build.",
+    "loading": "Loading your map",
+    "loadFailed": "Could not load your map.",
+    "serverTooOld": "Update your SparkyFitness server to use My map.",
+    "empty": "No GPS activities yet. Record a run, walk or ride and it shows up here.",
+    "pending_one": "Still adding {{formatted}} older activity.",
+    "pending_other": "Still adding {{formatted}} older activities.",
+    "sport": "Sport",
+    "allSports": "All sports",
+    "year": "Year",
+    "allTime": "All time",
+    "total_one": "{{activities}} activity, {{distance}}",
+    "total_other": "{{activities}} activities, {{distance}}",
+    "drawing": "Drawing your map",
+    "recent": "Highlight the last {{days}} days",
+    "hideHome": "Hide my home",
+    "hideHomeNote": "Taking a screenshot? Hide my home leaves out 200 m around where each activity starts and ends. An activity that started somewhere else and passes your home still shows it.",
+    "hint": "Tap a line to see the activities there. Only you can see this map.",
+    "here_one": "{{formatted}} activity here",
+    "here_other": "{{formatted}} activities here",
+    "nothingHere": "No activities there. Tap closer to a line.",
+    "openFailed": "Could not open that activity",
+    "openFailedHint": "It may have been deleted from your diary.",
+    "sports": {
+      "running": "Running",
+      "cycling": "Cycling",
+      "walking": "Walking",
+      "hiking": "Hiking",
+      "swimming": "Swimming",
+      "rowing": "Rowing",
+      "fitnessEquipment": "Fitness equipment",
+      "strength": "Strength",
+      "other": "Other"
+    }
+  },
   "routes": {
     "addTitle": "Add a route",
     "watch": {
@@ -13759,8 +13934,8 @@
     "add": "Add lab result",
     "changeMarker": "Change",
     "chartEmpty": "No results yet",
-    "chartOtherUnits_one": "{{count}} result in another unit is not plotted.",
-    "chartOtherUnits_other": "{{count}} results in other units are not plotted.",
+    "chartOtherUnits_one": "{{count}} result with a missing or different unit is not plotted.",
+    "chartOtherUnits_other": "{{count}} results with missing or different units are not plotted.",
     "createCustom": "Add \"{{name}}\" as a new marker",
     "date": "Date of test",
     "dateFuture": "The test date cannot be in the future.",
@@ -17295,6 +17470,25 @@
     "loadError": "Could not load tests.",
     "logNotSaved": "Could not save your log",
     "logNotSavedHint": "Save it, then start pregnancy tracking."
+  },
+  "trimActivity": {
+    "action": "Trim",
+    "trimmed": "Trimmed",
+    "undo": "Undo",
+    "failed": "Could not change the activity.",
+    "description": "The red parts will be removed. You can undo this at any time.",
+    "suggestedTooFast": "The end is faster than a person can run, so the end handle has been placed where that starts.",
+    "suggestedStopped": "The recording stays in one place at the end, so the end handle has been placed where you stopped.",
+    "routeA11y": "The part of the route that will be kept",
+    "speedChart": "Speed over time",
+    "start": "Start",
+    "end": "End",
+    "distance": "Distance",
+    "time": "Time",
+    "pace": "Pace",
+    "unavailable": "This activity has no route to trim.",
+    "earlier": "−10s",
+    "later": "+10s"
   },
   "runWindow": {
     "rain": {
