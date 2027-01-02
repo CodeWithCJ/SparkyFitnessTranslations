@@ -879,8 +879,6 @@
                 "set": "Seria",
                 "prev": "Poprz.",
                 "reps": "Powt.",
-                "doNow": "Zrób teraz",
-                "doNowLabel": "Zrób {{name}} teraz",
                 "doNowHeld": "Najpierw zakończ lub anuluj trzymanie"
             },
             "superset": {
@@ -1686,8 +1684,7 @@
             "title": "Ustawienia eksportu zdrowia uległy zmianie",
             "message": "Eksporty są teraz skonfigurowane osobno dla każdego konta. Aby wznowić, włącz poniżej elementy, które chcesz eksportować. Wpisy zapisane przed aktualizacją pozostają w Twojej aplikacji zdrowia."
         },
-        "writebackSaveError": "Nie udało się zapisać ustawienia zapisywania zwrotnego. Spróbuj ponownie.",
-        "retryWritebackAccount": "Nie można zweryfikować konta do zapisywania zwrotnego. Dotknij, aby ponowić."
+        "writebackSaveError": "Nie udało się zapisać ustawienia zapisywania zwrotnego. Spróbuj ponownie."
     },
     "syncFrequency": {
         "title": "Synchronizacja w tle",
@@ -4847,7 +4844,6 @@
         "idle": {
             "noHistory": "Nie znaleziono historycznych danych w {{source}} dla włączonych metryk.",
             "noMetrics": "Nie włączono żadnych metryk. Najpierw włącz wybrane metryki w sekcji Synchronizacja danych zdrowotnych.",
-            "noServer": "Nie skonfigurowano aktywnego serwera.",
             "serverChanged": "Aktywny serwer zmienił się podczas importu, dlatego został on zatrzymany. Rozpocznij ponownie, aby zaimportować dane do bieżącego serwera.",
             "alreadyRunning": "Inna synchronizacja jest obecnie uruchomiona. Poczekaj na jej zakończenie, a następnie rozpocznij import.",
             "title": "Import historii danych zdrowotnych",
@@ -4892,7 +4888,6 @@
             "finishingPause": "Kończenie bieżącego zakresu, a następnie wstrzymywanie."
         },
         "interrupted": {
-            "selectionChanged": "Wybór metryk zmienił się od rozpoczęcia importu. Wznowienie użyje pierwotnego wyboru, a rozpoczęcie od nowa — bieżącego.",
             "savedDays": "Zaimportowane dni zostały zapisane. Rozpoczęcie od nowa usunie ten postęp i ponownie zaimportuje dane od pierwszego dnia."
         },
         "done": {

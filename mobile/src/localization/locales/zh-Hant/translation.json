@@ -1874,8 +1874,6 @@
                 "set": "組",
                 "prev": "上次",
                 "reps": "次數",
-                "doNow": "立即做",
-                "doNowLabel": "立即做 {{name}}",
                 "doNowHeld": "需先完成或取消目前的計時"
             },
             "superset": {
@@ -2598,8 +2596,7 @@
             "title": "健康匯出設定已變更",
             "message": "現在每個帳戶會分別設定匯出。要繼續，請在下方開啟要匯出的項目。升級前寫入的記錄會保留在健康應用程式中。"
         },
-        "writebackSaveError": "無法儲存回寫設定，請再試一次。",
-        "retryWritebackAccount": "無法驗證用於回寫的帳戶，點擊重試。"
+        "writebackSaveError": "無法儲存回寫設定，請再試一次。"
     },
     "syncFrequency": {
         "title": "後臺同步",
@@ -4689,7 +4686,6 @@
         "idle": {
             "noHistory": "在 {{source}} 中未找到你已啟用指標的過去資料。",
             "noMetrics": "未啟用任何指標。請先在健康同步下開啟你想要的指標。",
-            "noServer": "未配置活躍伺服器。",
             "serverChanged": "匯入期間活躍伺服器發生了更改，因此已停止。重新開始以匯入到當前伺服器。",
             "alreadyRunning": "另一個同步正在執行。請稍等它完成，然後開始匯入。",
             "title": "匯入你的健康歷史",
@@ -4730,7 +4726,6 @@
             "finishingPause": "正在收尾，隨後暫停。"
         },
         "interrupted": {
-            "selectionChanged": "自匯入開始以來，你的指標選擇已更改。恢復會使用原始選擇繼續，重新開始則會……",
             "savedDays": "已匯入的天數會保留。重新開始會丟棄它們並從第 1 天重新匯入。"
         },
         "done": {

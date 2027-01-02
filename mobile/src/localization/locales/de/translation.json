@@ -1592,8 +1592,6 @@
                 "set": "Satz",
                 "prev": "Vorher",
                 "reps": "Wdh.",
-                "doNow": "Jetzt ausführen",
-                "doNowLabel": "{{name}} jetzt ausführen",
                 "doNowHeld": "Beende oder brich das Halten zuerst ab"
             },
             "superset": {
@@ -2320,8 +2318,7 @@
             "title": "Die Einstellungen für den Gesundheitsexport haben sich geändert",
             "message": "Exporte werden jetzt für jedes Konto getrennt eingerichtet. Schalte unten ein, was du exportieren möchtest, um fortzufahren. Vor dem Upgrade geschriebene Einträge bleiben in deiner Gesundheits-App."
         },
-        "writebackSaveError": "Die Einstellung zur Rückübertragung konnte nicht gespeichert werden. Bitte versuche es erneut.",
-        "retryWritebackAccount": "Das Konto für die Rückübertragung konnte nicht überprüft werden. Zum Wiederholen tippen."
+        "writebackSaveError": "Die Einstellung zur Rückübertragung konnte nicht gespeichert werden. Bitte versuche es erneut."
     },
     "syncFrequency": {
         "title": "Hintergrund-Synchronisierung",
@@ -4752,7 +4749,6 @@
         "idle": {
             "noHistory": "In {{source}} wurden für deine aktivierten Werte keine historischen Daten gefunden.",
             "noMetrics": "Es sind keine Werte aktiviert. Aktiviere zuerst die gewünschten Werte unter „Gesundheits-Synchronisierung“.",
-            "noServer": "Es ist kein aktiver Server konfiguriert.",
             "serverChanged": "Der aktive Server hat sich während des Imports geändert, daher wurde er gestoppt. Starte erneut, um in den aktuellen Server zu importieren.",
             "alreadyRunning": "Gerade läuft bereits eine andere Synchronisierung. Warte einen Moment, bis sie abgeschlossen ist, und starte dann den Import.",
             "title": "Deinen Gesundheitsverlauf importieren",
@@ -4795,7 +4791,6 @@
             "finishingPause": "Wird abgeschlossen, dann pausiert."
         },
         "interrupted": {
-            "selectionChanged": "Deine Werteauswahl hat sich geändert, seit dieser Import begonnen hat. „Fortsetzen“ fährt mit der ursprünglichen Auswahl fort, „Von vorn beginnen“ verwendet die aktuelle.",
             "savedDays": "Bereits importierte Tage sind gespeichert. Wenn du von vorn beginnst, werden sie verworfen und ab Tag 1 neu importiert."
         },
         "done": {

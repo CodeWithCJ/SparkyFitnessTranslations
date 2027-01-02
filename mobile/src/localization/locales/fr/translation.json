@@ -1491,8 +1491,6 @@
                 "set": "N°",
                 "prev": "Avant",
                 "reps": "Rép",
-                "doNow": "Faire maintenant",
-                "doNowLabel": "Faire {{name}} maintenant",
                 "doNowHeld": "Terminez ou annulez d'abord le maintien"
             },
             "superset": {
@@ -5546,8 +5544,7 @@
             "title": "Les paramètres d'export santé ont changé",
             "message": "Les exports se configurent désormais séparément pour chaque compte. Pour reprendre, activez ci-dessous les éléments à exporter. Les enregistrements écrits avant la mise à jour restent dans votre application santé."
         },
-        "writebackSaveError": "Impossible d'enregistrer le réglage d'écriture. Réessayez.",
-        "retryWritebackAccount": "Impossible de vérifier le compte pour l'écriture. Touchez pour réessayer."
+        "writebackSaveError": "Impossible d'enregistrer le réglage d'écriture. Réessayez."
     },
     "syncFrequency": {
         "title": "Synchro en arrière-plan",
@@ -7419,7 +7416,6 @@
         "idle": {
             "noHistory": "Aucune donnée historique trouvée dans {{source}} pour les données activées.",
             "noMetrics": "Aucune donnée activée. Activez d'abord celles que vous voulez dans Synchro santé.",
-            "noServer": "Aucun serveur actif configuré.",
             "serverChanged": "Le serveur actif a changé pendant l'import, qui s'est arrêté. Recommencez pour importer dans le serveur actuel.",
             "alreadyRunning": "Une autre synchro est en cours. Attendez qu'elle se termine, puis lancez l'import.",
             "title": "Importer votre historique santé",
@@ -7464,7 +7460,6 @@
             "finishingPause": "Finalisation, puis mise en pause."
         },
         "interrupted": {
-            "selectionChanged": "Votre sélection de données a changé depuis le début de l'import. Reprendre conserve la sélection d'origine, Recommencer utilise l'actuelle.",
             "savedDays": "Les jours déjà importés sont conservés. Recommencer les supprime et réimporte depuis le jour 1."
         },
         "done": {

@@ -1302,8 +1302,6 @@
                 "set": "Sett",
                 "prev": "Forr.",
                 "reps": "Reps",
-                "doNow": "Gjør nå",
-                "doNowLabel": "Gjør {{name}} nå",
                 "doNowHeld": "Fullfør eller avbryt holdet først"
             },
             "superset": {
@@ -2001,7 +1999,6 @@
             "message": "Eksporteringer settes nå opp separat for hver konto. Slå på elementene du vil eksportere nedenfor for å fortsette. Oppføringer som ble skrevet før oppgraderingen, blir liggende i helseappen din."
         },
         "writebackSaveError": "Kunne ikke lagre tilbakeskrivingsinnstillingen. Prøv igjen.",
-        "retryWritebackAccount": "Kunne ikke bekrefte kontoen for tilbakeskriving. Trykk for å prøve igjen.",
         "unavailable": {
             "healthConnect": "Health Connect er ikke tilgjengelig. Kontroller at det er installert og aktivert.",
             "healthKit": "Helsedata (HealthKit) er ikke tilgjengelig. Slå på tilgang til Helse i iOS Helse-appen."
@@ -4537,7 +4534,6 @@
             "dataTypes": "Aktiverte datatyper",
             "noHistory": "Fant ingen historiske data i {{source}} for de aktiverte målingene dine.",
             "noMetrics": "Ingen målinger er aktivert. Slå på målingene du ønsker under Helsesynkronisering først.",
-            "noServer": "Ingen aktiv server er konfigurert.",
             "serverChanged": "Den aktive serveren ble endret under importen, så den stoppet. Start på nytt for å importere til den gjeldende serveren.",
             "alreadyRunning": "En annen synkronisering kjører akkurat nå. Vent et øyeblikk til den er ferdig, og start importen.",
             "description": "Importer alle tidligere {{source}}-data til SparkyFitness med en engangsimportering av hver aktiverte måling, fra dine tidligste registrerte data og frem til i dag.",
@@ -4593,7 +4589,6 @@
         "healthKitUnavailable": "Helsedata (HealthKit) er ikke tilgjengelig. Aktiver helsetilgang i iOS Helse-appen.",
         "androidLimit": "Health Connect begrenser hvor mye historiske data apper kan lese hver dag. Hvis grensen nås, fortsetter importen automatisk senere der den slapp.",
         "interrupted": {
-            "selectionChanged": "Utvalget av målinger har endret seg siden denne importen startet. Fortsett bruker det opprinnelige utvalget, mens Start på nytt bruker det nåværende.",
             "savedDays": "Dager som allerede er importert, er lagret. Å starte på nytt forkaster dem og importerer på nytt fra dag 1."
         }
     },

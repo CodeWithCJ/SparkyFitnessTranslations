@@ -1874,8 +1874,6 @@
                 "set": "组",
                 "prev": "上次",
                 "reps": "次数",
-                "doNow": "立即做",
-                "doNowLabel": "立即做 {{name}}",
                 "doNowHeld": "需先完成或取消当前的计时"
             },
             "superset": {
@@ -2598,8 +2596,7 @@
             "title": "健康导出设置已更改",
             "message": "现在每个账户分别设置导出。要继续，请在下方开启需要导出的项目。升级前写入的记录会保留在健康应用中。"
         },
-        "writebackSaveError": "无法保存回写设置，请重试。",
-        "retryWritebackAccount": "无法验证用于回写的账户，点击重试。"
+        "writebackSaveError": "无法保存回写设置，请重试。"
     },
     "syncFrequency": {
         "title": "后台同步",
@@ -4689,7 +4686,6 @@
         "idle": {
             "noHistory": "在 {{source}} 中未找到你已启用指标的过去数据。",
             "noMetrics": "未启用任何指标。请先在健康同步下开启你想要的指标。",
-            "noServer": "未配置活跃服务器。",
             "serverChanged": "导入期间活跃服务器发生了更改，因此已停止。重新开始以导入到当前服务器。",
             "alreadyRunning": "另一个同步正在运行。请稍等它完成，然后开始导入。",
             "title": "导入你的健康历史",
@@ -4730,7 +4726,6 @@
             "finishingPause": "正在收尾，随后暂停。"
         },
         "interrupted": {
-            "selectionChanged": "自导入开始以来，你的指标选择已更改。恢复会使用原始选择继续，重新开始则会……",
             "savedDays": "已导入的天数会保留。重新开始会丢弃它们并从第 1 天重新导入。"
         },
         "done": {
