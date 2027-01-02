@@ -18,7 +18,8 @@
         "challenges": "Wyzwania",
         "immunizations": "Szczepienia",
         "journal": "Pamiętnik",
-        "social": "Społeczność"
+        "social": "Społeczność",
+        "achievements": "Osiągnięcia"
     },
     "aboutDialog": {
         "title": "O SparkyFitness",
@@ -676,6 +677,11 @@
             "save": "Dodaj do treningu",
             "success": "Dodano ćwiczenia.",
             "error": "Nie udało się dodać ćwiczeń."
+        },
+        "equipmentLink": {
+            "label": "Gryf lub maszyna",
+            "automatic": "Automatycznie",
+            "hint": "Kalkulator talerzy wczytuje to dla ćwiczenia. Opcja Automatycznie wybiera gryf ze sprzętu."
         }
     },
     "documentationViewer": {
@@ -1663,7 +1669,24 @@
         "referenceLine": "Wartość referencyjna",
         "appleHealthNight": {
             "title": "Apple Health · Noc"
-        }
+        },
+        "trim": {
+            "action": "Przytnij",
+            "title": "Przytnij aktywność",
+            "description": "Zacieniowane fragmenty zostaną usunięte. Możesz to cofnąć w dowolnym momencie.",
+            "suggestedTooFast": "Koniec jest szybszy, niż człowiek może biec, więc uchwyt końca umieszczono tam, gdzie to się zaczyna.",
+            "suggestedStopped": "Nagranie na końcu stoi w miejscu, więc uchwyt końca umieszczono tam, gdzie się zatrzymano.",
+            "speedChart": "Prędkość w czasie",
+            "start": "Początek",
+            "end": "Koniec",
+            "distance": "Dystans",
+            "time": "Czas",
+            "pace": "Tempo",
+            "trimmed": "Przycięto",
+            "undo": "Cofnij",
+            "failed": "Nie udało się zmienić aktywności."
+        },
+        "bowelTab": "Wypróżnienia"
     },
     "exerciseReportsDashboard": {
         "compareTo": "Porównaj z",
@@ -3929,6 +3952,13 @@
             },
             "injuries": {
                 "description": "Śledź kontuzję za pomocą ocen bólu od 0 do 10 obok swoich biegów i treningów siłowych."
+            },
+            "achievements": {
+                "description": "XP, poziomy i plakietki za to, co już zapisujesz, tygodniowe zadania oraz opcjonalny ranking. Punktacja działa nawet po wyłączeniu, więc nic nie tracisz.",
+                "stillJoined": "Dołączono do rankingu. Inni przestaną Cię widzieć, gdy Osiągnięcia będą wyłączone także w aplikacji mobilnej lub gdy opuścisz ranking."
+            },
+            "bowelTracking": {
+                "description": "Zapisuj wypróżnienia w skali Bristol i sprawdzaj, jak często i jakie."
             }
         },
         "foodProviders": {
@@ -4260,6 +4290,17 @@
             "confirmDeleteDesc": "Usuwa zaimportowany zestaw danych OpenNutrition z tej instancji. Produkty już zapisane w dziennikach są zachowywane jako migawki.",
             "release": "Zestaw danych {{version}}.",
             "credit": "Dane żywnościowe: <site>OpenNutrition</site>. Licencja <odbl>Open Database License (ODbL v1.0)</odbl> i <dbcl>Database Contents License (DbCL v1.0)</dbcl>."
+        },
+        "weeklyCalorieBudget": {
+            "title": "Tygodniowy budżet kalorii",
+            "description": "Przenoś to, co zjadłeś ponad lub poniżej celów z wcześniejszych dni tygodnia, na pozostałe dni. Tygodniowy budżet to suma dziennych celów.",
+            "maxShift": "Największa dzienna zmiana",
+            "ruleCap": "Cel danego dnia nigdy nie zmienia się o więcej niż ta część jego własnego celu i nigdy nie spada poniżej Twojego bezpiecznego minimum.",
+            "ruleCycling": "Przy włączonym cyklowaniu kalorii zaplanowane dni wysokie nie liczą się jako przekroczenie, a dni wysokie otrzymują większą część zmiany niż dni niskie.",
+            "ruleWeekStart": "Tydzień zaczyna się od pierwszego dnia tygodnia (Preferencje). Niczego nie przenosi się na następny tydzień.",
+            "ruleCompleted": "Liczą się tylko zakończone dni. Dzień bez zapisów liczy się jako dzień na celu, a dzisiejsze jedzenie przechodzi na jutro, nie na dziś.",
+            "ruleStartsToday": "Włączenie zaczyna się od dzisiaj: wcześniejsze dni tego tygodnia nie są liczone.",
+            "ruleExercise": "Kalorie z ćwiczeń dodawane z powrotem w Twoim trybie korekty liczą się w dniu ich zapisania, więc trening nigdy nie jest liczony podwójnie."
         }
     },
     "admin": {
@@ -4590,6 +4631,12 @@
             "openReports_other": "{{count}} open reports",
             "openReports_few": "{{count}} otwarte zgłoszenia",
             "openReports_many": "{{count}} otwartych zgłoszeń"
+        },
+        "achievements": {
+            "description": "Włącz lub wyłącz XP, poziomy, plakietki i ranking.",
+            "title": "Osiągnięcia",
+            "label": "Zezwalaj na osiągnięcia na tym serwerze",
+            "help": "Użytkownicy zdobywają XP, poziomy i plakietki za to, co zapisują, i mogą dołączyć do rankingu. Po wyłączeniu osiągnięcia są ukryte, a punktacja zatrzymuje się; nic nie jest usuwane, a dni pomiędzy zostaną naliczone po ponownym włączeniu. Wydarzenia ograniczone w czasie są odczytywane z GitHuba, podobnie jak ogłoszenia, tylko wtedy, gdy włączone jest sprawdzanie nowych wersji."
         }
     },
     "goals": {
@@ -4777,7 +4824,9 @@
                 "useGainPace": "Użyj przyrostu {{pace}} {{unit}} tygodniowo",
                 "useHighCut": "Użyj „{{mode}}”",
                 "switchToMaintain": "Przełącz cel kaloryczny na „{{mode}}”"
-            }
+            },
+            "useGarminStepGoal": "Używaj dziennego celu kroków Garmina",
+            "useGarminStepGoalHint": "Każdy dzień korzysta z celu kroków ustawionego przez Garmin. Dni bez takiego celu korzystają z Twojego dziennego celu kroków."
         },
         "mealDistribution": {
             "selectTemplate": "Wybierz szablon rozkładu",
@@ -5426,6 +5475,26 @@
         "workoutRefuel": {
             "added": "+{{amount}} {{unit}} z Twoich treningów",
             "stepLabel": "Uzupełnienie po treningu ({{percentage}}% z {{workout}} {{unit}}):"
+        },
+        "weeklyBudget": {
+            "title": "Tygodniowy budżet",
+            "used": "Wykorzystano z {{total}}",
+            "remaining": "Pozostało",
+            "todayTarget": "Cel na ten dzień",
+            "reasonNoDays": "W tym tygodniu nie policzono jeszcze żadnych zakończonych dni, więc ten dzień zachowuje własny cel.",
+            "reasonOnTrack": "Jesteś na dobrej drodze w tym tygodniu, więc ten dzień zachowuje własny cel.",
+            "daysLeftOne": "Pozostał 1 dzień",
+            "daysLeftMany": "Pozostało {{count}} dni",
+            "reasonUnder": "Dotychczas {{amount}} {{unit}} poniżej celu, rozłożone na {{daysLeft}}: {{shift}} {{unit}} tego dnia.",
+            "reasonOver": "Dotychczas {{amount}} {{unit}} ponad cel, rozłożone na {{daysLeft}}: {{shift}} {{unit}} tego dnia.",
+            "cyclingShare": "Dni wysokie otrzymują większą część, a dni niskie mniejszą.",
+            "stepLabel": "Tygodniowy budżet:",
+            "estimateNoteCycling": "Suma tygodnia jest szacunkowa: pozostałe dni korzystają z Twojego planu cyklowania kalorii.",
+            "limitedByCap": "Ograniczone do ±{{percent}}% dziennego celu.",
+            "limitedByCapLater": "Ograniczone do ±{{percent}}% dziennego celu; reszta zostaje w tygodniu na późniejsze dni.",
+            "limitedByFloor": "Bezpieczne minimum ograniczyło podział zmiany.",
+            "unloggedDays": "Dni bez zapisów: {{count}} — liczą się jako dzień na celu.",
+            "estimateNote": "Suma tygodnia jest szacunkowa: pozostałe dni korzystają z dzisiejszego celu bazowego ({{base}} {{unit}})."
         }
     },
     "foodDiary": {
@@ -5636,7 +5705,8 @@
             "symptoms": "Objawy",
             "oralCare": "Higiena jamy ustnej",
             "bloodPressure": "Ciśnienie krwi",
-            "mood": "Nastrój"
+            "mood": "Nastrój",
+            "bowel": "Wypróżnienia"
         },
         "bmr": "BMR (kcal)",
         "failedToLoadPreviousCustom": "Nie udało się wczytać poprzednich własnych wartości.",
@@ -6615,7 +6685,16 @@
             "reminderTimeLabel": "Godzina przypomnienia {{number}}",
             "removeReminder": "Usuń godzinę przypomnienia",
             "reminderHint": "Przypomnienia wysyła aplikacja mobilna."
-        }
+        },
+        "hidden": "Ukryte",
+        "showAgain": "Pokaż ponownie",
+        "removeTitle": "Ukryć lub usunąć {{name}}?",
+        "removeMessage": "Ukryj tę kategorię, aby zachować jej historię i usunąć ją z nowych wpisów dnia. Możesz ją później pokazać ponownie. Usunięcie kategorii usuwa także jej historię.",
+        "hide": "Ukryj (zachowaj historię)",
+        "deleteWithHistory": "Usuń wraz z historią",
+        "permanentTitle": "Usunąć trwale?",
+        "permanentMessage": "Trwale usuwa {{name}} i wszystkie pomiary zapisane w tej kategorii. Nie można tego cofnąć.",
+        "deletePermanently": "Usuń trwale"
     },
     "customMeasurements": {
         "title": "Pomiary własne - {{date}}",
@@ -8318,7 +8397,9 @@
             "skip": "Pomiń ten krok",
             "recipeBook": "Przepisy i kroki gotowania",
             "social": "Udostępniaj posiłki i treningi osobom na tym serwerze",
-            "injuries": "Kontuzje i ocena bólu"
+            "injuries": "Kontuzje i ocena bólu",
+            "achievements": "XP, poziomy i plakietki za to, co zapisujesz",
+            "bowelTracking": "Wypróżnienia"
         }
     },
     "chat": {
@@ -8363,11 +8444,19 @@
             "selectProvider": "Wybierz dostawcę",
             "expandChat": "Rozwiń czat",
             "minimizeChat": "Zminimalizuj czat",
-            "closeChat": "Zamknij czat"
+            "closeChat": "Zamknij czat",
+            "deleteChat": "Usuń czat",
+            "clearCoachChat": "Wyczyść czat"
         },
         "sparkyChatInterface": {
             "chatError": "Błąd czatu",
-            "failedToProcessMessagePlease": "Nie udało się przetworzyć wiadomości. Sprawdź ustawienia usługi AI."
+            "failedToProcessMessagePlease": "Nie udało się przetworzyć wiadomości. Sprawdź ustawienia usługi AI.",
+            "checkingArrival": "Coś poszło nie tak. Sprawdzanie, czy Sparky otrzymał Twoją wiadomość…",
+            "attachmentUnreadable": "Nie udało się odczytać załączonego pliku. Usuń go lub załącz ponownie.",
+            "messageLost": "Sparky nie otrzymał Twojej ostatniej wiadomości. Wyślij ją ponownie.",
+            "messageUnsure": "Nie udało się sprawdzić, czy Sparky otrzymał Twoją ostatnią wiadomość. Zajrzyj do jego czatu, zanim wyślesz ją ponownie.",
+            "stillAnswering": "Sparky wciąż pracuje nad tą odpowiedzią…",
+            "stopAnswer": "Zatrzymaj"
         },
         "approval": {
             "title": "Zezwolić na ten krok?",
@@ -8418,7 +8507,7 @@
         "outsideSource": {
             "line": "Użyto <bold>{{servers}}</bold>. Coś wygląda nie tak?",
             "delete": "Usuń tę wiadomość",
-            "clear": "Wyczyść czat",
+            "clear": "Usuń tę rozmowę",
             "failed": "Nie udało się usunąć tej wiadomości. Spróbuj ponownie.",
             "deleteTitle": "Usunąć tę odpowiedź?",
             "deleteBody": "Spowoduje to usunięcie odpowiedzi z czatu. Nie cofnie żadnych zmian, które Sparky już wprowadził.",
@@ -8443,6 +8532,36 @@
         "outsideError": {
             "unavailable": "{{server}} nie odpowiedział. Spróbuj ponownie później.",
             "turnedOff": "{{server}} jest dla Ciebie wyłączony w ustawieniach AI."
+        },
+        "clearCoach": {
+            "title": "Wyczyścić ten czat?",
+            "body": "Trwale usuwa Twoje wiadomości z {{name}}. Trener i jego ustawienia pozostają. Nie można tego cofnąć.",
+            "cancel": "Anuluj",
+            "clear": "Wyczyść",
+            "failed": "Nie udało się wyczyścić tego czatu."
+        },
+        "deleteChat": {
+            "title": "Usunąć ten czat?",
+            "body": "Trwale usuwa „{{name}}” i jego wiadomości. Nie można tego cofnąć.",
+            "cancel": "Anuluj",
+            "delete": "Usuń"
+        },
+        "list": {
+            "label": "Twoje czaty",
+            "new": "Nowy",
+            "newChat": "Nowy czat",
+            "untitled": "Czat bez tytułu",
+            "empty": "Nie masz jeszcze czatów. Wyślij wiadomość, aby rozpocząć.",
+            "options": "Opcje dla: {{name}}",
+            "rename": "Zmień nazwę",
+            "delete": "Usuń",
+            "renameTitle": "Zmień nazwę czatu",
+            "name": "Nazwa czatu",
+            "cancel": "Anuluj",
+            "save": "Zapisz",
+            "loadFailed": "Nie udało się wczytać Twoich czatów.",
+            "renameFailed": "Nie udało się zmienić nazwy tego czatu.",
+            "deleteFailed": "Nie udało się usunąć tego czatu."
         }
     },
     "foodCsvImport": {
@@ -8846,12 +8965,12 @@
         "imagesReorderHint": "Przeciągnij, aby zmienić kolejność. Pierwszy obraz jest używany jako miniatura."
     },
     "dailyHealthMetrics": {
-        "title": "Podsumowanie dziennego stanu zdrowia z urządzenia ubieralnego",
+        "title": "Podsumowanie z urządzenia ubieralnego",
         "bodyBattery": "Bateria organizmu",
         "avgStress": "Śr. stres",
         "max": "Maks.: {{val}}",
         "restingHr": "Tętno spoczynkowe",
-        "vo2Max": "Maks. VO2",
+        "vo2Max": "VO₂ Max",
         "fitnessAge": "Wiek sprawności: {{val}}",
         "peak": "Szczyt",
         "readiness": "Gotowość",
@@ -8870,7 +8989,23 @@
         "enduranceScore": "Wytrzymałość",
         "hillScore": "Wzgórza",
         "lactateThreshold": "Próg mleczanowy",
-        "bpmUnit": "bpm"
+        "bpmUnit": "bpm",
+        "charged": "Naładowany",
+        "drained": "Rozładowany",
+        "racePredictions": "Prognozy wyników",
+        "runningDetails": "Szczegóły biegania",
+        "recoveryTime": "Regeneracja: {{val}} godz.",
+        "recoveryTimeTitle": "Czas regeneracji",
+        "heartRateRecovery": "Regeneracja po 1 min: {{val}}",
+        "heartRateRecoveryTitle": "Regeneracja tętna po 1 min",
+        "chronicLabel": "przewlekły",
+        "ratioLabel": "wskaźnik",
+        "lowLabel": "Niski",
+        "maxStress": "Maks. stres",
+        "fitnessAgeTitle": "Wiek sprawności",
+        "weeklyDetail": "Tygodniowo: {{val}}",
+        "hoursUnit": "godz.",
+        "yearsUnit": "lat"
     },
     "auth": {
         "registerSuccess": "Konto zostało pomyślnie utworzone!",
@@ -9167,7 +9302,7 @@
         "last365Days": "Ostatnie 365 dni",
         "last7Days": "Ostatnie 7 dni",
         "last90Days": "Ostatnie 90 dni",
-        "polarWarning": "Uwaga: Polar umożliwia synchronizowanie wyłącznie danych zarejestrowanych po połączeniu konta z SparkyFitness.",
+        "polarWarning": "Uwaga: Polar udostępnia do 365 dni dziennej aktywności i tętna, ale tylko treningi przesłane po połączeniu konta z SparkyFitness.",
         "syncNow": "Rozpocznij synchronizację",
         "title": "Synchronizuj dane {{provider}}",
         "last180Days": "Ostatnie 180 dni",
@@ -9980,7 +10115,9 @@
         "mealUnavailable": "Posiłek niedostępny",
         "linkedMealServingMeal": "Powiązany posiłek: {{meal}} ({{serving}}) • {{mealType}}",
         "linkedMealServing": "Powiązany posiłek: {{meal}} ({{serving}})",
-        "mealNeedsVolume": "Wprowadź objętość szklanki dla napoju powiązanego z posiłkiem."
+        "mealNeedsVolume": "Wprowadź objętość szklanki dla napoju powiązanego z posiłkiem.",
+        "quickAddToggle": "Pokaż w Napojach szybkiego dodawania",
+        "quickAddHint": "Wyświetla się jako przycisk napoju jednokrotnego dotknięcia na pulpicie i w Dzienniku. Szablony szybkiego dodawania nie mogą być głównym pojemnikiem na wodę."
     },
     "homeFasting": {
         "startNew": "Rozpocznij nowy post",
@@ -10412,7 +10549,43 @@
             "duration": "{{value}} min",
             "totalDuration": "Łączny czas trwania"
         },
-        "sessionLoadError": "Nie udało się wczytać sesji."
+        "sessionLoadError": "Nie udało się wczytać sesji.",
+        "activityMap": {
+            "title": "Wszędzie, gdzie byłeś",
+            "description": "Wszystkie Twoje aktywności GPS na jednej mapie. Im częściej korzystasz z danej ulicy, tym mocniejsza jest jej linia. Tylko Ty to widzisz.",
+            "loading": "Wczytywanie mapy...",
+            "error": "Nie udało się wczytać Twojej mapy. Spróbuj ponownie później.",
+            "empty": "Brak jeszcze aktywności GPS. Zapisz aktywność w aplikacji mobilnej, połącz zegarek lub usługę albo zaimportuj plik FIT, GPX lub TCX.",
+            "sport": "Dyscyplina",
+            "allSports": "Wszystkie dyscypliny",
+            "year": "Rok",
+            "allTime": "Cały okres",
+            "recent": "Wyróżnij ostatnie {{days}} dni",
+            "hideHome": "Ukryj mój dom",
+            "hideHomeNote": "Robisz zrzut ekranu? Opcja „Ukryj mój dom” pomija obszar 200 m wokół miejsca rozpoczęcia i zakończenia każdej aktywności. Aktywność, która zaczęła się gdzie indziej i przechodzi przez Twój dom, nadal go pokaże.",
+            "total_one": "{{activities}} aktywność, {{distance}}",
+            "total_other": "{{activities}} activities, {{distance}}",
+            "total_few": "{{activities}} aktywności, {{distance}}",
+            "total_many": "{{activities}} aktywności, {{distance}}",
+            "pending_one": "Nadal dodawano {{count}} starszą aktywność.",
+            "pending_other": "Still adding {{count}} older activities.",
+            "pending_few": "Nadal dodawano {{count}} starsze aktywności.",
+            "pending_many": "Nadal dodawano {{count}} starszych aktywności.",
+            "clickHint": "Kliknij linię, aby zobaczyć tamtejsze aktywności.",
+            "nothingHere": "Brak tam aktywności. Kliknij bliżej linii.",
+            "here": "Aktywności tutaj: {{total}}",
+            "sports": {
+                "running": "Bieganie",
+                "cycling": "Kolarstwo",
+                "walking": "Chodzenie",
+                "hiking": "Wędrówki piesze",
+                "swimming": "Pływanie",
+                "rowing": "Wioślarstwo",
+                "fitness_equipment": "Cardio na siłowni",
+                "strength": "Trening siłowy",
+                "other": "Inna"
+            }
+        }
     },
     "exerciseDisplayNames": {
         "mixedCardio": "Cardio mieszane",
@@ -10485,7 +10658,8 @@
         "spirit_single": "Destylat (porcja, 40%)",
         "quickAdd": "Szybkie dodawanie napojów",
         "caffeineBadge": "kofeina {{amount}} mg",
-        "alcoholBadge": "{{abv}}% alk."
+        "alcoholBadge": "{{abv}}% alk.",
+        "addCustom": "Dodaj własny szablon"
     },
     "interval": {
         "countdown": "Przygotuj się",
@@ -10606,7 +10780,8 @@
             "tooHardRepeated": "Lżej dzisiaj: za trudno przez dwie sesje z rzędu.",
             "highEffort": "Utrzymujemy ciężar: Twoje ostatnie serie były blisko maksymalnego wysiłku.",
             "tooEasyRepeated": "O krok ciężniej: za łatwo przez dwie sesje z rzędu.",
-            "lowEffort": "Krok cięższy: Twoje ostatnie serie zapisano jako lekkie."
+            "lowEffort": "Krok cięższy: Twoje ostatnie serie zapisano jako lekkie.",
+            "timeOff": "Na razie lżej: wracasz po przerwie."
         },
         "declined": "Używamy Twojej zwykłej podpowiedzi.",
         "variation": "Robiłeś to w ostatnich treningach. Spróbować wariantu?",
@@ -11054,7 +11229,8 @@
         "chartLabel": "Dni treningowe w tygodniu",
         "setsTitle": "Serie na mięsień",
         "noSets": "Brak zapisanych serii w tym lub poprzednim tygodniu.",
-        "loadFailed": "Nie udało się wczytać regularności treningów."
+        "loadFailed": "Nie udało się wczytać regularności treningów.",
+        "weeksWithOff": "{{weeks}}, {{off}} wolne"
     },
     "foodAssistant": {
         "state": "Preferencje żywieniowe i zadania",
@@ -12024,7 +12200,8 @@
             "stepCooldown": "Schłodzenie",
             "stepEasy": "Łatwy",
             "stepTempo": "Tempo",
-            "stepHard": "Trudny"
+            "stepHard": "Trudny",
+            "startDayOff": "Następny trening poczeka do końca Twojej przerwy."
         },
         "custom": {
             "intro": "Plany, które napisałeś lub stworzyłeś w aplikacji mobilnej. Uruchom jeden, aby podążać za nim jak za każdym innym programem.",
@@ -12382,7 +12559,8 @@
             "food": "Jedzenie",
             "training": "Trening",
             "body": "Ciało",
-            "bloodPressure": "Ciśnienie krwi"
+            "bloodPressure": "Ciśnienie krwi",
+            "bowel": "Wypróżnienia"
         },
         "metrics": {
             "mood": "Nastrój",
@@ -12409,7 +12587,9 @@
             "trainingLoad": "Obciążenie treningowe",
             "weightTrend": "Trend masy ciała",
             "steps": "Kroki",
-            "vo2Max": "VO2 max"
+            "vo2Max": "VO2 max",
+            "bowelMovements": "Wypróżnienia",
+            "bristolAverage": "Średni typ w skali Bristol"
         },
         "metricNouns": {
             "meditated": "medytowaniu"
@@ -12603,7 +12783,9 @@
             "weight": "masa ciała",
             "sleep": "sen",
             "workouts": "treningi",
-            "meditation": "medytacja"
+            "meditation": "medytacja",
+            "bowel": "wypróżnienia",
+            "bristol": "Typy w skali Bristol"
         },
         "answer": {
             "throughYesterday": "Do wczoraj",
@@ -12832,7 +13014,18 @@
         "failedToSave": "Nie udało się zapisać talerzy i sztang.",
         "failedToReset": "Nie udało się zresetować talerzy i sztang.",
         "saved": "Talerze i sztangi zapisane.",
-        "reset": "Talerze i sztangi zresetowane."
+        "reset": "Talerze i sztangi zresetowane.",
+        "nothingBelowMachine": "Cel jest lżejszy niż ciężar początkowy maszyny.",
+        "changedElsewhere": "Twoje talerze i gryfy zostały zmienione gdzie indziej po otwarciu tego okna. Zamknij je i otwórz ponownie, aby je zobaczyć, a potem wprowadź zmianę jeszcze raz.",
+        "noPlatesMachine": "Brak talerzy, tylko ciężar początkowy.",
+        "perHorn": "Talerze na każdym rogu",
+        "loadSummaryMachine": "{{perSide}} {{unit}} na róg · łącznie {{total}} {{unit}}",
+        "machineSummary": "{{machine}} · ciężar początkowy {{weight}} {{unit}} · rogi: {{count}}",
+        "baseWeight": "Ciężar początkowy {{weight}} {{unit}}",
+        "barOrMachine": "Gryf lub maszyna",
+        "rememberForExercise": "Zapamiętaj dla tego ćwiczenia",
+        "failedToLoadLinks": "Nie udało się wczytać gryfów i maszyn używanych w Twoich ćwiczeniach.",
+        "failedToSaveLink": "Nie udało się zapisać gryfu lub maszyny dla tego ćwiczenia."
     },
     "heartRate": {
         "exerciseSession": "Sesja treningowa",
@@ -12915,9 +13108,9 @@
         "add": "Dodaj wynik badania",
         "changeMarker": "Zmień",
         "chartEmpty": "Brak wyników",
-        "chartOtherUnits_one": "{{count}} wynik w innej jednostce nie jest wyświetlany na wykresie.",
-        "chartOtherUnits_few": "{{count}} wyniki w innych jednostkach nie są wyświetlane na wykresie.",
-        "chartOtherUnits_many": "{{count}} wyników w innych jednostkach nie jest wyświetlanych na wykresie.",
+        "chartOtherUnits_one": "{{count}} wynik z brakującą lub inną jednostką nie jest wyświetlany na wykresie.",
+        "chartOtherUnits_few": "{{count}} wyniki z brakującymi lub innymi jednostkami nie są wyświetlane na wykresie.",
+        "chartOtherUnits_many": "{{count}} wyników z brakującymi lub innymi jednostkami nie jest wyświetlanych na wykresie.",
         "createCustom": "Dodaj „{{name}}” jako nowy wskaźnik",
         "date": "Data badania",
         "dateFuture": "Data badania nie może być w przyszłości.",
@@ -13069,7 +13262,7 @@
             },
             "chooseFile": "Wybierz plik PDF lub zdjęcie",
             "introWeb": "Wybierz PDF wyniku badania albo jego zdjęcie lub zrzut ekranu. Twój dostawca AI go odczyta, a Ty przejrzysz wyniki, zanim cokolwiek zostanie zapisane. Samo badanie nie jest przechowywane.",
-            "editHintWeb": "Sprawdź wartości względem wyniku badania. Każdy wynik jest zapisywany z jednostką i zakresem referencyjnym pokazanym tutaj: takimi, jakie wydrukował raport, lub domyślnymi dla wskaźnika, gdy raport ich nie podał.",
+            "editHintWeb": "Sprawdź każdą wartość, jednostkę i zakres referencyjny wobec swojego raportu. Wybierz pomiar, aby go poprawić. Wyniki bez jednostki zostają w historii. Pojawiają się na wykresie tylko wtedy, gdy własny znacznik i wszystkie jego wyniki nie mają jednostki.",
             "tooLarge": "Ten plik jest za duży, aby go odczytać (limit 14 MB).",
             "nothingFound": "W tym badaniu nie znaleziono wyników.",
             "readFailed": "Nie udało się otworzyć tego pliku.",
@@ -13169,7 +13362,10 @@
             "pick": "Wybierz wskaźnik",
             "confirm": "Przenieś",
             "failed": "Nie udało się przenieść wyniku."
-        }
+        },
+        "unknownUnit": "Brak jednostki",
+        "unitChanged": "Poprzednia jednostka: {{previous}}. Sprawdź nową jednostkę ({{unit}}). Sparky zachowa wartość tak, jak została wprowadzona.",
+        "unitMissing": "Poprzednia jednostka: {{previous}}. Bez jednostki ten wynik pojawi się tylko w historii."
     },
     "oralCare": {
         "title": "Higiena jamy ustnej",
@@ -14808,7 +15004,12 @@
             "preview_other": "{{weights}} {{unit}} · {{count}} weights",
             "preview_few": "{{weights}} {{unit}} · {{count}} obciążniki",
             "preview_many": "{{weights}} {{unit}} · {{count}} obciążników"
-        }
+        },
+        "plateLoaded": "Ładowane talerzami",
+        "plateLoadedHint": "Kalkulator talerzy odejmuje ciężar początkowy od zapisywanego ciężaru i rozkłada talerze równo na rogi.",
+        "baseWeight": "Ciężar początkowy ({{unit}})",
+        "baseWeightHint": "Ile waży sanki lub ramiona bez talerzy. Zostaw puste, aby zapisywać tylko talerze.",
+        "weightHorns": "Rogi, na które ładujesz talerze"
     },
     "bikes": {
         "title": "Rowery",
@@ -16210,7 +16411,8 @@
         "sections": {
             "bloodPressure": "Ciśnienie krwi",
             "medications": "Leki",
-            "associations": "Przed i po każdej zmianie"
+            "associations": "Przed i po każdej zmianie",
+            "bowel": "Wypróżnienia"
         },
         "latestWeek": "Ostatnie 7 dni",
         "wholeRange": "Wszystkie dni",
@@ -16244,7 +16446,13 @@
         "noReadings": "Brak pomiarów ciśnienia krwi w tych dniach.",
         "footer": "Dane zgłoszone samodzielnie w SparkyFitness. To nie jest diagnoza.",
         "chartCaption": "Średnia dzienna w mmHg.",
-        "chartMarks": "Linia z numerem oznacza zmianę leku, opisaną poniżej pod tym numerem."
+        "chartMarks": "Linia z numerem oznacza zmianę leku, opisaną poniżej pod tym numerem.",
+        "noBowel": "W tych dniach nic nie zapisano.",
+        "bowelMovements": "Wypróżnienia",
+        "bowelDays": "Dni z zapisami",
+        "bowelNone": "Dni oznaczone jako brak",
+        "bowelFlagged": "Krew albo kolor czarny lub czerwony zapisano w dniach:",
+        "bowelNote": "Typy w skali Bristol: 1–2 twardy, 3–4 typowy, 5–7 luźny. Dni bez zapisów są nieznane, a nie zerowe."
     },
     "mealPlanner": {
         "title": "Planer posiłków",
@@ -16484,7 +16692,11 @@
             "cycleDay": "Bieżący dzień cyklu",
             "nextPeriod": "Szacowana następna miesiączka",
             "ring": "Pierścień cyklu (wymaga długości cyklu)",
-            "phase": "Bieżąca faza"
+            "phase": "Bieżąca faza",
+            "date": "Data",
+            "level": "Poziom",
+            "activeWeeks": "Aktywne tygodnie z rzędu",
+            "xp": "Łączne XP"
         },
         "size": {
             "story": "Relacja",
@@ -16587,7 +16799,11 @@
             "phaseOvulation": "Owulacja (szacunek)",
             "phaseLuteal": "Lutealna",
             "discreetAvgCycle": "Średnia długość",
-            "discreetCycleDay": "Dzień"
+            "discreetCycleDay": "Dzień",
+            "awardTitle": "Osiągnięcie",
+            "level": "Poziom",
+            "activeWeeks": "Aktywne tygodnie z rzędu",
+            "xp": "Łączne XP"
         },
         "customColor": "Kolor niestandardowy",
         "chooseDetail": "Włącz to, co chcesz udostępnić.",
@@ -16693,5 +16909,719 @@
         "duration": "Czas",
         "pace": "Tempo",
         "rpe": "RPE"
+    },
+    "timeOff": {
+        "line": {
+            "stillOff": "Nadal na przerwie?",
+            "until": "Przerwa do {{date}}",
+            "since": "Przerwa od {{date}}",
+            "easy": "Tylko lekki trening, kiedy masz na to ochotę.",
+            "better": "Brak gorączki od dnia i lepsze samopoczucie?",
+            "welcome": "Witamy z powrotem. Na początku trochę spokojniej?",
+            "returning": "Stopniowy powrót do treningu",
+            "liftsUntil": "Lżejsze sesje siłowe do {{date}}.",
+            "planned": "Zaplanowana przerwa: od {{from}} do {{until}}",
+            "plannedFrom": "Zaplanowana przerwa od {{from}}",
+            "ask": "Robisz przerwę?",
+            "newPlanBelow": "Po tak długiej przerwie rozpoczęcie nowego planu poniżej też jest rozsądnym wyborem.",
+            "newPlan": "Lub rozpocznij nowy plan"
+        },
+        "actions": {
+            "back": "Jestem z powrotem",
+            "stillOff": "Nadal na przerwie",
+            "extend": "Przedłuż",
+            "change": "Zmień",
+            "better": "Tak, czuję się lepiej",
+            "notYet": "Jeszcze nie",
+            "ease": "Wróć stopniowo",
+            "skip": "Kontynuuj zgodnie z planem",
+            "cancel": "Anuluj przerwę",
+            "take": "Weź przerwę",
+            "no": "Nie"
+        },
+        "past": {
+            "row": "{{from}} – {{until}} · {{reason}}",
+            "remove": "Usuń tę przerwę"
+        },
+        "dialog": {
+            "changeTitle": "Zmień przerwę",
+            "title": "Weź przerwę",
+            "intro": "Trening czeka na Ciebie, a seria jest zachowana. Jedzenie, woda i leki działają jak zwykle.",
+            "why": "Powód",
+            "private": "Powód widzisz tylko Ty. Osoby, którym udostępniasz, widzą dni przerwy.",
+            "from": "Pierwszy dzień przerwy",
+            "until": "Ostatni dzień przerwy",
+            "sickRest": "Odpoczywaj, gdy jesteś chory. Żaden trening nie będzie proponowany, dopóki nie powiesz, że czujesz się lepiej.",
+            "during": "W trakcie",
+            "nothing": "Nic",
+            "easy": "Tylko łatwe",
+            "finishMoves": "Twój program zostaje na miejscu. Zakończyłby się {{after}} zamiast {{before}}.",
+            "placeKept": "Twój program zostaje na miejscu, dopóki nie wrócisz.",
+            "raceInside": "Twoja data celu wypada w trakcie tej przerwy i się nie przesuwa.",
+            "pastRace": "Data celu się nie przesuwa, więc ostatnie treningi już się przed nią nie mieszczą. Strona programu pokazuje dostępne opcje.",
+            "garmin": "Treningi już wysłane do Garmina pozostają w jego kalendarzu.",
+            "save": "Zapisz",
+            "start": "Weź przerwę",
+            "notSure_one": "Jeszcze nie wiem. Zapytaj ponownie za {{count}} dzień.",
+            "notSure_other": "Not sure yet. Ask me again every {{count}} days.",
+            "notSure_few": "Jeszcze nie wiem. Zapytaj ponownie za {{count}} dni.",
+            "notSure_many": "Jeszcze nie wiem. Zapytaj ponownie za {{count}} dni."
+        },
+        "reason": {
+            "sick": "Choroba",
+            "away": "Wyjazd",
+            "break": "Po prostu potrzebuję przerwy"
+        },
+        "plan": {
+            "oneSetFewer": "Twoja pierwsza sesja siłowa ma o jedną serię mniej.",
+            "halfSetsLighter": "Sesje siłowe mają o połowę mniej serii z ciężarem {{percent}}% przez {{days}} dni.",
+            "halfSets": "Sesje siłowe mają o połowę mniej serii przez {{days}} dni.",
+            "runsShorterEasy_one": "Twój następny trening jest o {{percent}}% krótszy, bez ciężkich części.",
+            "runsShorterEasy_other": "Your next {{count}} workouts are {{percent}}% shorter, with no hard parts.",
+            "runsShorterEasy_few": "Twoje kolejne {{count}} treningi są o {{percent}}% krótsze, bez ciężkich części.",
+            "runsShorterEasy_many": "Twoich kolejnych {{count}} treningów jest o {{percent}}% krótszych, bez ciężkich części.",
+            "runsShorter_one": "Twój następny trening jest o {{percent}}% krótszy.",
+            "runsShorter_other": "Your next {{count}} workouts are {{percent}}% shorter.",
+            "runsShorter_few": "Twoje kolejne {{count}} treningi są o {{percent}}% krótsze.",
+            "runsShorter_many": "Twoich kolejnych {{count}} treningów jest o {{percent}}% krótszych.",
+            "runsEasy_one": "Twój następny trening będzie łatwy.",
+            "runsEasy_other": "Your next {{count}} workouts are easy ones.",
+            "runsEasy_few": "Twoje kolejne {{count}} treningi będą łatwe.",
+            "runsEasy_many": "Twoich kolejnych {{count}} treningów będzie łatwych."
+        },
+        "errors": {
+            "overlap": "Masz już przerwę w niektórych z tych dni.",
+            "save": "Nie udało się zapisać przerwy. Spróbuj ponownie."
+        },
+        "day": "Przerwa"
+    },
+    "splitClock": {
+        "title": "Zegar międzyczasów",
+        "partOfTotal": "Część {{current}} z {{total}}",
+        "transition": "Tranzycja",
+        "total": "Suma",
+        "nextUp": "Następnie: {{name}}",
+        "lastPart": "Ostatnia część",
+        "start": "Start",
+        "next": "Dalej",
+        "finish": "Zakończ",
+        "undo": "Cofnij ostatnie dotknięcie",
+        "transitionsOn": "Tranzycje wł.",
+        "transitionsOff": "Tranzycje wył.",
+        "shorten": "Skróć {{name}} o 5 sekund",
+        "lengthen": "Wydłuż {{name}} o 5 sekund",
+        "running": "Bieganie",
+        "stations": "Stacje",
+        "transitions": "Tranzycje",
+        "splits": "Międzyczasy",
+        "unfinished": "Nieukończono: {{done}} z {{total}} części",
+        "runsSlowed": "Twoje biegi zwolniły o {{percent}}%.",
+        "runsSpedUp": "Twoje biegi przyspieszyły o {{percent}}%.",
+        "runsSteady": "Twoje biegi utrzymały równe tempo.",
+        "slowestStation": "{{name}} zajął najwięcej czasu ze wszystkich stacji.",
+        "templateAdded": "Dodano. Znajdziesz go w swoich szablonach.",
+        "targetResult": "Cel {{target}}: {{delta}}",
+        "lastResult": "Ostatnio ({{date}}): {{delta}}",
+        "behind": "{{time}} za celem",
+        "ahead": "{{time}} przed celem",
+        "target": "Czas docelowy",
+        "lastTotal": "Ostatnio: {{time}}",
+        "templateFull": "Pełne zawody",
+        "templateHalf": "Pół zawodów",
+        "templateSingle": "Biegi i jedna stacja",
+        "womenOpen": "Kobiety open",
+        "menOpen": "Mężczyźni open",
+        "womenPro": "Kobiety pro",
+        "menPro": "Mężczyźni pro",
+        "skiErg": "Ergometr narciarski",
+        "sledPush": "Pchanie sanek",
+        "sledPull": "Ciągnięcie sanek",
+        "burpeeBroadJump": "Burpee z wyskokiem w dal",
+        "row": "Wioślarz",
+        "farmersCarry": "Spacer farmera",
+        "sandbagLunge": "Wykroki z workiem",
+        "wallBalls": "Rzuty piłką w ścianę",
+        "hybridRace": "Wyścig hybrydowy",
+        "checkRules": "Wartości pochodzą z publikowanych przewodników, a nie z oficjalnego regulaminu. Sprawdź regulamin swojego wydarzenia; możesz edytować szablon.",
+        "template": "Zawody",
+        "division": "Dywizja",
+        "station": "Stacja",
+        "addPreset": "Dodaj szablon",
+        "bpm": "{{bpm}} bpm"
+    },
+    "achievements": {
+        "news": {
+            "level": "Osiągnięto poziom {{level}}",
+            "badge": "Nowa plakietka: {{name}}",
+            "badges_one": "{{count}} nowa plakietka",
+            "badges_other": "{{count}} new badges",
+            "badges_few": "{{count}} nowe plakietki",
+            "badges_many": "{{count}} nowych plakietek",
+            "view": "Zobacz"
+        },
+        "leaderboard": {
+            "childAccount": "Konto dziecka nie może dołączyć do rankingu.",
+            "saveFailed": "Nie udało się zapisać. Spróbuj ponownie.",
+            "joinTitle": "Dołącz do rankingu",
+            "joinHelp": "Osoby na tym serwerze, które dołączyły, widzą Twoją nazwę użytkownika, poziom oraz XP z tego tygodnia i miesiąca. Nigdy nie widzą Twojego dziennika ani tego, za co zdobyto XP. Używasz tej samej nazwy użytkownika w funkcji Społeczność, więc mogą znaleźć tam Twój profil społecznościowy zgodnie z Twoimi ustawieniami prywatności. Możesz zrezygnować w dowolnym momencie.",
+            "join": "Dołącz",
+            "week": "Ten tydzień",
+            "month": "Ten miesiąc",
+            "you": "{{name}} (Ty)",
+            "privacy": "Wyświetlane są tylko osoby z tego serwera, które dołączyły. Inni widzą Twoją nazwę użytkownika, poziom i XP, nigdy dziennika.",
+            "leave": "Opuść ranking",
+            "handle": "Nazwa użytkownika",
+            "handleRules": "Od 3 do 30 znaków: litery a–z, cyfry i _.",
+            "yourHandle": "Będziesz widoczny jako @{{handle}}, Twoja nazwa użytkownika w Społeczności.",
+            "handleTaken": "Ta nazwa użytkownika jest już zajęta. Wybierz inną.",
+            "handleNotAllowed": "Ten serwer nie zezwala na tę nazwę użytkownika. Wybierz inną."
+        },
+        "ownOnly": "Osiągnięcia są osobiste. Przełącz się z powrotem na swoje konto, aby zobaczyć swoje.",
+        "disabled": "Osiągnięcia są wyłączone na tym serwerze. Administrator może je włączyć w ustawieniach administracyjnych.",
+        "tabs": {
+            "today": "Dzisiaj",
+            "badges": "Plakietki",
+            "events": "Wydarzenia",
+            "levels": "Poziomy",
+            "leaderboard": "Ranking"
+        },
+        "title": "Osiągnięcia",
+        "level": "Poziom {{level}}",
+        "badges": {
+            "title": "Twoje plakietki",
+            "count": "Zdobyto {{earned}} z {{total}} poziomów",
+            "locked": "Jeszcze nie zdobyto",
+            "top": "Najwyższy poziom",
+            "moments": "Chwile",
+            "memberSince": "Tutaj od {{year}}",
+            "events": "Z wydarzeń",
+            "earnedOn": "Zdobyto {{date}}"
+        },
+        "shareBadge": "Udostępnij: {{name}}",
+        "events": {
+            "keep": "Z wydarzenia ograniczonego w czasie. Zostaje z Tobą na zawsze.",
+            "earned": "Plakietka zdobyta",
+            "lastDay": "Ostatni dzień",
+            "daysLeft_one": "Pozostał {{count}} dzień",
+            "daysLeft_other": "{{count}} days left",
+            "daysLeft_few": "Pozostały {{count}} dni",
+            "daysLeft_many": "Pozostało {{count}} dni",
+            "intro": "Wydarzenia trwają krótko i dają plakietkę, a nie XP. Osiągnij cel między dwiema datami, a plakietka zostanie z Tobą na zawsze.",
+            "none": "Obecnie nie zaplanowano żadnego wydarzenia.",
+            "upcoming": "Nadchodzące",
+            "startsIn_one": "Za {{count}} dzień",
+            "startsIn_other": "In {{count}} days",
+            "startsIn_few": "Za {{count}} dni",
+            "startsIn_many": "Za {{count}} dni",
+            "past": "Minione wydarzenia",
+            "missed": "Zakończone"
+        },
+        "share": "Udostępnij",
+        "xp": "{{xp}} XP",
+        "totalXp": "Łącznie {{xp}} XP",
+        "stars_one": "{{count}} gwiazdka",
+        "stars_other": "{{count}} stars",
+        "stars_few": "{{count}} gwiazdki",
+        "stars_many": "{{count}} gwiazdek",
+        "shareLevel": "Udostępnij swój poziom",
+        "toNextLevel": "{{xp}} XP do poziomu {{level}}",
+        "toNextStar": "{{xp}} XP do następnej gwiazdki",
+        "streak": {
+            "weeks_one": "{{count}} tydzień",
+            "weeks_other": "{{count}} weeks",
+            "weeks_few": "{{count}} tygodnie",
+            "weeks_many": "{{count}} tygodni",
+            "label": "aktywnych z rzędu",
+            "dayActive": "{{day}}: aktywny",
+            "dayOpen": "{{day}}: nieaktywny",
+            "missing_one": "Jeszcze {{count}} aktywny dzień sprawi, że ten tydzień będzie aktywny.",
+            "missing_other": "{{count}} more active days make this an active week.",
+            "missing_few": "Jeszcze {{count}} aktywne dni sprawią, że ten tydzień będzie aktywny.",
+            "missing_many": "Jeszcze {{count}} aktywnych dni sprawi, że ten tydzień będzie aktywny.",
+            "done": "To aktywny tydzień. Dni odpoczynku są jego częścią.",
+            "passes_one": "Masz zapisany {{count}} tydzień odpoczynku na chorobę lub urlop.",
+            "passes_other": "You have {{count}} rest weeks saved for illness or holidays.",
+            "passes_few": "Masz zapisane {{count}} tygodnie odpoczynku na chorobę lub urlop.",
+            "passes_many": "Masz zapisanych {{count}} tygodni odpoczynku na chorobę lub urlop."
+        },
+        "levels": {
+            "eachUpTo": "Po {{each}} za każde, maksymalnie {{max}} dziennie",
+            "perMinute": "{{xp}} za minutę, maksymalnie {{max}}",
+            "steps": "{{full}}, lub {{half}} przy połowie",
+            "wellbeing": "Rutyny, nastrój i uważność",
+            "quests": "{{low}} lub {{high}} za zadanie",
+            "title": "Wspinaczka do poziomu 50",
+            "here": "Jesteś tutaj",
+            "reached": "Osiągnięto",
+            "stars": "Po poziomie 50 zdobywasz gwiazdkę za każde {{xp}} XP.",
+            "howTitle": "Jak zdobywasz XP",
+            "limits": "Dzień daje maksymalnie {{limit}} XP, bez tygodniowych zadań. Utrata wagi, jedzenie mniej i dłuższy post nigdy nie dają XP, a pominięcie dnia nigdy nie odbiera XP."
+        },
+        "today": {
+            "quests": "Tygodniowe zadania",
+            "previous": "Poprzedni dzień",
+            "title": "Dzisiaj",
+            "next": "Następny dzień",
+            "limit": "{{xp}} z maksymalnie {{limit}} XP",
+            "empty": "Dzisiaj jeszcze nie ma XP. Wszystko, co zapiszesz lub zsynchronizujesz, liczy się samo, zwykle w ciągu minuty lub dwóch.",
+            "emptyPast": "Brak XP tego dnia.",
+            "capped": "Osiągnięto dzienny limit {{limit}} XP."
+        },
+        "loadFailed": "Nie udało się tego wczytać.",
+        "xpEarned": "+{{xp}} XP",
+        "quests": {
+            "title": "Twoje zadania w tym tygodniu",
+            "hint": "Zestaw na podstawie ostatnich 4 tygodni. Nowy zestaw zaczyna się w każdy poniedziałek.",
+            "empty": "Twoje pierwsze zadania zaczynają się w poniedziałek."
+        },
+        "ofTarget": "{{value}} z {{target}}",
+        "rank": {
+            "spark": "Iskra",
+            "ember": "Żar",
+            "flame": "Płomień",
+            "blaze": "Pożoga",
+            "beacon": "Latarnia",
+            "lightning": "Błyskawica"
+        },
+        "tier": {
+            "bronze": "Brąz",
+            "silver": "Srebro",
+            "gold": "Złoto",
+            "platinum": "Platyna",
+            "diamond": "Diament",
+            "legend": "Legenda"
+        },
+        "badge": {
+            "workouts": "Treningi",
+            "distance": "Dystans",
+            "activeWeeks": "Aktywne tygodnie",
+            "wellRested": "Wypoczęty",
+            "daysLogged": "Dni z zapisami",
+            "records": "Rekordy osobiste",
+            "variety": "Urozmaicenie",
+            "challenges": "Wyzwania",
+            "firstWorkout": "Pierwszy trening",
+            "firstStepGoal": "Pierwszy cel kroków",
+            "firstQuest": "Pierwsze zadanie",
+            "perfectWeek": "Idealny tydzień",
+            "comeback": "Powrót",
+            "earlySupporter": "Wspierający od początku",
+            "races": "Zawody",
+            "firstHalfMarathon": "Pierwszy półmaraton",
+            "firstMarathon": "Pierwszy maraton"
+        },
+        "about": {
+            "workouts": "Ukończ treningi trwające co najmniej 10 minut lub 3 serie robocze.",
+            "distance": "Sumuj dystanse swoich treningów.",
+            "activeWeeks": "Bądź aktywny przez 4 dni w tygodniu.",
+            "wellRested": "Śpij tyle, ile potrzebujesz.",
+            "daysLogged": "Zapisuj jedzenie w różne dni.",
+            "records": "Pobij swój najlepszy wynik w podnoszeniu, dystansie lub tempie.",
+            "variety": "Wypróbuj różne rodzaje aktywności.",
+            "challenges": "Ukończ wyzwania z innymi osobami.",
+            "firstWorkout": "Zapisz swój pierwszy trening.",
+            "firstStepGoal": "Osiągnij swój cel kroków po raz pierwszy.",
+            "firstQuest": "Wykonaj swoje pierwsze tygodniowe zadanie.",
+            "perfectWeek": "Wykonaj wszystkie zadania w jednym tygodniu.",
+            "comeback": "Wróć do aktywności po co najmniej dwóch tygodniach przerwy.",
+            "earlySupporter": "Byłeś tu, zanim rozpoczęły się Osiągnięcia. Dziękujemy.",
+            "races": "Ukończ zawody i dodaj swój oficjalny czas do dziennika zawodów.",
+            "firstHalfMarathon": "Ukończ swój pierwszy półmaraton.",
+            "firstMarathon": "Ukończ swój pierwszy maraton."
+        },
+        "amount": {
+            "workouts_one": "{{number}} trening",
+            "workouts_other": "{{number}} workouts",
+            "workouts_few": "{{number}} treningi",
+            "workouts_many": "{{number}} treningów",
+            "weeks_one": "{{number}} tydzień",
+            "weeks_other": "{{number}} weeks",
+            "weeks_few": "{{number}} tygodnie",
+            "weeks_many": "{{number}} tygodni",
+            "nights_one": "{{number}} noc",
+            "nights_other": "{{number}} nights",
+            "nights_few": "{{number}} noce",
+            "nights_many": "{{number}} nocy",
+            "days_one": "{{number}} dzień",
+            "days_other": "{{number}} days",
+            "days_few": "{{number}} dni",
+            "days_many": "{{number}} dni",
+            "records_one": "{{number}} rekord",
+            "records_other": "{{number}} records",
+            "records_few": "{{number}} rekordy",
+            "records_many": "{{number}} rekordów",
+            "activities_one": "{{number}} aktywność",
+            "activities_other": "{{number}} activities",
+            "activities_few": "{{number}} aktywności",
+            "activities_many": "{{number}} aktywności",
+            "challenges_one": "{{number}} wyzwanie",
+            "challenges_other": "{{number}} challenges",
+            "challenges_few": "{{number}} wyzwania",
+            "challenges_many": "{{number}} wyzwań",
+            "races_one": "{{number}} start",
+            "races_other": "{{number}} races",
+            "races_few": "{{number}} starty",
+            "races_many": "{{number}} startów"
+        },
+        "rule": {
+            "workout": "Treningi i cardio",
+            "record": "Rekord osobisty",
+            "steps": "Cel kroków",
+            "food": "Zapisane jedzenie",
+            "protein": "Cel białka",
+            "water": "Cel wody",
+            "sleep": "Wystarczająco snu",
+            "routine": "Odznaczona rutyna",
+            "mood": "Zapisany nastrój",
+            "mindfulness": "Uważność"
+        },
+        "minutes": "{{minutes}} min",
+        "record": {
+            "distance": "Najdłuższy dystans",
+            "pace": "Najlepsze tempo"
+        },
+        "quest": {
+            "activeDays": "Bądź aktywny przez {{number}} dni",
+            "minutes": "Ćwicz przez {{number}} minut",
+            "steps": "Przejdź {{number}} kroków",
+            "loggedDays": "Zapisuj jedzenie przez {{number}} dni",
+            "sleepNights": "Śpij wystarczająco przez {{number}} nocy",
+            "waterDays": "Osiągnij cel wody przez {{number}} dni",
+            "wellbeingDays": "Zapisuj nastrój, uważność lub rutynę przez {{number}} dni"
+        },
+        "eventGoal": {
+            "activeDays_one": "{{value}} z {{target}} aktywnego dnia",
+            "activeDays_other": "{{value}} of {{target}} active days",
+            "activeDays_few": "{{value}} z {{target}} aktywnych dni",
+            "activeDays_many": "{{value}} z {{target}} aktywnych dni",
+            "workouts_one": "{{value}} z {{target}} treningu",
+            "workouts_other": "{{value}} of {{target}} workouts",
+            "workouts_few": "{{value}} z {{target}} treningów",
+            "workouts_many": "{{value}} z {{target}} treningów",
+            "daysLogged_one": "{{value}} z {{target}} dnia z zapisanym jedzeniem",
+            "daysLogged_other": "{{value}} of {{target}} days with food logged",
+            "daysLogged_few": "{{value}} z {{target}} dni z zapisanym jedzeniem",
+            "daysLogged_many": "{{value}} z {{target}} dni z zapisanym jedzeniem",
+            "sleepNights_one": "{{value}} z {{target}} nocy z wystarczającym snem",
+            "sleepNights_other": "{{value}} of {{target}} nights with enough sleep",
+            "sleepNights_few": "{{value}} z {{target}} nocy z wystarczającym snem",
+            "sleepNights_many": "{{value}} z {{target}} nocy z wystarczającym snem",
+            "activeMinutes_one": "{{value}} z {{target}} minuty treningu",
+            "activeMinutes_other": "{{value}} of {{target}} workout minutes",
+            "activeMinutes_few": "{{value}} z {{target}} minut treningu",
+            "activeMinutes_many": "{{value}} z {{target}} minut treningu",
+            "steps_one": "{{value}} z {{target}} kroku",
+            "steps_other": "{{value}} of {{target}} steps",
+            "steps_few": "{{value}} z {{target}} kroków",
+            "steps_many": "{{value}} z {{target}} kroków"
+        },
+        "hoursMinutes": "{{hours}} godz. {{minutes}} min",
+        "card": {
+            "today": "{{xp}} XP dzisiaj",
+            "quests": "{{done}} z {{total}} tygodniowych zadań",
+            "streak_one": "{{count}} aktywny tydzień z rzędu",
+            "streak_other": "{{count}} active weeks in a row",
+            "streak_few": "{{count}} aktywne tygodnie pod rząd",
+            "streak_many": "{{count}} aktywnych tygodni pod rząd"
+        }
+    },
+    "mealShare": {
+        "menu": "Udostępnij kopię…",
+        "title": "Udostępnij kopię: {{name}}",
+        "description": "Każda zalogowana osoba na tym serwerze, która ma link, może dodać własną kopię tego posiłku, więc wysyłaj go tylko osobom, którym chcesz go udostępnić. Kopia zawiera notatki, zdjęcia, kroki przepisu i link źródłowy oraz kopie użytych produktów. Osoby te mogą dowolnie zmieniać swoją kopię; Twoja pozostaje bez zmian. Późniejsze zmiany w Twoim posiłku nie są uwzględniane.",
+        "active": "Link działa do {{when}}.",
+        "none": "Żaden link nie jest aktywny.",
+        "notShown": "Ten link utworzono, zanim zaczęto ponownie wyświetlać linki. Utwórz nowy link, aby móc go skopiować.",
+        "replaces": "Utworzenie nowego linku zatrzymuje ten link, więc każdy, kto jeszcze z niego nie skorzystał, potrzebuje nowego.",
+        "loadingStatus": "Sprawdzanie aktywnego linku…",
+        "statusFailed": "Nie udało się sprawdzić, czy ten posiłek ma aktywny link.",
+        "retry": "Spróbuj ponownie",
+        "link": "Link do udostępnienia",
+        "copyLink": "Kopiuj link",
+        "copied": "Skopiowano link",
+        "copyFailed": "Nie udało się skopiować",
+        "stop": "Zatrzymaj link",
+        "stopped": "Link już nie działa.",
+        "newLink": "Utwórz nowy link",
+        "create": "Utwórz link ({{days}} dni)",
+        "errors": {
+            "invalid": "Ten link nie jest już ważny. Poproś o nowy.",
+            "rateLimited": "Zbyt wiele prób. Odczekaj kilka minut i spróbuj ponownie.",
+            "tooLarge": "Ten posiłek używa zbyt wielu produktów lub posiłków, aby go udostępnić.",
+            "notFound": "Nie znaleziono tego posiłku.",
+            "incomplete": "Ten posiłek używa produktu lub posiłku, którego nie można już odczytać, więc nie można go udostępnić. Najpierw zamień lub usuń ten składnik.",
+            "notYours": "Ten posiłek używa posiłków lub produktów z innego konta, które nie są publiczne, więc nie można go udostępnić.",
+            "foodUnavailable": "Publiczny produkt lub posiłek używany w tym posiłku nie jest już dostępny, więc nie można dodać kopii. Poproś o nowy link.",
+            "changed": "Dla tego posiłku utworzono nowszy link, więc tego nie zatrzymano. Sprawdź aktualnie wyświetlany link.",
+            "generic": "Coś poszło nie tak. Spróbuj ponownie."
+        },
+        "open": {
+            "button": "Dodaj udostępniony posiłek",
+            "title": "Dodaj udostępniony posiłek",
+            "description": "Otrzymujesz własną kopię, w tym użyte produkty, więc możesz zmieniać ilości, składniki i wartości odżywcze bez wpływu na oryginał.",
+            "linkLabel": "Link lub kod",
+            "placeholder": "Wklej otrzymany link",
+            "loading": "Otwieranie posiłku…",
+            "servings": "Porcje: {{count}}",
+            "mealItem": "posiłek",
+            "energy": "{{value}} {{unit}}",
+            "copies": "Dodaje {{foods}} produktów i {{meals}} posiłków użytych jako składniki do Twojej biblioteki.",
+            "add": "Dodaj do moich posiłków",
+            "added": "Dodano {{name}} do Twoich posiłków",
+            "alreadyAdded": "Masz już {{name}} z tego linku"
+        }
+    },
+    "bowel": {
+        "warning": "Krew albo czarny lub czerwony stolec warto zgłosić lekarzowi. Pilnie skorzystaj z pomocy, jeśli krwawienie jest obfite lub nie ustaje.",
+        "typeNumbered": "Typ {{type}}: {{name}}",
+        "bristol": {
+            "1": "Twarde grudki",
+            "2": "Grudkowaty",
+            "3": "Spękany",
+            "4": "Gładki i miękki",
+            "5": "Miękkie grudki",
+            "6": "Papkowaty",
+            "7": "Wodnisty"
+        },
+        "amounts": {
+            "small": "Mała",
+            "medium": "Średnia",
+            "large": "Duża"
+        },
+        "colours": {
+            "brown": "Brązowy",
+            "yellow": "Żółty",
+            "green": "Zielony",
+            "black": "Czarny",
+            "red": "Czerwony",
+            "pale": "Blady"
+        },
+        "straining": {
+            "mild": "Łagodne naprężenie",
+            "none": "Brak naprężenia",
+            "severe": "Silne naprężenie"
+        },
+        "urgency": {
+            "none": "Brak pilności",
+            "mild": "Łagodna pilność",
+            "moderate": "Umiarkowana pilność",
+            "severe": "Silna pilność"
+        },
+        "consistency": {
+            "hard": "Twardy (1–2)",
+            "typical": "Typowy (3–4)",
+            "loose": "Luźny (5–7)"
+        },
+        "errors": {
+            "save": "Nie udało się zapisać wpisu.",
+            "delete": "Nie udało się usunąć wpisu.",
+            "import": "Nie udało się skopiować wpisów."
+        },
+        "context": {
+            "water": "{{litres}} l wody",
+            "fibre": "{{grams}} g błonnika",
+            "dayOf": "Tamtego dnia",
+            "dayBefore": "Dzień wcześniej",
+            "nothing": "Nic nie zapisano",
+            "sleep": "Sen wcześniej: {{hours}} godz. {{minutes}} min",
+            "medications": "Leki w ciągu poprzednich 24 godz.: ",
+            "title": "W okolicach tej pory"
+        },
+        "toast": {
+            "saved": "Zapisano wypróżnienie",
+            "savedType": "Zapisano typ {{type}}",
+            "undo": "Cofnij"
+        },
+        "entry": {
+            "pain": "Ból {{pain}}/10",
+            "duration": "Trwało {{time}}"
+        },
+        "fields": {
+            "straining": "Naprężenie",
+            "incomplete": "Niepełne",
+            "blood": "Krew",
+            "mucus": "Śluz",
+            "type": "Typ",
+            "time": "Czas",
+            "amount": "Ilość",
+            "colour": "Kolor",
+            "urgency": "Pilność",
+            "pain": "Ból (0–10)",
+            "notes": "Notatki",
+            "duration": "Czas trwania (m:ss)"
+        },
+        "stats": {
+            "notLogged": "Nie zapisano",
+            "none": "Jeszcze brak",
+            "daysAgo": "{{count}} dni temu",
+            "today": "Dzisiaj",
+            "thisDay": "Ten dzień",
+            "noMovement": "Brak wypróżnienia",
+            "last": "Ostatnie",
+            "week": "Ostatnie 7 dni"
+        },
+        "title": "Wypróżnienia",
+        "description": "Dotknij typu, aby od razu zapisać. Wszystkie szczegóły są opcjonalne.",
+        "noMovementToday": "Brak wypróżnienia dzisiaj",
+        "noMovementDay": "Brak wypróżnienia tego dnia",
+        "log": "Zapisz",
+        "notSure": "Zapisz bez typu",
+        "import": {
+            "offer": "{{count}} wpisów objawów ma typ w skali Bristol. Skopiować je tutaj? Oryginały zostaną.",
+            "action": "Skopiuj wpisy"
+        },
+        "entries": "Wpisy",
+        "loading": "Wczytywanie...",
+        "loadError": "Nie udało się wczytać tego dnia.",
+        "emptyMarked": "Oznaczono jako brak wypróżnienia",
+        "empty": "Na ten dzień nic nie zapisano",
+        "typeUnknown": "Nie podano typu",
+        "edit": "Edytuj",
+        "delete": "Usuń",
+        "dialog": {
+            "editTitle": "Edytuj wpis",
+            "createTitle": "Zapisz wypróżnienie"
+        },
+        "deleteTitle": "Usunąć ten wpis?",
+        "deleteBody": "Nie można tego cofnąć.",
+        "report": {
+            "loadError": "Nie udało się wczytać raportu wypróżnień.",
+            "noData": "-",
+            "perDay": "Na dzień",
+            "perDayHint": "{{movements}} w ciągu {{count}} dni z zapisami",
+            "ofTotal": "{{count}} z {{total}}",
+            "daysSince": "Dni od ostatniego",
+            "longestRun": "Najwięcej dni z rzędu oznaczonych jako brak: {{count}}",
+            "usualTime": "Zwykła pora",
+            "needMore": "Potrzeba jeszcze kilku wpisów",
+            "clamped": "Wyświetlane jest ostatnie 366 dni zakresu.",
+            "chart": "Wypróżnienia na dzień",
+            "export": "Eksportuj CSV",
+            "movements": "Wypróżnienia",
+            "chartNote": "Dni bez zapisów pozostają puste i nie są liczone jako zero.",
+            "consistency": "Konsystencja"
+        },
+        "bristolDescription": {
+            "1": "Osobne twarde grudki",
+            "2": "Grudkowaty, w kształcie kiełbasy",
+            "3": "Kształt kiełbasy z pęknięciami",
+            "4": "Gładka, miękka kiełbasa lub wąż",
+            "5": "Miękkie grudki z wyraźnymi brzegami",
+            "6": "Papkowaty z postrzępionymi brzegami",
+            "7": "Płyn bez stałych kawałków"
+        },
+        "bristolMeaning": {
+            "1": "Ciężkie zaparcie",
+            "2": "Łagodne zaparcie",
+            "3": "Prawidłowy",
+            "4": "Prawidłowy",
+            "5": "Brak błonnika",
+            "6": "Łagodna biegunka",
+            "7": "Ciężka biegunka"
+        },
+        "calendar": {
+            "empty": "W tym miesiącu nic nie zapisano.",
+            "loggedDays": "Dni z zapisami",
+            "movements": "Wypróżnienia",
+            "perDay": "Na dzień z zapisem",
+            "noMovementDays": "Dni bez wypróżnienia",
+            "usualTime": "Zwykła pora",
+            "previous": "Poprzedni miesiąc",
+            "next": "Następny miesiąc",
+            "error": "Nie udało się wczytać tego miesiąca.",
+            "noType": "Brak typu",
+            "legend": "Obrazek przedstawia najbardziej nietypowy typ dnia. Kropki oznaczają dzień z więcej niż jednym wypróżnieniem.",
+            "title": "Kalendarz wypróżnień"
+        }
+    },
+    "races": {
+        "title": "Zawody",
+        "add": "Dodaj zawody",
+        "addTitle": "Dodaj zawody",
+        "editTitle": "Edytuj zawody",
+        "unnamed": "Zawody",
+        "empty": "Brak jeszcze zawodów. Dodaj nadchodzące lub takie, w których już startowałeś.",
+        "coming": "Nadchodzące",
+        "today": "Dzisiaj",
+        "daysLeft_one": "za {{count}} dzień",
+        "daysLeft_other": "in {{count}} days",
+        "daysLeft_few": "za {{count}} dni",
+        "daysLeft_many": "za {{count}} dni",
+        "goalShort": "cel {{time}}",
+        "countdown": "odliczanie",
+        "noTime": "Brak czasu",
+        "placeShort": "miejsce {{place}}",
+        "best": "Rekord życiowy",
+        "bestOf": "Najlepszy wynik: {{distance}}",
+        "unit": {
+            "km": "km",
+            "miles": "mi"
+        },
+        "distance": {
+            "5k": "5 km",
+            "10k": "10 km",
+            "half": "Półmaraton",
+            "marathon": "Maraton",
+            "none": "Nie ustawiono",
+            "other": "Inny dystans"
+        },
+        "surface": {
+            "road": "Droga",
+            "trail": "Szlak",
+            "track": "Bieżnia"
+        },
+        "field": {
+            "name": "Nazwa",
+            "namePlaceholder": "Miasto 10 km",
+            "date": "Dzień startu",
+            "surface": "Nawierzchnia",
+            "distance": "Dystans",
+            "customDistance": "Oficjalny dystans ({{unit}})",
+            "goal": "Czas docelowy",
+            "official": "Oficjalny czas",
+            "place": "Miejsce na mecie",
+            "fieldSize": "Liczba ukończeń",
+            "run": "Bieg z Twojego dziennika",
+            "category": "Kategoria",
+            "categoryPlaceholder": "M40",
+            "notes": "Notatki",
+            "countdown": "Odliczaj do tych zawodów"
+        },
+        "run": {
+            "none": "Brak biegu"
+        },
+        "prompt": {
+            "question": "Jak wypadły {{name}}? Dodaj swój oficjalny czas.",
+            "add": "Dodaj wynik",
+            "dismiss": "Nie teraz"
+        },
+        "detail": {
+            "pace": "Tempo",
+            "placeOf": "{{place}} z {{total}}",
+            "againstGoal": "Względem celu",
+            "underGoal": "{{time}} poniżej",
+            "overGoal": "{{time}} powyżej",
+            "recovery_one": "Zrób około {{count}} luźnego tygodnia przed następnym planem.",
+            "recovery_other": "Take about {{count}} easy weeks before your next plan.",
+            "recovery_few": "Zrób około {{count}} luźnych tygodni przed następnym planem.",
+            "recovery_many": "Zrób około {{count}} luźnych tygodni przed następnym planem.",
+            "showRun": "Międzyczasy i pogoda",
+            "hideRun": "Ukryj bieg",
+            "notCounted": "Edytuj zawody, aby odliczać do nich."
+        },
+        "ageGrade": {
+            "line": "Ocena wieku {{percent}}%",
+            "choose": "Ocena wieku: porównaj z",
+            "pick": "Wybierz",
+            "female": "Normy kobiet",
+            "male": "Normy mężczyzn",
+            "about": "Twój czas w porównaniu z najlepszymi w Twoim wieku w dniu zawodów. Tabele biegowe 2025, USATF Masters Long Distance Running.",
+            "showInList": "Pokaż ocenę wieku na liście"
+        },
+        "delete": {
+            "title": "Usunąć te zawody?",
+            "description": "Bieg pozostaje w Twoim dzienniku."
+        },
+        "planLink": "Plan treningowy"
     }
 }
